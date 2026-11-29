@@ -64,9 +64,14 @@ reel.json `plugins` turns on more engine plugins for one reel.
 ## A script written by hand, and a set posting time
 
 Actions → Daily reel → Run workflow with `reel_dir` (a committed folder with reel.json and caption.txt) makes that
-script as it is and stages it. reel.json `post_at` (e.g. `2026-11-29T20:00:00+09:00`) holds a reel for that day and
-time and puts it ahead of the queue on it; post.yml waits for it (a run more than 5.5 hours early leaves it to a later
-run). A later `post_at` holds a reel back (the wheel reel was moved to 2026-11-30 19:00 for the Voyager reel).
+script as it is and stages it. reel.json `post_at` (e.g. `2026-11-29T20:00:00+09:00`) sets the posting time for
+that reel; otherwise it posts at 19:00 JST, one reel a day (`node tools/post.mjs --next` says which reel and when).
+
+**Posting never waits on GitHub's schedule** (since 2026-11-29: no scheduled run started between 11:59 and 20:16 JST
+that day and the 20:00 reel went out late by hand). post.yml relays itself: a run sleeps toward the posting time, at
+most 5 hours, and if the time is still ahead it starts the next run with workflow_dispatch and ends. reel.yml starts
+the relay the moment it stages a reel, a post starts it toward the next staged reel, and any scheduled run GitHub does
+start joins it. Post at once by hand: Actions → Post reel → Run workflow with "now".
 
 ## The ending and comment DMs
 

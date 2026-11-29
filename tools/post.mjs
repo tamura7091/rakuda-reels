@@ -11,6 +11,8 @@
 //                                                 staged and is not posted yet; nothing once a reel was posted today.
 //                                                 A reel whose reel.json has `post_at` waits for that day and goes first on
 //                                                 it; --at adds its post_at as epoch seconds (0: none)
+//   node tools/post.mjs --next                    the next reel to post and its time (epoch s): one a day at 19:00 JST or
+//                                                 its post_at; what post.yml relays toward
 //   node tools/post.mjs --comment <media_id>      only the comment, under an already posted reel
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,6 +32,28 @@ const staged = (slug) => { // the mp4 held by the reel's release, or null
   try { return JSON.parse(execFileSync('gh', ['release', 'view', `reel-${slug}`, '-R', repo, '--json', 'assets'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })).assets.find((a) => a.name === 'reel.mp4') ?? null; }
   catch { return undefined; } // no release yet
 };
+
+if (args[0] === '--next') { // the next reel to post and when: "reels/<slug> <epoch seconds>", or nothing
+  // One reel a day, oldest first, at 19:00 JST or at its reel.json `post_at`; a day that already has a post, or whose
+  // evening is over (23:00 JST), moves the time to the next day's 19:00. post.yml relays itself until that time.
+  const history = JSON.parse(fs.readFileSync(path.join(root, 'history.json'), 'utf8'));
+  const posted = new Set(history.map((r) => r.slug));
+  const day = (t) => new Date(t + 9 * 36e5).toISOString().slice(0, 10);
+  const jst = (d, hh) => Date.parse(`${d}T${hh}:00:00+09:00`);
+  const next = (d) => day(jst(d, '12') + 864e5);
+  const now = Date.now(), since = day(now - 14 * 864e5);
+  let free = day(now); // the first day with no post yet and its evening not over
+  if (history.some((r) => r.posted && day(Date.parse(r.posted)) === free) || now >= jst(free, '23')) free = next(free);
+  const at = (s) => { try { return Date.parse(JSON.parse(fs.readFileSync(path.join(root, 'reels', s, 'reel.json'), 'utf8')).post_at ?? '') || 0; } catch { return 0; } };
+  const when = (s) => { const a = at(s); if (a && day(a) >= free && a > now - 3 * 36e5) return a; const d = a && day(a) > free ? day(a) : free; return Math.max(jst(d, '19'), now); };
+  const list = fs.readdirSync(path.join(root, 'reels')).filter((s) => {
+    if (s.slice(0, 10) < since || posted.has(s)) return false;
+    try { return JSON.parse(fs.readFileSync(path.join(root, 'reels', s, 'review.json'), 'utf8')).pass === true; } catch { return false; }
+  }).map((s) => [s, when(s)]).sort((a, b) => a[1] - b[1] || a[0].localeCompare(b[0]));
+  const first = list.find(([s]) => !!staged(s));
+  if (first) console.log(`reels/${first[0]} ${Math.round(first[1] / 1000)}`);
+  process.exit(0);
+}
 
 if (args[0] === '--ready') { // the queue, oldest first, one reel a day; a reel older than 14 days is left for a person
   const history = JSON.parse(fs.readFileSync(path.join(root, 'history.json'), 'utf8'));

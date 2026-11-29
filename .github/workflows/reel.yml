@@ -170,7 +170,12 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ github.token }} # the mp4 goes up as a release asset that Instagram fetches
-        run: node tools/post.mjs ${{ steps.script.outputs.dir }} ${{ inputs.publish && '--publish' || ((github.event_name == 'schedule' || inputs.reel_dir != '') && '--stage' || '') }}
+        run: |
+          node tools/post.mjs ${{ steps.script.outputs.dir }} ${{ inputs.publish && '--publish' || ((github.event_name == 'schedule' || inputs.reel_dir != '') && '--stage' || '') }}
+          # a staged reel: start post.yml's relay now, so the post never waits on GitHub's unreliable schedule
+          if [ "${{ inputs.publish }}" != true ] && { [ "${{ github.event_name }}" = schedule ] || [ -n "${{ inputs.reel_dir }}" ]; }; then
+            gh workflow run post.yml -R "$GITHUB_REPOSITORY" --ref main
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

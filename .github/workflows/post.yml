@@ -1,8 +1,12 @@
-# Posts the reel that reel.yml made and staged, in the evening in Japan. GitHub does not keep this schedule: of the
-# hourly runs asked for, it started five in two days (2026-11-19 and 11-20), none of them in the evening, and nothing
-# was posted. So a run that starts from 13:30 JST on waits for 19:00 JST and then posts; one from 19:00 to 22:59
-# posts at once; any other, or one with nothing staged, does nothing. A reel with `post_at` in its reel.json waits for
-# that time instead (still at most 5.5 hours: an earlier run leaves it to a later one).
+# Posts the reel that reel.yml made and staged: one a day, at 19:00 JST or at its reel.json `post_at`
+# (tools/post.mjs --next says which reel and when).
+#
+# GitHub's schedule cannot be trusted to start a run near that time: it started five of 96 hourly runs in two days
+# (2026-11-19/20), and on 2026-11-29 none between 11:59 and 20:16 JST, so the 20:00 Voyager reel was posted late by
+# hand. So this workflow relays itself: a run sleeps toward the posting time (at most 5 h, a job lasts 6 h) and, when
+# the time is still ahead, starts the next run with workflow_dispatch (which GitHub starts at once) and ends. The
+# chain runs until the reel is posted. reel.yml starts it as soon as it stages a reel, and every scheduled run that
+# GitHub does start joins it (the concurrency group keeps one run going and at most one waiting).
 name: Post reel
 on:
   schedule:
@@ -10,64 +14,63 @@ on:
   workflow_dispatch:
     inputs:
       now:
-        description: Post the staged reel now, whatever the time
+        description: Post the next staged reel now, whatever the time
         type: boolean
         default: false
 permissions:
   contents: write
   issues: write
+  actions: write # the relay: a run starts the next one
 concurrency: post
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 360 # the wait for 19:00 JST is at most 5.5 hours
+    timeout-minutes: 350
     env:
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Is it evening in Japan?
-        id: time
-        run: |
-          m=$(( 10#$(TZ=Asia/Tokyo date +%H) * 60 + 10#$(TZ=Asia/Tokyo date +%M) )) # minutes into the day in Japan
-          if [ "${{ inputs.now }}" = true ]; then echo "go=1" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ "$m" -ge 810 ] && [ "$m" -lt 1380 ]; then
-            echo "go=1" >> "$GITHUB_OUTPUT"
-            [ "$m" -lt 1140 ] && echo "wait=$(( (1140 - m) * 60 ))" >> "$GITHUB_OUTPUT"
-          fi
-          exit 0
       - uses: actions/checkout@v4
-        if: steps.time.outputs.go
-      - name: Post the staged reel
-        id: post
-        if: steps.time.outputs.go
+      - name: Wait for the posting time, or hand over to the next run
+        id: when
         run: |
-          read -r dir at <<< "$(node tools/post.mjs --ready --at)"
-          [ -z "$dir" ] && { echo "Nothing staged."; exit 0; }
-          wait="${{ steps.time.outputs.wait }}"; wait=${wait:-0}
-          # a reel with post_at (reel.json) waits for that time rather than 19:00; a time more than 5.5 hours off is
-          # left for a later run (a job lasts at most 6 hours)
-          if [ "${{ inputs.now }}" != true ] && [ "${at:-0}" -gt 0 ]; then
-            w=$(( at - $(date +%s) )); [ "$w" -gt "$wait" ] && wait=$w
-            [ "$wait" -gt 19800 ] && { echo "$dir posts at $(TZ=Asia/Tokyo date -d @"$at" '+%F %H:%M') JST: a later run posts it."; exit 0; }
+          read -r dir at <<< "$(node tools/post.mjs --next)"
+          [ -z "$dir" ] && { echo "Nothing staged to post."; exit 0; }
+          left=$(( at - $(date +%s) ))
+          [ "${{ inputs.now }}" = true ] && left=0
+          echo "Next: $dir at $(TZ=Asia/Tokyo date -d @"$at" '+%F %H:%M') JST ($left s from now)."
+          if [ "$left" -gt 18000 ]; then # more than 5 h: sleep 5 h, then hand over
+            sleep 18000
+            gh workflow run post.yml -R "${{ github.repository }}" --ref main
+            echo "Handed over to the next run."; exit 0
           fi
-          if [ "$wait" -gt 0 ]; then
-            echo "Waiting $wait s to post $dir."; sleep "$wait"
-            git pull -q --rebase; read -r dir at <<< "$(node tools/post.mjs --ready --at)" # it may have been posted by hand meanwhile
-            [ -z "$dir" ] && { echo "Already posted."; exit 0; }
+          [ "$left" -gt 0 ] && sleep "$left"
+          git pull -q --rebase
+          read -r dir at2 <<< "$(node tools/post.mjs --next)" # posted by hand meanwhile, or a reel moved
+          [ -z "$dir" ] && { echo "Nothing left to post."; exit 0; }
+          if [ "${{ inputs.now }}" != true ] && [ "$at2" -gt $(( $(date +%s) + 60 )) ]; then
+            gh workflow run post.yml -R "${{ github.repository }}" --ref main
+            echo "$dir now posts at $(TZ=Asia/Tokyo date -d @"$at2" '+%F %H:%M') JST: handed over."; exit 0
           fi
           echo "dir=$dir" >> "$GITHUB_OUTPUT"
-          node tools/post.mjs "$dir" --publish
+      - name: Post it
+        id: post
+        if: steps.when.outputs.dir
+        run: node tools/post.mjs "${{ steps.when.outputs.dir }}" --publish
       - name: Keep the history
-        if: always() && steps.post.outputs.dir
+        if: always() && steps.when.outputs.dir
         run: |
           git config user.name "rakuda-reels"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add history.json
           git diff --cached --quiet && exit 0
-          git commit -qm "posted ${{ steps.post.outputs.dir }}"
+          git commit -qm "posted ${{ steps.when.outputs.dir }}"
           git pull --rebase -q && git push -q
+      - name: Start the relay toward the next staged reel
+        if: success() && steps.when.outputs.dir
+        run: gh workflow run post.yml -R "${{ github.repository }}" --ref main
       - name: Alert when a staged reel was not posted
-        if: failure() && steps.post.outputs.dir
+        if: failure() && steps.when.outputs.dir
         run: |
-          gh issue create --title "Reel ${{ steps.post.outputs.dir }} passed review but was not posted" --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          gh issue create --title "Reel ${{ steps.when.outputs.dir }} passed review but was not posted" --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           The post step failed (see its log). If the reel is on Instagram and only the comment failed: node tools/post.mjs --comment <media_id>, and add its row to history.json so it is not posted twice. Otherwise run Post reel by hand with \"now\" ticked."
