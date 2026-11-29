@@ -20,7 +20,7 @@ const draft = reel.lines.map((l) => l.trim()).filter(Boolean);
 const chars = (ls) => ls.join('').length;
 const numbers = (ls) => (ls.join('').match(/[0-9０-９][0-9０-９.,，．]*/g) ?? []).map((n) => n.replace(/[,，]/g, '')).sort().join(' ');
 
-const prompt = `あなたは日本語ショート解説動画（Instagramリール、約50〜60秒、AI音声が読む）のネイティブのプロ構成作家です。
+const prompt = `あなたは日本語ショート解説動画（Instagramリール、1分30秒〜2分、AI音声が読む）のネイティブのプロ構成作家です。
 下の「下書き」は直訳っぽく不自然です。電車で疲れている大人が、最初の一言で指を止めて最後まで見たくなる、耳で聞いて一番自然な話し言葉に全面的に書き直してください。
 
 ルール：
