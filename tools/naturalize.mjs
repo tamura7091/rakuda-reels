@@ -1,7 +1,7 @@
 // Gemini rewrites today's script into natural spoken Japanese (Naoki 2026-11-29: "script should be naturally written by
 // gemini"; Claude's Japanese reads translated). Claude keeps the topic, the facts and the order; Gemini (gemini-pro-latest,
 // thinking on) writes the words. The rewrite is kept only when it still ends with the exact four Rakuda lines, stays
-// within 320 characters and carries exactly the draft's numbers; otherwise the draft stands and the run says why.
+// within 440-560 characters (a 1:30-2:00 reel) and carries exactly the draft's numbers; otherwise the draft stands and the run says why.
 // The draft is kept in reel.json `draft`.
 //
 //   GEMINI_API_KEY=… node tools/naturalize.mjs reels/<dir>
@@ -31,7 +31,7 @@ const prompt = `あなたは日本語ショート解説動画（Instagramリー�
 - 事実・数字・日付・固有名詞は下書きのものだけを使い、変えない・足さない・落とさない。同じことを二度言わない。
 - 最後の4行は一字一句このまま：
 ${END.join('\n')}
-- 全体で最後の4行も含めて320文字以内。ダッシュ（—）は使わない。
+- 全体で最後の4行も含めて440〜560文字（読むと1分30秒〜2分）。下書きより短くしない。ダッシュ（—）は使わない。
 - 出力は台本の行だけ（説明・見出し・引用符なし）。
 
 下書き：
@@ -49,7 +49,7 @@ const lines = text.split('\n').map((l) => l.trim().replace(/^[「『]?(.*?)[」�
 
 const why = [];
 if (lines.slice(-4).join('\n') !== END.join('\n')) why.push('the four Rakuda lines changed');
-if (chars(lines) > 320) why.push(`${chars(lines)} characters`);
+if (chars(lines) > 580 || chars(lines) < chars(draft) * 0.85) why.push(`${chars(lines)} characters (draft ${chars(draft)})`);
 if (numbers(lines) !== numbers(draft)) why.push(`numbers differ (${numbers(draft)} → ${numbers(lines)})`);
 if (lines.some((l) => /—/.test(l))) why.push('an em dash');
 if (why.length) { console.log(`::warning::Gemini's rewrite not used: ${why.join('; ')}\n${lines.join('\n')}`); process.exit(0); }

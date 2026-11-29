@@ -59,10 +59,12 @@ script. Follow it exactly, as that model, with the channel learnings above. On t
 - Then straight into the steps, in order, in plain precise words a tired adult follows with no school maths: ideas,
   not derivations; one familiar example per step; each line something the editor can show happening.
 - Natural spoken Japanese, です/ます, calm explainer register. One sentence or phrase per line, each ending in 、 or 。.
-  **At most 320 characters in all, the four ending lines included** (10-15 lines): the voice reads about 5 characters
-  a second, so that is a reel of about 60 seconds. Scripts of 400 characters came out at 72-82 seconds and most
-  viewers left before half. One idea, three or four steps; cut the step the story can live without. Count the
-  characters before you finish. No em dashes.
+  **440 to 560 characters in all, the four ending lines included** (about 20-30 lines): the voice reads about 4.8
+  characters a second (the Voyager reel: 309 characters, 64 s), so that is a reel of 1:30 to 2:00, the length Naoki
+  asked for on 2026-11-29 (the 60-second scripts were too short to explain anything). The extra time goes into the
+  mechanism, not padding: one idea, five to seven steps, each with its own picture and a concrete example, and a
+  turn or a second surprise in the middle so nobody leaves at the halfway point. Still cut to the chase: no context
+  or set-up. Count the characters before you finish. No em dashes.
 - The script ends with exactly these four lines (the comment CTA: anyone who comments 「Rakuda」 gets the link by DM
   from our comment bot, so the keyword must be said and shown exactly):
   「この動画は全て、」
