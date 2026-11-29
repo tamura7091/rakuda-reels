@@ -9,6 +9,11 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
 1. **Topic and script**: Claude Code researches what is interesting and going viral in explainer shorts, picks a topic
    not in [history.json](history.json), checks the facts on primary sources and writes the script by Rakuda's own
    script rules ([prompts/script.md](prompts/script.md)).
+   Then Gemini (gemini-pro-latest, `GEMINI_API_KEY`, Naoki's personal key) rewrites the lines into natural spoken
+   Japanese ([tools/naturalize.mjs](tools/naturalize.mjs)); the rewrite is kept only when the facts' numbers, the four
+   Rakuda lines and the 320-character limit hold, and the draft stays in reel.json `draft`. The rules on top of
+   Rakuda's (2026-11-29): quality MUCH higher than past reels, cut to the chase (no context or set-up line), and a
+   striking first 3 seconds showing the real subject moving.
 2. **Edit**: the Rakuda engine (private repo, checked out read-only with a deploy key) reads it with an ElevenLabs
    voice, exactly as 「AIに全部おまかせ」 does ([tools/project.mjs](tools/project.mjs)), then `pipeline.py hear` (plan,
    design, every section's visual built and reviewed by its director, captions, sound) and `export`.
@@ -46,6 +51,22 @@ Each run's summary has a timing table (model calls per engine step, export frame
 `events.jsonl` and `trace/calls.jsonl`, which are kept in the run's artifact ([tools/timing.mjs](tools/timing.mjs)).
 
 The repo is public so Actions minutes are free; nothing private is in it.
+
+## The look: 上テキスト (pattern E, since 2026-11-29)
+
+project.json `layout: "top"` (engine template.html): a small spaced label and the spoken line sit at the top inside
+the Reels safe zone, over a black fade; the line's last phrase (after its last 、) is on a white bar in black; the
+visual fills the frame below (key objects in y 560-1500). Every reel also hands the editor a house instruction
+([tools/project.mjs](tools/project.mjs) `HOUSE`): world-class finish, real photos and real data (maps from map data,
+space from real orbits), measured lift-out highlights with the rest dimmed, no yellow marker, no blue rim on the Earth.
+reel.json `plugins` turns on more engine plugins for one reel.
+
+## A script written by hand, and a set posting time
+
+Actions → Daily reel → Run workflow with `reel_dir` (a committed folder with reel.json and caption.txt) makes that
+script as it is and stages it. reel.json `post_at` (e.g. `2026-11-29T20:00:00+09:00`) holds a reel for that day and
+time and puts it ahead of the queue on it; post.yml waits for it (a run more than 5.5 hours early leaves it to a later
+run). A later `post_at` holds a reel back (the wheel reel was moved to 2026-11-30 19:00 for the Voyager reel).
 
 ## The ending and comment DMs
 

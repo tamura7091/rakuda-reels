@@ -21,8 +21,12 @@ anything wrong passes.
    - **Captions broken**: missing, or more than a second off the voice.
    - **The ending**: the last lines and `caption.txt` do not ask viewers to comment 「Rakuda」, spelled exactly so.
    - **The file**: no sound, not 1080×1920, or shorter than the voice.
-
-   Quiet background music under the voice is expected (every reel has it) and is never a blocker.
+   - **No music**: every reel has quiet background music under the voice (structure.json `music`); a reel with none
+     fails (the 2026-11-27 reel went out silent).
+   - **A dead opening**: in the first 3 seconds the frames show a title card, a logo, an empty background or only text
+     instead of the subject itself moving (Naoki 2026-11-29: the first 3 seconds are the most important).
+   - **The words at the top covered**: the label and spoken line at the top (y 230-470) are hidden by a visual so they
+     cannot be read.
 
    None of these fail a reel (Naoki approved reels with each of them): a label or year named in the brief that
    never appears, something running a little past the frame edge, two labels overlapping for a couple of seconds, a

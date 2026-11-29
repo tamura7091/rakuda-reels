@@ -1,7 +1,8 @@
 # Posts the reel that reel.yml made and staged, in the evening in Japan. GitHub does not keep this schedule: of the
 # hourly runs asked for, it started five in two days (2026-11-19 and 11-20), none of them in the evening, and nothing
 # was posted. So a run that starts from 13:30 JST on waits for 19:00 JST and then posts; one from 19:00 to 22:59
-# posts at once; any other, or one with nothing staged, does nothing.
+# posts at once; any other, or one with nothing staged, does nothing. A reel with `post_at` in its reel.json waits for
+# that time instead (still at most 5.5 hours: an earlier run leaves it to a later one).
 name: Post reel
 on:
   schedule:
@@ -40,11 +41,18 @@ jobs:
         id: post
         if: steps.time.outputs.go
         run: |
-          dir=$(node tools/post.mjs --ready)
+          read -r dir at <<< "$(node tools/post.mjs --ready --at)"
           [ -z "$dir" ] && { echo "Nothing staged."; exit 0; }
-          if [ -n "${{ steps.time.outputs.wait }}" ]; then
-            echo "Waiting ${{ steps.time.outputs.wait }} s for 19:00 JST."; sleep "${{ steps.time.outputs.wait }}"
-            git pull -q --rebase; dir=$(node tools/post.mjs --ready) # it may have been posted by hand meanwhile
+          wait="${{ steps.time.outputs.wait }}"; wait=${wait:-0}
+          # a reel with post_at (reel.json) waits for that time rather than 19:00; a time more than 5.5 hours off is
+          # left for a later run (a job lasts at most 6 hours)
+          if [ "${{ inputs.now }}" != true ] && [ "${at:-0}" -gt 0 ]; then
+            w=$(( at - $(date +%s) )); [ "$w" -gt "$wait" ] && wait=$w
+            [ "$wait" -gt 19800 ] && { echo "$dir posts at $(TZ=Asia/Tokyo date -d @"$at" '+%F %H:%M') JST: a later run posts it."; exit 0; }
+          fi
+          if [ "$wait" -gt 0 ]; then
+            echo "Waiting $wait s to post $dir."; sleep "$wait"
+            git pull -q --rebase; read -r dir at <<< "$(node tools/post.mjs --ready --at)" # it may have been posted by hand meanwhile
             [ -z "$dir" ] && { echo "Already posted."; exit 0; }
           fi
           echo "dir=$dir" >> "$GITHUB_OUTPUT"

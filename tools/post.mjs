@@ -7,8 +7,10 @@
 //   node tools/post.mjs reels/<slug> --stage      … and put reel.mp4 up as the release asset, for a later --publish
 //   node tools/post.mjs reels/<slug> --publish    … and publish reel.mp4 with caption.txt, comment, record it in history.json
 //                                                 (without a local reel.mp4: the staged release asset is what is posted)
-//   node tools/post.mjs --ready                   prints the oldest reel that passed review (or that Naoki approved), is
-//                                                 staged and is not posted yet; nothing once a reel was posted today
+//   node tools/post.mjs --ready [--at]            prints the oldest reel that passed review (or that Naoki approved), is
+//                                                 staged and is not posted yet; nothing once a reel was posted today.
+//                                                 A reel whose reel.json has `post_at` waits for that day and goes first on
+//                                                 it; --at adds its post_at as epoch seconds (0: none)
 //   node tools/post.mjs --comment <media_id>      only the comment, under an already posted reel
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,11 +37,16 @@ if (args[0] === '--ready') { // the queue, oldest first, one reel a day; a reel 
   const day = (t) => new Date(t + 9 * 36e5).toISOString().slice(0, 10); // the date in Japan
   if (!args.includes('--queue') && history.some((r) => r.posted && day(Date.parse(r.posted)) === day(Date.now()))) process.exit(0);
   const since = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
-  const slug = fs.readdirSync(path.join(root, 'reels')).sort().find((s) => {
+  // reel.json `post_at` (an ISO time, e.g. 2026-11-29T20:00:00+09:00) holds a reel until that time and puts it ahead
+  // of the queue on its day; with --at the line also gives the time to post, as epoch seconds
+  const at = (s) => { try { return Date.parse(JSON.parse(fs.readFileSync(path.join(root, 'reels', s, 'reel.json'), 'utf8')).post_at ?? '') || 0; } catch { return 0; } };
+  const today = day(Date.now());
+  const slug = fs.readdirSync(path.join(root, 'reels')).sort((a, b) => (at(a) && day(at(a)) === today ? 0 : 1) - (at(b) && day(at(b)) === today ? 0 : 1) || a.localeCompare(b)).find((s) => {
     if (s.slice(0, 10) < since || posted.has(s)) return false;
+    if (at(s) && day(at(s)) > today) return false; // held for a later day
     try { return JSON.parse(fs.readFileSync(path.join(root, 'reels', s, 'review.json'), 'utf8')).pass === true && !!staged(s); } catch { return false; }
   });
-  if (slug) console.log(`reels/${slug}`);
+  if (slug) console.log(`reels/${slug}` + (args.includes('--at') ? ` ${Math.round(at(slug) / 1000)}` : ''));
   process.exit(0);
 }
 

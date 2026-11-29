@@ -1,0 +1,48 @@
+{
+  "topic": "Voyager 1 becomes the first spacecraft one light-day from Earth (Nov 18, 2026): light takes 1.3 s to the Moon, about 4 h to Neptune and another 20 h to Voyager; a command takes a day to arrive and the reply another day; its plutonium battery loses about 4 W a year and it still sends a signal",
+  "why": "Picked by Naoki on 2026-11-29 from recent news: NASA's Voyager 1 reached one light-day on Nov 18, 2026, a first for any spacecraft, covered by NASA, NPR and CNN. Script: Gemini's option 3, chosen by Naoki. Made in pattern E (words on top) with real data and real NASA material.",
+  "voice": "Konoha",
+  "post_at": "2026-11-29T20:00:00+09:00",
+  "plugins": {
+    "news": true,
+    "images": true,
+    "realism": true,
+    "api": true
+  },
+  "instruction": "宇宙を本物の映像で見せる、圧倒的にリアルな宇宙のリール。全編、星の実際の並びがある真っ黒な宇宙。冒頭（最初の3秒）はいきなり、深宇宙を進むボイジャー1号の本物そっくりの機体（金色の断熱材、大きなパラボラアンテナ、細いブーム）にカメラが高速で寄っていき、アンテナから地球の方向へ電波の波紋が広がっていく画。遠くに太陽が小さな明るい星として光っているだけ。次に1977年の打ち上げ：NASAの実際の打ち上げ写真（タイタンIIIE・セントール）を大きく。到達の行：NASAの公式発表ページ（https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/）の見出しを本物のまま見せ、該当部分を実測位置で浮かせる。「光は月まで1.3秒、海王星まで4時間、ボイジャーまでさらに20時間」は、地球から光の粒が飛び出し、月→海王星→ボイジャーと実際の距離の比率で進むレース。経路と位置はNASA/JPL Horizonsの実データ（太陽系の惑星の実際の軌道と、1977年から2026年までのボイジャー1号の実際の軌跡、木星と土星のフライバイ）。259億キロは、カメラが太陽系全体を引きで見せ、ボイジャーまでの直線がどこまでも伸びる画。命令と返事の行：NASAの深宇宙ネットワーク（ゴールドストーンの70mアンテナ）の実際の写真から電波が出て、丸1日かけて届き、また1日かけて戻る。発表文の「signals now take 24 hours to reach the spacecraft and 24 hours to reach us」を実測位置で切り抜いて浮かせる。電池の行：機体の原子力電池（RTG）にカメラが寄り、出力の数字が年ごとに下がる。最後は、漆黒の中で小さく光るボイジャーと、遠くの地球（ペイル・ブルー・ドットの本物の写真）。地球を描くときは青い大気のふちを付けない。アクセントは白のみ、ネオンや黄色は使わない。",
+  "lines": [
+    "果てしない宇宙の彼方から、今も届く信号があります。",
+    "1977年9月5日に打ち上げられた、ボイジャー1号です。",
+    "2026年11月18日、地球から1光日に到達しました。",
+    "光の速さでも丸一日かかる場所に届いた、人類の機械です。",
+    "光は地球から月まで約1.3秒、海王星まで約4時間。",
+    "ボイジャーまでは、さらに約20時間かかります。",
+    "距離にして、約259億キロ。",
+    "今日命令を送ると、届くのは明日。",
+    "返事が戻るのは、あさってです。",
+    "原子力電池は、毎年約4ワットずつ弱っています。",
+    "それでも、地球へ信号を送り続けているのです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "NASA: NASA's Voyager 1 Makes History Reaching One Light-Day From Earth (Nov 19, 2026)",
+      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+    },
+    {
+      "title": "NASA Science: Voyager 1: What Is a Light-Day",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+    },
+    {
+      "title": "NASA/JPL Horizons API (Voyager 1 and planet positions, 1977-2026)",
+      "url": "https://ssd.jpl.nasa.gov/horizons/"
+    },
+    {
+      "title": "NPR: NASA's Voyager 1 spacecraft reaches a distance of 1 light-day from Earth",
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6043115/nasas-voyager-1-spacecraft-reaches-a-distance-of-1-light-day-from-earth"
+    }
+  ]
+}

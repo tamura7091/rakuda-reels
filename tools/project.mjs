@@ -14,7 +14,16 @@ const VOICES = { // rakuda/web/lib/voices.ts, Japanese
   Konoha: 'T7yYq3WpB94yAuOXraRi', Harune: 'c2XJrw7TvNGtOc6r0ijG', Akari: 'EkK6wL8GaH8IgBZTTDGJ', Satomi: 'wcs09USXSN5Bl7FXohVZ',
   Hinata: 'j210dv0vWm7fCknyQpbA', Otani: '3JDquces8E8bkmvbh6Bc', Asahi: 'GKDaBI8TKSBJVhsCLD6n', Mitsuwo: 'zdWu2I1sJrZsmxJG5rie',
 };
-const CHANNEL = '6c5e10a070d9'; // the channel whose learnings the engine follows (rakuda/data/channels/<id>)
+const CHANNEL = '6c5e10a070d9';
+// Every reel's bar, said to the editor the way a creator would (Naoki 2026-11-29: "overall quality should be MUCH higher
+// than what we uploaded"; real images and real data, a striking first 3 seconds, pattern E, no blue rim on the Earth)
+const HOUSE = [
+  '【最重要】品質はこれまでのリールよりはるかに高く。世界トップの解説チャンネル（Kurzgesagt、Vox、Branch Education）と並べて見劣りしない仕上がりにする。雑な図、汎用アイコン、何もない背景に文字だけの画は使わない。',
+  '【最初の3秒】1フレーム目から、思わず指が止まる強烈な画がもう動いている状態で始める。テーマそのものの本物の映像（実物の写真、実際の地図・軌道・位置データ、NASAなどの本物の3Dモデル）を大きく、迫力あるカメラワークで。',
+  '【本物を使う】できる限り本物の画像と実データを使い、手描きの記号で代用しない。地図は必ず実際の地図データ、宇宙は実際の天体の位置や軌道。実物の資料を見せるときは、話している一文や部分を実際に測った位置で切り抜いて手前に浮かせ、周りを暗くする（位置を推測で置かない）。黄色の蛍光マーカーは使わない。',
+  '【いきなり本題】前置きや背景説明の画（タイトルカード、ロゴ、導入の風景）は入れない。最初のカットからテーマそのものを見せ、各カットが答えに向かって進む。',
+  '【見た目】背景は黒。文字は画面上部に載るので、主役は画面の下半分に大きく置く。地球を描くときは青い大気のふち（リム）を付けない（earth({rim: false})）。',
+].join('\n'); // the channel whose learnings the engine follows (rakuda/data/channels/<id>)
 
 const reelDir = path.resolve(process.argv[2]);
 const reel = JSON.parse(fs.readFileSync(path.join(reelDir, 'reel.json'), 'utf8'));
@@ -41,10 +50,12 @@ fs.writeFileSync(path.join(dir, 'recording.mp3'), Buffer.from(audio_base64, 'bas
 fs.writeFileSync(path.join(dir, 'voice-timing.json'), JSON.stringify(timing));
 fs.writeFileSync(path.join(dir, 'project.json'), JSON.stringify({
   id, created: new Date().toISOString(), source: 'recording.mp3', lang: 'ja', channel: CHANNEL,
-  script, asis: true, polished: true, voice, confirmed: true, instruction: reel.instruction ?? '',
+  // 上テキスト (pattern E, Naoki 2026-11-29): the words at the top over black, the visual fills the frame below
+  layout: 'top',
+  script, asis: true, polished: true, voice, confirmed: true, instruction: [HOUSE, reel.instruction ?? ''].filter(Boolean).join('\n'),
   // BGM: the engine's BGM plugin picks one instrumental track (Openverse CC0 / CC BY) and ducks it under the voice,
   // at Rakuda's usual level (Naoki chose it over -6 dB, 2026-11-24; project.json bgm_db moves it in dB)
-  plugins: { bgm: true },
+  plugins: { bgm: true, ...(reel.plugins ?? {}) }, // reel.json `plugins` turns more on for one reel
 }, null, 2));
 const seconds = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path.join(dir, 'recording.mp3')]).toString());
 fs.writeFileSync(path.join(reelDir, 'project'), id + '\n');

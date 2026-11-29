@@ -41,6 +41,14 @@ official engineering docs, universities, manufacturers). No video sites, content
 
 Open `rakuda/web/lib/viral.ts` and read the system prompt of `scriptTurn`: that is how Rakuda writes a voiceover
 script. Follow it exactly, as that model, with the channel learnings above. On top of it:
+- **Quality bar, twice over (Naoki 2026-11-29): every reel must be MUCH better than anything posted so far.** Judge
+  the script against the best explainer shorts in the world, not against our past reels. If it would not stop a
+  scrolling thumb in the first second, it is not done.
+- **Cut to the chase.** No context, no background, no set-up line, no 「〜を知っていますか」: line 1 is already the
+  topic itself, and every line after it moves the answer forward. A line that only introduces or frames is cut.
+- **The first 3 seconds decide the reel**: the hook line and the `instruction`'s opening picture together must be
+  striking: the real thing itself, moving, big, from frame 1 (a real photo, real map or orbit data, a real 3D object),
+  never a title card, a logo or an empty background.
 - **The hook (line 1, at most 2 lines, said in under 3 seconds) builds curiosity**: promise the surprising result,
   hold back the answer. Name the concrete thing the editor can show moving at once (a map, a particle, an earbud),
   never an abstraction. Line 1 never gives away the key trick.
@@ -64,6 +72,10 @@ script. Follow it exactly, as that model, with the channel learnings above. On t
 
 Read the whole script aloud in your head as the viewer: cut every line that does not earn its place, sharpen every
 word. Rewrite until it is the best version you can make.
+
+After you, Gemini rewrites the lines into natural spoken Japanese (tools/naturalize.mjs; it keeps your facts, numbers
+and order, and the last phrase of each line after its last 、 is the one shown on the white bar). So get the facts,
+the order and the hook right; the wording gets polished.
 
 ## 4. Write `REEL_DIR/reel.json`
 
