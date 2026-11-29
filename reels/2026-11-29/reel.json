@@ -1,0 +1,36 @@
+{
+  "topic": "Why car wheels look like they spin backwards on video (the wagon-wheel effect: video is about 24 still photos a second; between photos the wheel turns, and since every spoke looks the same the brain links each spoke to the nearest one; if the wheel turns just short of one spoke spacing per frame, each spoke lands just behind where its neighbour was, so the wheel seems to creep backwards; exactly one spacing per frame and it looks frozen)",
+  "why": "Candidates: (1) The wagon-wheel effect: nearly everyone has seen a car's wheels spin backwards in a phone video or a movie, something that plainly should not happen, and the answer is one clean visual trick (frames as photos, identical spokes, the nearest-spoke match), so the reel opens on the phenomenon itself moving and every step is a spinning wheel with frames stacked like a flipbook. (2) How a capacitive touchscreen finds your finger (a grid sensing charge): familiar, but slower to show and a weaker gasp. (3) How smartphone night mode turns a dark scene bright (stacking many noisy frames): visual, but less of an 'impossible' moment. Pick (1): the strongest 'wait, how?' from something seen with your own eyes, a CS/signal-processing classic (temporal aliasing) told without maths, evergreen, and unrelated to every past reel.",
+  "voice": "Konoha",
+  "instruction": "映像の不思議をテンポよく解説。冒頭はいきなり、道路を前に走る車のホイールのアップ。車は確かに前に進んでいるのに、ホイールだけがゆっくり逆回転している画から始める（進行方向の矢印と逆回転の矢印を並べて見せる）。次に、その映像が1枚ずつの写真に分かれ、パラパラ漫画のように横に並ぶ。写真と写真の間でホイールが少し回る様子を、重ねたコマで見せる。スポークは全部同じ形で、番号を消すと見分けがつかないことを示し、脳が「いちばん近いスポーク」と線で結ぶ。1枚の間にほぼ1本ぶん回ると、各スポークが隣のいた位置の少し手前で止まり、結んだ線が後ろ向きの矢印になる。最後に、ちょうど1本ぶん回るとホイールがピタッと止まって見える画。暗いネイビーの背景に、1本だけ色を付けたオレンジのスポークを目印のアクセントに。",
+  "lines": [
+    "走る車のタイヤが、動画だと逆向きに回って見えます。",
+    "前に進んでいるのに、なぜでしょう。",
+    "動画は、1秒に24枚ほどの写真をパラパラ漫画のようにつないだものです。",
+    "写真と写真のあいだに、ホイールは少し回ります。",
+    "でもスポークはどれも同じ形で、見分けがつきません。",
+    "そこで脳は、いちばん近いスポークが動いたと考えます。",
+    "もし1枚の間に、ほぼスポーク1本ぶん回ると、",
+    "どのスポークも、隣がいた場所に少しだけ届きません。",
+    "だから、少しずつ逆向きに回って見えるのです。",
+    "ちょうど1本ぶん回れば、タイヤは止まって見えます。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Purves, Paydarfar & Andrews (1996), The wagon wheel illusion in movies and reality, PNAS 93(8):3693-3697",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC39674"
+    },
+    {
+      "title": "Patrice Koehl, UC Davis ECS17: The wagon wheel effect (sampling a rotating hand; appears stationary or reversed)",
+      "url": "https://www.cs.ucdavis.edu/~koehl/Teaching/ECS17/Chapters/Chapter1/wagon.html"
+    },
+    {
+      "title": "TV Technology, The Artifacts of Motion (24 fps film samples at 24 Hz; identical spokes; stationary at one spacing per frame; backward just above the limit)",
+      "url": "https://www.tvtechnology.com/opinions/the-artifacts-of-motion"
+    }
+  ]
+}

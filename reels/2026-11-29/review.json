@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "summary": "Pass: every section has a working wheel visual that matches its line (66° per frame against a 72° spoke gap shows -6°, and 72° shows 0°), the captions follow the voice, the ending asks for the comment 「Rakuda」, and the file is 1080×1920 with sound and lasts as long as the voice.",
+  "blockers": [],
+  "revise": []
+}
