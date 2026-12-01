@@ -172,10 +172,6 @@ jobs:
           GH_TOKEN: ${{ github.token }} # the mp4 goes up as a release asset that Instagram fetches
         run: |
           node tools/post.mjs ${{ steps.script.outputs.dir }} ${{ inputs.publish && '--publish' || ((github.event_name == 'schedule' || inputs.reel_dir != '') && '--stage' || '') }}
-          # a staged reel: start post.yml's relay now, so the post never waits on GitHub's unreliable schedule
-          if [ "${{ inputs.publish }}" != true ] && { [ "${{ github.event_name }}" = schedule ] || [ -n "${{ inputs.reel_dir }}" ]; }; then
-            gh workflow run post.yml -R "$GITHUB_REPOSITORY" --ref main
-          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -197,6 +193,14 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "reel ${{ steps.script.outputs.dir }}"
           git pull --rebase -q && git push -q
+      # A staged reel: start post.yml's relay so the post never waits on GitHub's unreliable schedule. Only after the push
+      # above: post.yml finds the reel by its committed review.json, and a relay started before the push (2026-12-01)
+      # checked out main 4 s too early, saw "Nothing staged" and ended the relay.
+      - name: Start the posting relay
+        if: success() && inputs.publish != true && (github.event_name == 'schedule' || inputs.reel_dir != '')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run post.yml -R "$GITHUB_REPOSITORY" --ref main
       # A reel that passed review must be on Instagram: if posting (or its comment) failed, say so where Naoki sees it
       - name: Alert when a passed reel was not posted
         if: failure() && steps.review.outcome == 'success' && inputs.publish
