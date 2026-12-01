@@ -218,5 +218,14 @@
   "media_id": "18121400504061367",
   "permalink": "https://www.instagram.com/reel/DgXI9Gst4YR/",
   "comment_id": "17992153338077883"
+ },
+ {
+  "date": "2026-12-01",
+  "posted": "2026-12-01T09:56:05.084Z",
+  "slug": "2026-12-01-rsa",
+  "topic": "The Nov 2026 rumor that an AI lab broke RSA-2048: how RSA works (multiplying two huge primes is instant, recovering them from the 617-digit product is practically impossible; HTTPS certificates and software updates rely on it), the real AI result behind the noise (RSA-896 factored Sept 19 2026 with Claude-ported GPU code, up to 2,048 GPUs for about 10 days; RSA-2048 needs about 35 billion times that work by the GNFS heuristic, about a billion years on the same fleet), no evidence as of Nov 30, and what to do if it ever falls (forged sites and updates; post-quantum ML-KEM, standardized by NIST in Aug 2024 and already used by Chrome and iOS 26; keep devices updated)",
+  "media_id": "17937568947422325",
+  "permalink": "https://www.instagram.com/reel/DgZtLtdgooY/",
+  "comment_id": "18139826908643580"
  }
 ]
