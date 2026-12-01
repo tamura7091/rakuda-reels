@@ -1,0 +1,109 @@
+{
+  "topic": "The Nov 2026 rumor that an AI lab broke RSA-2048: how RSA works (multiplying two huge primes is instant, recovering them from the 617-digit product is practically impossible; HTTPS certificates and software updates rely on it), the real AI result behind the noise (RSA-896 factored Sept 19 2026 with Claude-ported GPU code, up to 2,048 GPUs for about 10 days; RSA-2048 needs about 35 billion times that work by the GNFS heuristic, about a billion years on the same fleet), no evidence as of Nov 30, and what to do if it ever falls (forged sites and updates; post-quantum ML-KEM, standardized by NIST in Aug 2024 and already used by Chrome and iOS 26; keep devices updated)",
+  "why": "Picked by Naoki on 2026-12-01: the rumor spread over the weekend of Nov 28 and Musk said he had heard it, so people are asking right now whether the internet's lock is broken. Hook = a scary possibility viewers have seen in their feed; mid-turn = the real AI record vs the 35-billion-times gap; payoff = what changes and what you can do.",
+  "voice": "Konoha",
+  "post_at": "2026-12-01T18:55:00+09:00",
+  "plugins": {
+    "news": true,
+    "images": true,
+    "realism": true,
+    "api": true
+  },
+  "instruction": "サイバーセキュリティのニュース解説を、本物の素材でシリアスかつテンポよく。冒頭（最初の3秒）はいきなり、RSA-2048の本物の617桁の数字（WikipediaのRSA numbersページに載っている実際の値）が画面いっぱいに高速で流れ、その上で南京錠に細かいひびが走る画。噂の行は、実際のニュース記事の見出し（Yahoo Tech「Elon Musk Claims He's Heard a Frontier AI Lab May Have Broken RSA-2048 Security」など）を本物のまま見せ、該当部分を実測位置で浮かせる。掛け算の行：2つの巨大な素数が一瞬で掛け合わされて617桁になり、逆方向の矢印は止まって進まない。銀行とアプリ更新の行：ブラウザの鍵マークと証明書が、この掛け算の答えにつながる図。896ビットの行：WikipediaのRSA numbersの表でRSA-896（2026年9月19日、Steve Weis、Claudeの支援）の行を実測位置で浮かせ、2048台のGPUが並んで10日間動く画。350億倍の行：896ビットの計算量を小さな1マスにして、2048ビットの計算量が画面を超えて広がる対比。10億年は時計の針が回り続ける。証拠なしの行：空っぽの『因数』欄。偽サイトの行：本物そっくりの偽ログイン画面に本物の印が付く警告の画（実在の企業ロゴは使わない）。新しい暗号の行：NISTのFIPS 203（ML-KEM、2024年8月）の公式ページの見出しを本物のまま見せ、ChromeとiPhone（iOS 26）がそれを使う図。最後はスマホのアップデート画面と、閉じ直る南京錠。暗い背景に白のアクセントのみ、黄色やネオンは使わない。",
+  "lines": [
+    "ネットの安全を守る暗号が、AIに破られたかもしれません。",
+    "先週末、この噂が世界中に広まりました。",
+    "イーロン・マスク氏も、何人かから聞いたと反応しています。",
+    "狙われたのは、RSA-2048という暗号です。",
+    "その仕組みは、ただの掛け算です。",
+    "巨大な素数を2つ掛けるのは、一瞬です。",
+    "でも答えから元の2つを当てるのは、ほぼ不可能です。",
+    "2048ビットの答えは、617桁もある数です。",
+    "銀行もアプリの更新も、この戻せない掛け算で守られています。",
+    "では本当に、解かれたのでしょうか。",
+    "ことし9月にAIの力で、896ビットの数が分解されました。",
+    "2048台のGPUで、約10日でした。",
+    "ところが2048ビットは、その約350億倍の計算です。",
+    "同じ機械なら、約10億年かかります。",
+    "11月30日時点で、証拠は出ていません。",
+    "もし本当なら偽のサイトが、本物の印を付けて現れるかもしれません。",
+    "でも、次の暗号はもう用意されています。",
+    "2024年に標準化された、量子コンピュータにも強い暗号です。",
+    "ChromeやiPhoneは、すでに使い始めています。",
+    "私たちにできるのは、スマホとアプリを最新に保つことです。",
+    "新しい鍵は、アップデートで届きます。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Aviatrix: RSA-2048 Rumor: What's Verified and How You Should Prepare (Nov 30, 2026)",
+      "url": "https://aviatrix.ai/threat-research-center/research-insights/rsa-2048-rumor-how-to-prepare/"
+    },
+    {
+      "title": "Yahoo Tech: Elon Musk Claims He's Heard a Frontier AI Lab May Have Broken RSA-2048 Security",
+      "url": "https://tech.yahoo.com/cybersecurity/articles/elon-musk-claims-heard-frontier-184127626.html"
+    },
+    {
+      "title": "Hacked.com: Musk Confirms He's Heard the Rumor That AI Cracked RSA-2048",
+      "url": "https://hacked.com/news/musk-ai-rsa-2048-encryption-rumor/"
+    },
+    {
+      "title": "Wikipedia: RSA numbers (RSA-250 2020, RSA-896 2026-09-19 by Steve Weis with Claude, RSA-2048 not factored)",
+      "url": "https://en.wikipedia.org/wiki/RSA_numbers"
+    },
+    {
+      "title": "PostQuantum.com: RSA-896 factored with Claude on GPUs (RSA-2048 about 35 billion times the work)",
+      "url": "https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/"
+    },
+    {
+      "title": "Interesting Engineering: Google DeepMind agents expose older (1024-bit) encryption flaws (Nov 6, 2026)",
+      "url": "https://interestingengineering.com/ai-robotics/google-deepmind-agents-expose-older-encryption-flaws"
+    },
+    {
+      "title": "Google: Tracking the cost of quantum factoring (1M noisy qubits, one week; May 2025)",
+      "url": "https://blog.google/security/tracking-cost-of-quantum-factori/"
+    },
+    {
+      "title": "NIST FIPS 203: ML-KEM standard (Aug 13, 2024)",
+      "url": "https://csrc.nist.gov/pubs/fips/203/final"
+    },
+    {
+      "title": "Apple: Prepare your network for quantum-secure encryption in TLS (iOS 26 offers X25519MLKEM768 by default)",
+      "url": "https://support.apple.com/en-gb/122756"
+    },
+    {
+      "title": "Google Security Blog: A new path for Kyber on the web (Chrome moves to ML-KEM)",
+      "url": "https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html"
+    }
+  ],
+  "draft": [
+    "ネットの安全を守る暗号が、AIに破られたかもしれない。",
+    "先週末、そんな噂が世界中に広まりました。",
+    "イーロン・マスク氏も、「何人かから聞いた」と反応しています。",
+    "狙われたのは、RSA-2048という暗号です。",
+    "仕組みは、ただの掛け算です。",
+    "巨大な素数を2つ掛けるのは、一瞬。",
+    "でも、答えから元の2つを当てるのは、ほぼ不可能です。",
+    "2048ビットの答えは、617桁もある数です。",
+    "銀行もアプリの更新も、この戻せない掛け算で守られています。",
+    "では、AIは本当に解いたのか。",
+    "実はことし9月、AIの力で、896ビットの数が分解されました。",
+    "2048台のGPUで、約10日でした。",
+    "ところが2048ビットは、その約350億倍の計算です。",
+    "同じ機械なら、約10億年かかります。",
+    "11月30日時点で、証拠は出ていません。",
+    "もし本当なら、偽のサイトが、本物の印を付けて現れるかもしれません。",
+    "でも、次の暗号はもう用意されています。",
+    "2024年に標準化された、量子コンピュータにも強い暗号です。",
+    "ChromeやiPhoneは、すでに使い始めています。",
+    "私たちにできるのは、スマホとアプリを最新に保つこと。",
+    "新しい鍵は、アップデートで届きます。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
