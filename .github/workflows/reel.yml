@@ -15,7 +15,8 @@
 name: Daily reel
 on:
   schedule:
-    - cron: '30 19 * * *' # 04:30 JST: even 10 hours late it is made and staged before the evening post
+    - cron: '30 19 * * *' # 04:30 JST: a fallback only. GitHub skipped it entirely on 2026-12-02 (no reel that night), so
+      # post.yml starts the next reel (stage: true) right after each post, and when it finds nothing staged
   workflow_dispatch:
     inputs:
       publish:
@@ -26,6 +27,10 @@ on:
         description: "Make this committed script (reels/<dir> with reel.json and caption.txt) instead of writing one; it is staged for post.yml"
         type: string
         default: ''
+      stage:
+        description: Run as the daily schedule does (skip while a reel waits, else make one and stage it); post.yml starts this after each post
+        type: boolean
+        default: false
 permissions:
   contents: write
   actions: write # tools/render.sh starts the sharded render (render.yml)
@@ -53,7 +58,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          [ "${{ github.event_name }}" = schedule ] && echo "waiting=$(node tools/post.mjs --ready --queue)" >> "$GITHUB_OUTPUT"
+          [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.stage }}" = true ] && echo "waiting=$(node tools/post.mjs --ready --queue)" >> "$GITHUB_OUTPUT"
           exit 0
   reel:
     needs: queue
@@ -171,7 +176,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ github.token }} # the mp4 goes up as a release asset that Instagram fetches
         run: |
-          node tools/post.mjs ${{ steps.script.outputs.dir }} ${{ inputs.publish && '--publish' || ((github.event_name == 'schedule' || inputs.reel_dir != '') && '--stage' || '') }}
+          node tools/post.mjs ${{ steps.script.outputs.dir }} ${{ inputs.publish && '--publish' || ((github.event_name == 'schedule' || inputs.stage || inputs.reel_dir != '') && '--stage' || '') }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -197,7 +202,7 @@ jobs:
       # above: post.yml finds the reel by its committed review.json, and a relay started before the push (2026-12-01)
       # checked out main 4 s too early, saw "Nothing staged" and ended the relay.
       - name: Start the posting relay
-        if: success() && inputs.publish != true && (github.event_name == 'schedule' || inputs.reel_dir != '')
+        if: success() && inputs.publish != true && (github.event_name == 'schedule' || inputs.stage || inputs.reel_dir != '')
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run post.yml -R "$GITHUB_REPOSITORY" --ref main

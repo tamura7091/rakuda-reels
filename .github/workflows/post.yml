@@ -7,6 +7,8 @@
 # the time is still ahead, starts the next run with workflow_dispatch (which GitHub starts at once) and ends. The
 # chain runs until the reel is posted. reel.yml starts it as soon as it stages a reel, and every scheduled run that
 # GitHub does start joins it (the concurrency group keeps one run going and at most one waiting).
+# Making relays too: after each post this starts reel.yml (stage: true) for the next day, and a run that finds nothing
+# staged starts one if none ran in 6 h, because GitHub skipped reel.yml's own schedule on 2026-12-02.
 name: Post reel
 on:
   schedule:
@@ -35,7 +37,14 @@ jobs:
         id: when
         run: |
           read -r dir at <<< "$(node tools/post.mjs --next)"
-          [ -z "$dir" ] && { echo "Nothing staged to post."; exit 0; }
+          if [ -z "$dir" ]; then
+            echo "Nothing staged to post."
+            # No reel waiting and no make run in the last 6 h (GitHub may skip reel.yml's schedule): start one
+            since=$(date -u -d '-6 hours' +%FT%TZ)
+            recent=$(gh run list -R "${{ github.repository }}" -w reel.yml -L 20 --json createdAt,status --jq "[.[] | select(.createdAt > \"$since\" or .status != \"completed\")] | length")
+            [ "$recent" = 0 ] && gh workflow run reel.yml -R "${{ github.repository }}" --ref main -f stage=true && echo "Started a reel."
+            exit 0
+          fi
           left=$(( at - $(date +%s) ))
           [ "${{ inputs.now }}" = true ] && left=0
           echo "Next: $dir at $(TZ=Asia/Tokyo date -d @"$at" '+%F %H:%M') JST ($left s from now)."
@@ -66,9 +75,11 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "posted ${{ steps.when.outputs.dir }}"
           git pull --rebase -q && git push -q
-      - name: Start the relay toward the next staged reel
+      - name: Start the relay toward the next staged reel, and make the next reel
         if: success() && steps.when.outputs.dir
-        run: gh workflow run post.yml -R "${{ github.repository }}" --ref main
+        run: |
+          gh workflow run post.yml -R "${{ github.repository }}" --ref main
+          gh workflow run reel.yml -R "${{ github.repository }}" --ref main -f stage=true # skips while a reel waits
       - name: Alert when a staged reel was not posted
         if: failure() && steps.when.outputs.dir
         run: |
