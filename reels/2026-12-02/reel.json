@@ -1,0 +1,84 @@
+{
+  "topic": "How a phone touchscreen feels your finger (a hidden grid of transparent wires; a signal sent along one row leaks into the columns at each crossing; a conductive finger steals part of it, so the crossings under it read low; the phone scans row by row into a touch map; a glove is an insulator that keeps the finger away, while a watery, salty sausage conducts like a finger, which is why Koreans in the 2010 cold snap used snack sausages as styluses and sales rose 39%; the twist: the crossings are millimetres apart yet the finger is located finer, because it covers several crossings and the centre of their drops is computed; two fingers make two peaks, which is how pinch-zoom works)",
+  "why": "Candidates: (1) the touchscreen: why a glove fails but a sausage works, a thing everyone has seen or can try tonight, absurd and funny in frame 1, and the answer is a beautiful animated grid with a heat map; a CS-hardware classic in the product everyone holds. (2) The Monty Hall problem: famous and counter-intuitive, but abstract doors and probabilities, and the payoff is a number, not a moving mechanism. (3) The pin-tumbler lock: a gorgeous cutaway but a weaker 'wait, how?' and less of a shareable surprise. Picked (1): the hook is an impossible-looking everyday sight (sausage operating an iPhone), it holds back the answer (it is not pressure), the middle has a real-world turn (the 2010 Korean sausage sales jump) and a second surprise (finer than the grid, then pinch-zoom), and every step is a picture: wires, a signal leaking, a finger stealing it, a scanning bar, a heat map, two peaks.",
+  "voice": "Konoha",
+  "instruction": "身近なテクノロジーの仕組みを、テンポよく驚きのある映像で解説。冒頭（最初の3秒）はいきなり、スマホの画面を大きく真上から。手袋をした指で何度タップしても何も起きない画面の横で、ソーセージがスッと触れた瞬間にアプリが開く、という比較を動きで見せる（タイトルカードやロゴは使わない）。『押す力ではない』の行で、ソーセージの指先に力の矢印が出て×で消える。次にスマホのガラスを持ち上げる3Dの断面図にして、その下に透明な縦線と横線の網が光って現れる。交差点の点が数ミリおきに並ぶ。横の線に光る電気の波が走り、交差点で縦の線へ少しずつ漏れる。指が近づくと、指の下の交差点の光だけが指に吸い取られて暗くなる。横の線を上から1本ずつスキャンする光の帯が走り、画面に色付きの『減った場所の地図』（ヒートマップ）が浮かぶ。手袋の行では布の層が指と画面の間に挟まり、指が遠ざかって何も吸い取れない。ソーセージの行では、ソーセージが指と同じように光を吸い取る。2010年の行は、雪の韓国の街と、売上のグラフが39%伸びる画（実在の企業ロゴは使わない）。後半は網をアップにして、指先の円が4〜6個の交差点にまたがり、各交差点の暗さを棒グラフの山で見せ、その山の重心に点が落ちて、交差点の間に指の中心が決まる。最後に2本の指で山が2つ立ち、2つの点が離れて写真が拡大される。暗いネイビーの背景に、電気の流れはシアン1色のアクセント。",
+  "lines": [
+    "手袋だと無反応のスマホが、ソーセージだと動くんです。",
+    "画面が感じ取っているのは、押す力ではありません。",
+    "ガラスの下に張られているのは、透明な縦と横の電線です。",
+    "数ミリおきに画面いっぱいに並ぶのが、その交差点です。",
+    "横の線に電気を送ると、交差点で縦の線にも少しだけ伝わります。",
+    "そこへ指を近づけると、電気を通す指がその一部を横取りします。",
+    "指の下にある交差点だけ、届く電気が減る仕組みです。",
+    "スマホは横の線に1本ずつ順に電気を流して、減った場所の地図を休まず作り続けます。",
+    "手袋の布は電気を通さず、指を画面から遠ざけます。",
+    "だから、横取りが起きないのです。",
+    "でも水分と塩分の多いソーセージは、指のように電気を通します。",
+    "2010年の寒波の韓国では、手袋のまま使えるとして、ソーセージの売上が39%も伸びました。",
+    "さらに不思議なのは、交差点は数ミリおきなのに、指の位置はもっと細かく分かることです。",
+    "指先は、いくつもの交差点にまたがっています。",
+    "中心に近い交差点ほど、電気が大きく減ります。",
+    "その減り方の重さの真ん中が、指の中心です。",
+    "2本の指なら、地図に山が2つ現れます。",
+    "だからピンチで、写真を拡大できるのです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "US7663607B2 Multipoint touchscreen (Apple; Hotelling, Strickon, Huppi): driving and sensing ITO lines, the object steals charge at nodes, one driving line at a time, an image of the touch plane, centroid per touch region",
+      "url": "https://patents.google.com/patent/US7663607B2/en"
+    },
+    {
+      "title": "Wikipedia: Touchscreen (projected capacitance, mutual capacitance grid, ITO, body as conductor, gloves)",
+      "url": "https://en.wikipedia.org/wiki/Touchscreen"
+    },
+    {
+      "title": "Wikipedia: Capacitive sensing (mutual vs self capacitance, multi-touch)",
+      "url": "https://en.wikipedia.org/wiki/Capacitive_sensing"
+    },
+    {
+      "title": "The Register (2010-02-12): Korean iPhone users take to sausage stylus; CJ Max snack sausage sales up 39% in a cold snap",
+      "url": "https://www.theregister.com/2010/02/12/korean_sausage_stylus"
+    },
+    {
+      "title": "US8866792 Method for scanning projective capacitive touch panel (centroid of touched mutual capacitance intersections)",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8866792"
+    },
+    {
+      "title": "US7932897 Method of increasing the spatial resolution of touch sensitive devices (interpolation finer than electrode pitch; pitch of a few mm)",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7932897"
+    }
+  ],
+  "draft": [
+    "手袋だと無反応のスマホが、ソーセージだと動きます。",
+    "画面が感じているのは、押す力ではありません。",
+    "ガラスの下には、透明な電線が縦と横に張られています。",
+    "その交差点が、数ミリおきに画面いっぱいに並びます。",
+    "横の線に電気を送ると、交差点で縦の線にも少しだけ伝わります。",
+    "そこへ指を近づけると、",
+    "電気を通す指が、その一部を横取りします。",
+    "指の下の交差点だけ、届く電気が減るのです。",
+    "スマホは横の線に1本ずつ順に電気を流して、",
+    "減った場所の地図を、休まず作り続けます。",
+    "手袋の布は電気を通さず、指を画面から遠ざけます。",
+    "だから横取りが起きません。",
+    "でも水分と塩分の多いソーセージは、指のように電気を通します。",
+    "2010年、寒波の韓国では、",
+    "手袋のまま使えるとして、ソーセージの売上が39%も伸びました。",
+    "さらに不思議なのは、",
+    "交差点は数ミリおきなのに、指の位置はもっと細かく分かることです。",
+    "指先は、いくつもの交差点にまたがっています。",
+    "中心に近い交差点ほど、電気が大きく減ります。",
+    "その減り方の重さの真ん中が、指の中心です。",
+    "2本の指なら、地図に山が2つ現れます。",
+    "だからピンチで、写真を拡大できるのです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
