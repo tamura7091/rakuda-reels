@@ -1,0 +1,95 @@
+{
+  "topic": "How a falling cat turns over in mid-air with nothing to push against (the falling cat problem: Marey's 1894 photos show no spin at release yet the cat turns; the body is not rigid: it bends at the waist and twists front and back halves in opposite directions; tucking the front legs makes the front light to turn, so it turns about 90 degrees while the outstretched rear turns back only about 10; then the legs swap; total spin stays zero while the orientation changes 180 degrees; a 2026 Yamaguchi University study found the thoracic spine twists about 3 times more than the lumbar, and high-speed video shows the front turning first and the rear following 72 to 94 ms later; the US Air Force wrote this up in 1962 as a self-rotation technique for weightless astronauts)",
+  "why": "Candidates: (1) The falling cat: everyone has seen a cat land on its feet, it looks like it breaks physics (nothing to push against in mid-air), cats are the most shared animal on Japanese Instagram, the 1894 Marey chronophotographs are a real, famous experiment for frame 1, the answer is a beautiful two-cylinder animation, and a fresh 2026 Japanese study (Yamaguchi University) plus astronauts give the second-half turn. (2) The riderless bicycle that stays upright (2011 Science paper: no gyroscope, no trail, still stable): strong 'wait, how?' but the answer is subtle steering geometry that is hard to say in plain words. (3) How undersea cables carry the internet across oceans in glass hair-thin fibres: nice visuals but the surprise is weaker and less shareable. Picked (1): the hook is a sight the viewer has seen that should be impossible, the mechanism has clear visual steps (bend, counter-twist, tuck front, swap), a familiar example a viewer can feel (twisting on a swivel chair, a skater pulling in arms), and the Japanese study plus the astronaut payoff stop people leaving at the midpoint.",
+  "voice": "Konoha",
+  "instruction": "動物×物理の驚きを、テンポよく美しい映像で解説。冒頭（最初の3秒）はいきなり、背中を下にした猫が空中でくるりと体をひねり、四本足で着地する動きを大きく見せる（1894年マレーの実際の連続写真のコマが次々にめくれてパラパラ漫画のように動く画、または写実的な3Dの猫のスローモーション）。タイトルカードやロゴは使わない。『蹴るための床がありません』では猫の周りの空中に何もないことを示し、足元に×印。『物理では起きないはず』で回転の矢印が×で消える。1894年の行はマレーの連続写真を横一列に並べ、最初のコマで回転ゼロ、と印を付ける。仕組みの部分は猫を前半分と後ろ半分の2つの円柱に単純化した3D模型で：腰で曲がり、2つが逆向きにねじれる矢印。回転椅子の行は人が椅子の上で上半身をひねり椅子が逆に回る画。前足を縮めた前の円柱は細く速く大きく回り（90度の目盛り）、後ろ足を伸ばした後ろの円柱は太くゆっくり少しだけ逆に回る（10度の目盛り）。足を入れ替えて後ろが回り、合計の勢いメーターがずっとゼロのまま、向きの目盛りだけが180度に到達。2026年の行は猫の背骨の図で胸のあたりが大きく、腰が少しだけねじれる比較（約3倍）。高速カメラの行は前と後ろが時間差で回るタイムライン（0.1秒足らず）。最後は無重力の宇宙飛行士が同じ動きで向きを変える画。暗いネイビーの背景に、回転の矢印は暖かいオレンジ1色のアクセント。",
+  "lines": [
+    "猫が足から着地するのは、物理の反則技です。",
+    "背中から落ちても、空中でくるりと回ります。",
+    "でも空中には、蹴るための床がありません。",
+    "何にも触れずに回り出すことは、起きないはずです。",
+    "1894年、マレーは落ちる猫を連続写真に撮りました。",
+    "手を離れた時は回っていないのに、落ちながら向きを変えていました。",
+    "秘密は、猫の体が硬い棒ではないことです。",
+    "猫は腰で体を曲げ、前と後ろを別々にひねります。",
+    "回転椅子で上半身をひねると、椅子は逆に回りますよね。",
+    "猫の前と後ろも、逆向きに回るのです。",
+    "これだけでは打ち消し合って、向きは変わりません。",
+    "そこで猫は前足を縮め、後ろ足を伸ばします。",
+    "スケートで腕を縮めると速く回るように、縮めた側は軽く回ります。",
+    "前半分が90度ほど回る間に、後ろは10度ほどしか戻りません。",
+    "次に足を入れ替えて、後ろ半分を回します。",
+    "回る勢いはゼロのまま、向きだけが180度変わるのです。",
+    "2026年、山口大学の研究がこの順番を確かめました。",
+    "猫の背骨は、胸のあたりが腰の約3倍ねじれます。",
+    "高速カメラでも前が先に回り、後ろが0.1秒足らず遅れて続きます。",
+    "1962年、米空軍はこれを宇宙飛行士の向きの変え方にまとめました。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Falling cat problem (Marey 1894 chronophotography, Comptes Rendus 119:714-717; no rotation at release; Kane & Scher 1969 two-cylinder model)",
+      "url": "https://en.wikipedia.org/wiki/Falling_cat_problem"
+    },
+    {
+      "title": "The Public Domain Review: Photographs of a Falling Cat (1894), Marey, 12 frames per second, no rotation at the start, settled by Kane and Scher 1969",
+      "url": "https://publicdomainreview.org/collection/photographs-of-a-falling-cat-1894"
+    },
+    {
+      "title": "Kane & Scher (1969) A dynamical explanation of the falling cat phenomenon, Int. J. Solids Structures 5(7):663-670",
+      "url": "https://people.nscl.msu.edu/~hergert/phy820_fs19/material/pdfs/Kane1969_A Dynamical Explanation of the Falling Cat Phenomenon.pdf"
+    },
+    {
+      "title": "Wikipedia: Cat righting reflex (tuck front legs and extend rear: front turns up to 90 degrees, rear as little as 10; then swap; tail not essential)",
+      "url": "https://en.wikipedia.org/wiki/Cat_righting_reflex"
+    },
+    {
+      "title": "UNC Charlotte: Greg Gbur on why cats land on their feet (bend-and-twist, tuck-and-turn, the upper body oriented first)",
+      "url": "https://science.charlotte.edu/?p=23297"
+    },
+    {
+      "title": "Yamaguchi University press release (2026-04-30): Higurashi et al., Torsional flexibility of the thoracic spine is superior to that of the lumbar spine in cats, The Anatomical Record, 2026-02-24, doi:10.1002/ar.70165",
+      "url": "https://ds0n.cc.yamaguchi-u.ac.jp/~celldesign/en_news/260430en/"
+    },
+    {
+      "title": "ScienceAlert: thoracic range of motion about three times lumbar; two cats dropped from about 1 m; front half first, rear lagging 94 ms and 72 ms",
+      "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet"
+    },
+    {
+      "title": "Smithsonian Magazine (2026-03-13): Yamaguchi University spine study, anterior trunk rotating first",
+      "url": "https://www.smithsonianmag.com/smart-news/how-do-cats-always-land-on-their-feet-researchers-examined-feline-spines-to-find-out-180988341/"
+    },
+    {
+      "title": "Popular Science: 'Weightless Man: Self-Rotation Techniques' (Wright-Patterson AFB, Oct 1962), the 'Cat Reflex' maneuver for astronauts",
+      "url": "https://www.popsci.com/why-did-air-force-play-with-cats-in-space/"
+    }
+  ],
+  "draft": [
+    "背中から落とした猫が、空中でくるりと回って、足から着地します。",
+    "でも空中には、蹴るための床がありません。",
+    "何にも触れずに回り出すことは、物理では起きないはずです。",
+    "1894年、マレーは落ちる猫を連続写真に撮りました。",
+    "手を離れた時は回っていないのに、落ちながら向きを変えていました。",
+    "鍵は、猫の体が硬い棒ではないことです。",
+    "猫は腰で体を曲げ、前と後ろを別々にひねります。",
+    "回転椅子で上半身をひねると、椅子は逆に回りますよね。",
+    "猫の前と後ろも、逆向きに回ります。",
+    "これだけでは打ち消し合って、向きは変わりません。",
+    "そこで猫は、前足を縮め、後ろ足を伸ばします。",
+    "スケートで腕を縮めると速く回るように、縮めた側は軽く回ります。",
+    "前半分が90度ほど回る間に、後ろは10度ほどしか戻りません。",
+    "次に足を入れ替えて、後ろ半分を回します。",
+    "回る勢いはゼロのまま、向きだけが180度変わるのです。",
+    "2026年、山口大学の研究が、この順番を確かめました。",
+    "猫の背骨は、胸のあたりが腰の約3倍ねじれます。",
+    "高速カメラでも、前が先に回り、後ろが0.1秒足らず遅れて続きます。",
+    "1962年、米空軍はこの技を、宇宙飛行士の向きの変え方にまとめました。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
