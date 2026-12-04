@@ -1,0 +1,105 @@
+{
+  "topic": "How an air conditioner heats a room by pulling heat out of freezing outdoor air (heat pump: the coldest possible temperature is -273 C, so even -20 C air still holds heat; heat only flows from warm to cold, so the outdoor unit makes refrigerant colder than the outside air by dropping its pressure through a narrow valve, like a spray can going cold; it absorbs heat from the air and boils into gas; the compressor squeezes the gas until it is hotter than the room, like a bicycle pump warming up; the indoor unit releases that heat as warm air and the refrigerant returns as liquid; electricity only moves heat, so one unit of electricity delivers about 3 to 5 units of heat over a heating season, versus 1 for an electric heater; the cold outdoor coil collects frost, so the unit periodically stops heating to melt it, which is why heating pauses in winter; cooling is the same loop run backwards)",
+  "why": "Candidates: (1) How the air conditioner heats a room in winter by taking heat from air below freezing: it is December, every Japanese viewer is running エアコン暖房 tonight and has seen the frosted outdoor unit and the heating that suddenly stops, the claim sounds impossible (heat from cold air), the answer is a beautiful loop animation (a cold liquid drinking heat from frosty air, a piston squeezing it hot, warm air pouring out), and it has two second-half payoffs (3 to 5 times more heat than the electricity used, and the mystery of the heating pausing = defrost). (2) How a Uniqlo self-checkout reads every tag in a basket at once (RFID anti-collision): strong product hook, but too close to our Suica battery-free card reel. (3) The Luhn check that catches a mistyped credit card number before you press send: a neat CS classic but one short trick, too thin for 90 seconds. Picked (1): known everyday product, seasonal and evergreen, the phenomenon itself moves from frame 1 (snow on a spinning outdoor fan, heat flowing in), every step has its own picture and a familiar example (spray can, bicycle pump, electric heater), and the defrost reveal answers something viewers have personally wondered about.",
+  "voice": "Konoha",
+  "instruction": "生活家電の仕組みを、テンポよく美しい映像で解説。冒頭（最初の3秒）はいきなり、雪が降る夜のベランダで霜のついた室外機のファンが回り、白く凍える外の空気から暖かいオレンジ色の熱の粒が吸い込まれ、壁を通ってパイプを走り、室内機から温風になって吹き出す画を大きく見せる（写実的な3Dのカットアウェイ）。タイトルカードやロゴは使わない。温度計の目盛りがマイナス273度まで伸びる画で『温度の底』を見せ、マイナス20度の位置にもまだ熱の粒が揺れている。熱が温かい側から冷たい側へだけ流れる矢印。以降は室外機と室内機をつなぐ冷媒のループを1つの断面図にして、各ステップで該当部分が光る：細い弁で冷媒が一気に青く冷える（スプレー缶が冷たくなる小さな挿絵）、ファンの風から熱の粒が冷媒に流れ込み液体が泡立ってガスになる、圧縮機のピストンがガスを押し縮めて赤く熱くなる（自転車の空気入れの挿絵）、室内機で熱を放して温風、液体に戻ってまた外へ。『1の電気で3から5の熱』は電気1マスと熱3〜5マスの棒の比較、電気ストーブは1対1。後半は室外機の熱交換器に霜が育つタイムラプス、暖房の温風が止まり熱が逆向きに室外機へ流れて霜が溶け湯気が立つ。最後に同じループの矢印が逆回りして夏の冷房に。暗いネイビーの背景に、熱は暖かいオレンジ、冷たさは青の2色だけ。",
+  "lines": [
+    "真冬のエアコンは、氷点下の外の空気で部屋を暖めています。",
+    "温度の底は、マイナス273度です。",
+    "だからマイナス20度の空気にも、熱は残っています。",
+    "ただ熱は、温かい所から冷たい所へしか流れません。",
+    "そこで室外機は、外より冷たい液体を作ります。",
+    "これがパイプの中を回る、冷媒です。",
+    "スプレーを吹き続けると、缶が冷たくなりますよね。",
+    "冷媒も細い弁で圧力を一気に下げ、外より冷たくします。",
+    "するとファンが送る外気から、熱が流れ込みます。",
+    "熱を吸った冷媒は、ガスになります。",
+    "次に圧縮機で、このガスを押し縮めます。",
+    "空気入れの筒が、押すと熱くなるのと同じです。",
+    "圧縮された冷媒は、部屋より熱いガスになります。",
+    "室内機でその熱を放すと、温風が出ます。",
+    "冷えた冷媒は液体に戻り、また外へ回ります。",
+    "つまり電気は熱を作らず、運ぶためだけに使われます。",
+    "だから1の電気で、平均3から5の熱を運べます。",
+    "電気ストーブは、1の電気で1の熱だけです。",
+    "ただ室外機は外より冷たいので、霜がつきます。",
+    "そこで時々暖房を止め、熱を外に回して溶かします。",
+    "冬に暖房がふっと止まるのは、霜取りです。",
+    "夏の冷房は、この流れを逆にしただけです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Panasonic: エアコンの仕組みを解説 (heating: refrigerant is depressurised in the outdoor expansion valve, becomes much colder than outside air, absorbs heat and evaporates even in midwinter; compressor makes it a hot gas that releases heat indoors and turns liquid)",
+      "url": "https://panasonic.jp/life/air/170110.html"
+    },
+    {
+      "title": "Panasonic: 冬の暖房時、エアコンが勝手に止まる原因は? (outdoor heat exchanger is colder than outside air so moisture freezes as frost; heat is sent back outdoors to melt it, warm air stops, up to about 12 minutes)",
+      "url": "https://panasonic.jp/aircon/contents/defrosting.html"
+    },
+    {
+      "title": "EIC 環境用語集: ヒートポンプ (refrigerant compressed and expanded in a loop; compressing a gas raises its temperature, lowering the pressure lowers it)",
+      "url": "https://www.eic.or.jp/ecoterm/?act=view&serial=2248"
+    },
+    {
+      "title": "Mitsubishi Electric: ズバ暖霧ヶ峰 (heating rated at -15 C outdoor, operates down to -25 C; dual on-defrost)",
+      "url": "https://www.mitsubishielectric.co.jp/home/kirigamine/special/zubadan/"
+    },
+    {
+      "title": "Mitsubishi Electric club-me: heat pumps take in heat from the air, compress it to a high temperature and warm the room",
+      "url": "https://www.mitsubishielectric.co.jp/club-me/knowledge/tour/01/index.html"
+    },
+    {
+      "title": "IEA, The Future of Heat Pumps: executive summary (one unit of electricity delivers three to five units of heat on average over the heating season)",
+      "url": "https://www.iea.org/reports/the-future-of-heat-pumps/executive-summary"
+    },
+    {
+      "title": "IEA, The Future of Heat Pumps: How a heat pump works (typical household COP around four)",
+      "url": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works"
+    },
+    {
+      "title": "Wikipedia: Air source heat pump (outdoor coil boils low-temperature refrigerant with ambient heat; COP 4-6 at 10 C, 1-4 below -8 C; defrost by reversing to cooling mode for a few minutes)",
+      "url": "https://en.wikipedia.org/wiki/Air_source_heat_pump"
+    },
+    {
+      "title": "NIST: SI units, temperature (0 K = -273.15 C, absolute zero)",
+      "url": "https://www.nist.gov/pml/weights-and-measures/si-units-temperature"
+    },
+    {
+      "title": "ENERGY STAR: How does a heat pump work? (even when it is really cold out there is still heat energy in the air)",
+      "url": "https://www.energystar.gov/products/ask-the-experts/how-does-heat-pump-work"
+    }
+  ],
+  "draft": [
+    "真冬のエアコンは、氷点下の外の空気から熱を集めています。",
+    "冷たい空気で、なぜ部屋が暖まるのでしょう。",
+    "温度の底は、マイナス273度です。",
+    "だからマイナス20度の空気にも、熱は残っています。",
+    "ただ熱は、温かい所から冷たい所へしか流れません。",
+    "そこで室外機は、外より冷たい液体を作ります。",
+    "パイプの中を回る、冷媒です。",
+    "スプレーを吹き続けると、缶が冷たくなりますよね。",
+    "冷媒も細い弁で圧力を一気に下げ、外より冷たくします。",
+    "するとファンが送る外気から、熱が流れ込みます。",
+    "熱を吸った冷媒は、ガスになります。",
+    "次に圧縮機で、このガスを押し縮めます。",
+    "空気入れの筒が、押すと熱くなるのと同じです。",
+    "冷媒は、部屋より熱いガスになります。",
+    "室内機でその熱を放すと、温風が出ます。",
+    "冷えた冷媒は液体に戻り、また外へ回ります。",
+    "電気は熱を作らず、運ぶためだけに使われます。",
+    "だから1の電気で、平均3から5の熱を運べます。",
+    "電気ストーブは、1の電気で1の熱だけです。",
+    "ただ、室外機は外より冷たいので、霜がつきます。",
+    "そこで時々暖房を止め、熱を外に回して溶かします。",
+    "冬に暖房がふっと止まるのは、霜取りです。",
+    "夏の冷房は、この流れを逆にしただけです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
