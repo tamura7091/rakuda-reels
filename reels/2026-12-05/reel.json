@@ -1,0 +1,72 @@
+{
+  "topic": "The Monty Hall problem: why switching doors doubles your chance to win the car (1/3 vs 2/3, the 100-door picture, the 1990 Parade column that drew about 10,000 letters incl. about 1,000 from PhDs, Erdős unconvinced until a computer simulation, and pigeons that learn to switch 96% of the time in a 2010 study while humans stay near 66%)",
+  "why": "Candidates: (1) Monty Hall problem: a famous experiment/math classic that almost everyone gets wrong, with a one-picture answer (100 doors, 98 swing open, one left) and a second surprise mid-reel (10,000 angry letters, Erdős) plus a punchline at the end (pigeons beat humans); doors and counters animate like the sort and double-slit reels that did best. (2) How Apple Find My locates an offline AirTag through strangers' iPhones: strong product mechanism with a map, but its core is public-key encryption again right after the DH and RSA reels. (3) How JPEG throws away most of a photo without you noticing: visual, but the 'wait, how?' is weaker and needs more maths. Picked (1): the strongest 'that cannot be right' feeling for a Japanese adult on the train, never covered on our channel, and every step is a moving picture of doors.",
+  "voice": "Konoha",
+  "instruction": "有名な確率パズルを、テンポよく美しい3D映像で解説。冒頭（最初の3秒）はいきなり、暗いステージに並ぶ大きな3枚の扉の1枚がギギッと開いてヤギが顔を出し、プレイヤーの手が別の扉へ移ると、その扉の奥で車のライトが光る画から。タイトルカードやロゴは使わない。各扉の上に確率の数字（1/3）を浮かべ、司会者がヤギの扉を開けたあと、残る2枚に「50%?」と表示してから、変えた側の扉の数字が2/3に膨らむ。中盤は1990年の雑誌コラムに手紙の束が雪崩のように積み上がり、カウンターが1万まで回る。そのうち1000通に博士帽のマークが付く。エルデシュの場面はモニター上でシミュレーションが高速で回り、『変える』の勝率グラフが2/3に収束する。後半の核心：扉を100枚に増やして格子状に並べ、プレイヤーの1枚だけ青く光らせ、司会者が98枚を連鎖的にバタバタ開けて最後の1枚だけ残す。最初の1枚の確率1/100は動かず、開いた98枚の確率の光が流れ込んで最後の1枚に集まる（99/100）。同じ流れを3枚に戻して見せる。最後はハトの実験：ハトが2つのキーをつつく画に、日ごとの『変えた割合』グラフが36%から96%へ伸び、人間の線は66%付近で横ばい。暗いネイビーの背景に、扉は木目、当たりの光は金色、プレイヤーの選択は青の2色アクセント。",
+  "lines": [
+    "選び直すだけで、当たる確率が2倍になります。",
+    "3つの扉の1つに車、残り2つはヤギです。",
+    "あなたが、1つ選びます。",
+    "答えを知る司会者が、残りからヤギの扉を1つ開けます。",
+    "そして、扉を変えるか聞きます。",
+    "残りは2つ、どちらも半々に見えます。",
+    "でも変えると、当たる確率は3分の2です。",
+    "1990年、雑誌でこう答えた女性に、約1万通の反論が届きました。",
+    "約1000通は、博士号を持つ人からでした。",
+    "大数学者エルデシュも、計算機で試すまで信じませんでした。",
+    "では、扉を100枚にします。",
+    "あなたの1枚が当たる確率は、100分の1です。",
+    "司会者はヤギの扉を98枚開け、1枚だけ残します。",
+    "最初の1枚は、何が開いても100分の1のままです。",
+    "司会者は当たりを、決して開けないからです。",
+    "だから残りの100分の99が、最後の1枚に集まります。",
+    "3枚でも同じで、残りの3分の2が、司会者の残した扉に移ります。",
+    "ところが、これをハトは解きます。",
+    "2010年の実験で、ハトは初日は36%しか変えませんでした。",
+    "30日後には、96%の回で変えていました。",
+    "200回練習した人間は、最後まで約66%でした。",
+    "ハトは理屈でなく、実際に当たった回数で学んだようです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Why Almost Everyone Gets the Monty Hall Probability Puzzle Wrong (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/why-almost-everyone-gets-the-monty-hall-probability-puzzle-wrong/"
+    },
+    {
+      "title": "Herbranson & Schroeder (2010), Are Birds Smarter Than Mathematicians? Pigeons Perform Optimally on a Version of the Monty Hall Dilemma, J. Comp. Psychol. 124(1):1-13 (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3086893"
+    }
+  ],
+  "draft": [
+    "扉を変えるだけで、当たる確率が2倍になります。",
+    "3つの扉の1つに車、残り2つはヤギです。",
+    "あなたが1つ選ぶと、",
+    "答えを知る司会者が、残りからヤギの扉を1つ開けます。",
+    "そして、扉を変えますか、と聞きます。",
+    "残りは2つ、どちらも半々に見えます。",
+    "でも変えると、当たる確率は3分の2です。",
+    "1990年、雑誌でこう答えた女性に、約1万通の反論が届きました。",
+    "約1000通は、博士号を持つ人からでした。",
+    "大数学者エルデシュも、計算機で試すまで信じませんでした。",
+    "では扉を100枚にします。",
+    "あなたの1枚が当たる確率は、100分の1。",
+    "司会者はヤギの扉を98枚開け、1枚だけ残します。",
+    "最初の1枚は、何が開いても100分の1のままです。",
+    "司会者は当たりを、決して開けないからです。",
+    "だから残りの100分の99が、最後の1枚に集まります。",
+    "3枚でも同じで、残りの3分の2が、司会者の残した扉に移ります。",
+    "ところが、これをハトは解きます。",
+    "2010年の実験で、ハトは初日は36%しか変えませんでしたが、",
+    "30日後には96%の回で変えていました。",
+    "200回練習した人間は、最後まで約66%でした。",
+    "ハトは理屈でなく、実際に当たった回数で学んだようです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
