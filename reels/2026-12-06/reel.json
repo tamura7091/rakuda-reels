@@ -1,0 +1,85 @@
+{
+  "topic": "How engineers rotate a 46,000-tonne bridge into place over a live railway (horizontal swivel construction: built parallel beside the tracks so trains never stop, then turned onto them; the Baoding, China span of 2019, 263.6 m, turned 52.4 degrees in 68 minutes over the Beijing-Guangzhou Railway; Hong Kong's Fanling Bypass would have needed 120+ night shifts and up to 2 years over the tracks, but was rotated into place in 2 nights; the whole T-shaped balanced span rests on one spherical hinge, 6.5 m across in Baoding, like a hip joint; counterweights trim the centre-of-gravity offset to 1 cm; PTFE (Teflon) pads and grease bring measured friction to 2-5% of the weight; steel strands wrapped round the turntable rim are pulled by hydraulic jacks, so a 7,200-t span started turning with a pull under 1% of its weight; slower than a clock's minute hand; afterwards the hinge is concreted so it never turns again)",
+  "title": "巨大な橋を空中で回す方法",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/AXTy3If2jKw",
+    "views": 2200000,
+    "days": 4,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Candidates (YouTube Shorts found by recent upload and views; Reddit was blocked from this runner): (1) 'Why China Spun a 46,000-Ton Bridge Over 21 Tracks' https://www.youtube.com/shorts/AXTy3If2jKw : 2.2M views in 3-4 days on a channel whose shorts usually get 1K-10K (an outlier of 200x+). In Japan only one small Japanese-made short on it (85K, China Trends); no Japanese explainer of how the hinge, the Teflon and the pull actually work. (2) 'How Engineers Build Bridge Pillars 60 Feet Underwater' https://www.youtube.com/shorts/yjWYgiy8RsM : 5.9M in 7 days on a channel usually at 1K-10K, the strongest signal, but the subject (cofferdams, Akashi Kaikyo caissons, the bridge that grew 1 m) already went round Japan big (2.1M, 877K, 595K Japanese shorts). (3) 'How a stapler works inside' https://www.youtube.com/shorts/WY_1QT6iTdc : 1.5M in 13 days on a channel usually at 10K-60K; fresh in Japan (largest Japanese explainer 31K) but the reveal (the anvil turns for pinning) is a small life-hack, a weaker 'wait, what'. (4) 'Why Do Ballet Dancers Beat Up New Shoes?' https://www.youtube.com/shorts/8-Ye2BbAwIU : 2.7M in 3 days, but already done in Japan (11M, 5.4M). (5) 'How A Wankel Rotary Engine Works' https://www.youtube.com/shorts/IP7Ks7PzOvk : 3.4M in a month on a 30K-subscriber channel; Mazda's rotary is well-worn ground in Japan. (6) 'How Does A 20-Ton Anchor Hold A 200,000-Ton Giant Ship?' https://www.youtube.com/shorts/q7oMX6y53KY : 302K in 2 days, near its channel's usual; already covered in Japanese (229K). Pick (1): the opening picture is the strongest of all (a bridge as long as a city block swinging through the air over a railway, which looks impossible), it has not been explained in Japan, Japanese viewers love 土木のスゴ技 shorts (the Akashi shorts above prove the appetite), and every step animates: the bridge built beside the tracks, the T balanced like a seesaw, a single 6.5 m ball joint, Teflon pads, strands winding off the rim, a clock hand for the speed. Our own version adds what the original lacks: the Hong Kong numbers (120+ nights vs 2 nights), the measured friction, the under-1% pull, the hinge concreted at the end, and familiar Japanese examples (frying-pan Teflon, a hip joint, pushing a door at its edge, the minute hand).",
+  "voice": "Konoha",
+  "instruction": "土木のスゴ技を、テンポよく迫力ある3Dで解説。冒頭（最初の3秒）はいきなり、夜明け前の空撮で、長さ約260mの白い斜張橋（中央に1本の主塔、左右にケーブルが張られた桁）が、真下の何本もの線路の上を、主塔を軸にゆっくり大きく旋回していく画から。線路には電車のライトが走っている。タイトルカードやロゴは使わない。重さ「46,000t」の数字を橋の横に大きく。次に、線路の横に線路と平行に橋が組まれていき、完成後に回って線路をまたぐまでをタイムラプス風に。香港の比較は、カレンダーのマスが120晩分埋まっていく画と、2晩だけの画を左右に並べる。核心は主塔の足元の断面カットアウェイ：T字形の橋がやじろべえのように左右で釣り合い、その全重量が直径6.5mの球面の関節（上下のお椀が重なった形、股関節の図を小さく添える）1点に集まる矢印。重心マーカーがずれ、重りのブロックが載ると1cmまで中心に寄る。関節のすき間に白いテフロンの板がずらりと並び、グリースが光る。摩擦のメーターが2〜5%を指す。土台の円盤の外周にワイヤーが巻かれ、油圧ジャッキが引くとワイヤーがほどけながら円盤が回る（ドアの端を押す小さな図を添える）。7200tの橋の重さの棒と、1%未満の引く力の細い棒を並べて比べる。終盤は時計の長針と橋の回転を並べ、橋の方がずっと遅い。最後に関節のすき間へコンクリートが流し込まれ、ロックのマークが付く。暗いネイビーの背景に、コンクリートのグレーと、力や動きを示す1色のオレンジのアクセント。",
+  "lines": [
+    "巨大な建造物が、空中でくるりと回りました。",
+    "重さ4万6000トンの、巨大な橋です。",
+    "2019年、中国で本当にあった工事です。",
+    "真下は、止められない幹線の線路です。",
+    "線路の上で組めば、そのたび電車を止めます。",
+    "だから線路の横に平行に作り、完成後に回して載せます。",
+    "香港の例では真上で組むと深夜作業が120晩以上、最悪2年かかる計算でした。",
+    "回す方法なら線路の上に架けるのは、たった2晩です。",
+    "では4万6000トンを、どう回すのか。",
+    "橋は、左右の重さが釣り合うT字形です。",
+    "全重量を、たった1つの関節で支えます。",
+    "直径6.5メートルの股関節のような、球面の関節です。",
+    "傾けば倒れるので重りで重心のずれを、1センチまで詰めます。",
+    "関節のすき間には、フライパンと同じテフロンの板とグリース。",
+    "滑らせる力は重さの、わずか2〜5%です。",
+    "しかも引くのは、土台の外周に巻いたワイヤーです。",
+    "ドアの端を押すと軽いのと同じ、てこの力です。",
+    "別の7200トンの橋は重さの1%にも満たない力で、回り出しました。",
+    "冒頭の橋は68分かけて、52.4度。",
+    "時計の長針より、ずっとゆっくりです。",
+    "最後は関節をコンクリートで固め、二度と回らない橋になります。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "China Daily: China's new architectural wonder: a 46,000-tonne bridge rotates successfully (Xinhua, July 30, 2019)",
+      "url": "https://www.chinadaily.com.cn/a/201907/30/WS5d3fdee1a310d83056401c5e.html"
+    },
+    {
+      "title": "Civil Engineering and Development Department, Hong Kong: Practice Notes on Horizontal Bridge Rotation Method for Viaduct Construction Across Existing Railway Lines",
+      "url": "https://www.cedd.gov.hk/filemanager/eng/content_22/Practice%20Notes%20on%20Horizontal%20Bridge%20Rotation%20Method%20for%20Viaduct%20Construction%20Across%20Existing%20Railway%20Lines_Final.pdf"
+    },
+    {
+      "title": "Shao et al. (2022), Research on the critical technique of synchronous rotation construction with large angle for T-shape curve rigid frame bridge, Scientific Reports 12:1530",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8795154"
+    },
+    {
+      "title": "Chemours: Teflon nonstick coatings for cookware are based on PTFE",
+      "url": "https://teflon.com/en/consumers/teflon-coatings-cookware-bakeware"
+    }
+  ],
+  "draft": [
+    "巨大な橋が、空中でくるりと回りました。",
+    "重さは、4万6000トン。",
+    "2019年、中国で本当にあった工事です。",
+    "真下は、止められない幹線の線路です。",
+    "線路の上で組めば、そのたび電車を止めることになります。",
+    "そこで線路の横に平行に作り、完成してから回して載せます。",
+    "香港の例では、真上で組むと深夜作業が120晩以上、最悪2年かかる計算でした。",
+    "回す方法なら、線路の上に架けるのは、たった2晩。",
+    "では、4万6000トンをどう回すのか。",
+    "橋は、左右の重さが釣り合うT字形です。",
+    "その全重量を、たった1つの関節で支えます。",
+    "直径6.5メートル、股関節のような、球面の関節。",
+    "傾けば倒れるので、重りで重心のずれを、1センチまで詰めます。",
+    "関節のすき間には、フライパンと同じテフロンの板と、グリース。",
+    "滑らせる力は、重さのわずか2〜5%。",
+    "しかも引くのは、土台の外周に巻いたワイヤー。",
+    "ドアの端を押すと軽いのと同じ、てこの力です。",
+    "別の7200トンの橋は、重さの1%にも満たない力で回り出しました。",
+    "冒頭の橋は、68分かけて52.4度。",
+    "時計の長針より、ずっとゆっくりです。",
+    "最後は関節をコンクリートで固め、二度と回らない橋になります。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
