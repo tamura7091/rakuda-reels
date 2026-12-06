@@ -6,8 +6,11 @@ nobody's computer on.
 Every day a GitHub Action ([.github/workflows/reel.yml](.github/workflows/reel.yml)) runs on Naoki's
 Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no model API keys:
 
-1. **Topic and script**: Claude Code researches what is interesting and going viral in explainer shorts, picks a topic
-   not in [history.json](history.json), checks the facts on primary sources and writes the script by Rakuda's own
+1. **Topic and script**: Claude Code finds a short that went viral outside Japan in the last few weeks (views far above
+   its channel's usual) and makes our own original version of it for Japanese viewers, localized and not yet seen in
+   Japan; the topic need not be serious, virality is the point (Naoki 2026-12-06; `reel.json` `inspiration`, kept in
+   history.json so a source is never reused). It picks a topic
+   not in [history.json](history.json), writes the on-screen title (`title`, 「〜する方法」「〜の仕組み」), checks the facts on primary sources and writes the script by Rakuda's own
    script rules ([prompts/script.md](prompts/script.md)).
    Then Gemini (gemini-pro-latest, `GEMINI_API_KEY`, Naoki's personal key) rewrites the lines into natural spoken
    Japanese ([tools/naturalize.mjs](tools/naturalize.mjs)); the rewrite is kept only when the facts' numbers, the four
@@ -17,9 +20,9 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
 2. **Edit**: the Rakuda engine (private repo, checked out read-only with a deploy key) reads it with an ElevenLabs
    voice, exactly as 「AIに全部おまかせ」 does ([tools/project.mjs](tools/project.mjs)), then `pipeline.py hear` (plan,
    design, every section's visual built and reviewed by its director, captions, sound) and `export`.
-   Every reel has BGM: project.json turns on the engine's BGM plugin (one instrumental from Openverse, CC0 or CC BY,
-   ducked under the voice) 3 dB above Rakuda's usual level (`bgm_db: 3`, since 2026-11-29: the Voyager reel's ambient track could not be heard), and only a track with a heard beat or melody (`bgm_beat`: the engine measures its pulse and skips a drone the voice would mask; the run prints the track, its pulse and the level, and stops when there is no music). Earlier Naoki chose the usual level over 6 dB quieter (added 2026-11-24 for low
-   impressions; `bgm_db` in project.json moves it). A CC BY track's credit is added to the caption ([tools/credit.mjs](tools/credit.mjs)). The engine's
+   Every reel has BGM, as every Rakuda video does: the engine picks one instrumental from Openverse (CC0 or CC BY),
+   only a track with a heard beat or melody, ducked under the voice (the run prints the track and its pulse, and stops
+   when there is no music). A CC BY track's credit is added to the caption ([tools/credit.mjs](tools/credit.mjs)). The engine's
    local "Claude Code" mode sends every model call to the claude CLI.
    Every export's frames are rendered on 12 runners at once ([render.yml](.github/workflows/render.yml) started by
    [tools/render.sh](tools/render.sh)); a runner has no GPU and alone renders heavy scenes at about 1.5 frames/s,
@@ -52,14 +55,15 @@ Each run's summary has a timing table (model calls per engine step, export frame
 
 The repo is public so Actions minutes are free; nothing private is in it.
 
-## The look: 上テキスト (pattern E, since 2026-11-29)
+## The look: 上テキスト with a title (Rakuda's default since 2026-12-06)
 
-project.json `layout: "top"` (engine template.html): a small spaced label and the spoken line sit at the top inside
-the Reels safe zone, over a black fade; the line's last phrase (after its last 、) is on a white bar in black; the
-visual fills the frame below (key objects in y 560-1500). Every reel also hands the editor a house instruction
-([tools/project.mjs](tools/project.mjs) `HOUSE`): world-class finish, real photos and real data (maps from map data,
-space from real orbits), measured lift-out highlights with the rest dimmed, no yellow marker, no blue rim on the Earth.
-reel.json `plugins` turns on more engine plugins for one reel.
+The reels' look is every Rakuda video's default now (Naoki 2026-12-06: anyone using Rakuda gets the same experience),
+so this repo sets none of it: the engine lays every voice-only video out 上テキスト (`pipeline.layout`, template.html),
+holds every edit to the house bar (`QUALITY`: world-class finish, real photos and real data, measured lift-out
+highlights with the rest dimmed, no yellow marker, no blue rim on the Earth) and always adds BGM with a heard beat.
+On screen: the title big and bold at the top inside the Reels safe zone the whole reel (reel.json `title`, 「〜する方法」
+「〜の仕組み」), the spoken line under it in white with its last phrase on a white bar, a black fade, the visual filling
+the frame below (key objects in y 560-1500). reel.json `plugins` turns on more engine plugins for one reel.
 
 ## A script written by hand, and a set posting time
 

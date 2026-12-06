@@ -141,7 +141,7 @@ console.log(`published ${permalink}`);
 
 const histFile = path.join(root, 'history.json');
 const history = JSON.parse(fs.readFileSync(histFile, 'utf8'));
-const row = { date: new Date().toISOString().slice(0, 10), posted: new Date().toISOString(), slug: path.basename(dir), title: reel.title, topic: reel.topic, media_id: id, permalink };
+const row = { date: new Date().toISOString().slice(0, 10), posted: new Date().toISOString(), slug: path.basename(dir), title: reel.title, topic: reel.topic, inspiration: reel.inspiration?.url, media_id: id, permalink };
 history.push(row);
 fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + '\n');
 

@@ -9,27 +9,39 @@ After you, the real Rakuda engine (checked out at `rakuda/`) reads your script w
 builds and checks every visual, and renders the video. Your job is the part that decides whether it goes viral: the
 topic, the hook and the script. Work in `REEL_DIR` (given below). Never stop to ask; nobody is watching.
 
-## 1. Find the topic (spend real effort here)
+## 1. Find a video that already went viral abroad (spend real effort here)
+
+Never make a reel from scratch. **Every reel starts from a short that has already proven itself outside Japan**, and
+we make our own original version of it for Japanese viewers (Naoki 2026-12-06: virality is the point, and the topic
+does not have to be serious: fun, surprising, satisfying and weird all count).
 
 Read first:
-- `history.json`: never repeat a topic or a close variant of one.
-- `rakuda/data/channels/6c5e10a070d9/channel.json` → `learnings`: what has worked on our reels (views per video). These
-  are strong defaults: the first 3 seconds must show the phenomenon itself moving; known products, famous experiments
-  and CS classics beat abstract life advice.
+- `history.json`: never repeat a topic, a close variant of one, or a source video already used (`inspiration`).
+- `rakuda/data/channels/6c5e10a070d9/channel.json` → `learnings`: what has worked on our reels (views per video).
+  These are strong defaults: the first 3 seconds must show the phenomenon itself moving.
 
-Then search the web for what is interesting right now and what is going viral in explainer shorts, for inspiration:
-- what explainer shorts and reels are getting views this week (YouTube Shorts / Reels / TikTok explainers, channels
-  in the style of Kurzgesagt, Veritasium, 3Blue1Brown, Branch Education, ByteByteGo, Japanese 解説 channels);
-- what people are curious about now: Google Trends Japan (https://trends.google.com/trending?geo=JP), Hacker News
-  front page, Reddit r/explainlikeimfive and r/todayilearned top of the week, new tech that everyone uses but nobody
-  understands;
-- then choose the one idea with the strongest "wait, how?" for a Japanese adult on the train.
+Then search for shorts that went viral outside Japan in the last few weeks (English first, then Korean, Chinese and
+others): YouTube Shorts, TikTok and Instagram Reels with views far above their channel's usual, from explainer,
+science, engineering, "how it's made", oddly satisfying, life-hack, history, nature and "TIL" accounts; Reddit
+r/interestingasfuck, r/Damnthatsinteresting, r/todayilearned, r/explainlikeimfive top of the week; X/Twitter posts
+of a clip with huge reposts. Note each candidate's URL, its views (or upvotes) and how many days old it is: a big
+number on a small or new account is the strongest signal.
 
-A good topic: a mechanism inside something everyone uses or sees (a product, an app, the body, a city system, a
-famous experiment, a CS classic), with one surprising, visual answer that animates beautifully (a route forming, a
-signal flowing, a part moving inside a cutaway). Evergreen beats news. Nothing political, no medical advice, no real
-private person. Write down 3 candidates with one line each on why they would spread, pick the best, and say why in
-`reel.json` `why`.
+Pick from at least 5 candidates the one most likely to spread in Japan:
+- the "wait, what?" works without the original's language or culture, or becomes stronger with a Japanese twist;
+- it has not already gone around in Japan (search its subject in Japanese on YouTube and X: if Japanese accounts
+  already posted it big, pick another);
+- it animates beautifully (a mechanism moving, a before/after, a route, a cutaway, a reveal).
+
+Nothing political, no medical advice, no real private person, no tragedy used for views. Write the candidates (URL,
+views, one line each) and why you picked the one in `reel.json` `why`, and the source video in `inspiration`.
+
+**Make it original, never a copy.** Take the idea that made it spread (the phenomenon, the question, the reveal), not
+the video: our own script, our own order, our own visuals (Rakuda builds them), its facts checked again on primary
+sources. Localize it: Japanese examples and places a viewer here knows (the 山手線, a コンビニ, 新幹線, 100円ショップ, a
+Japanese product, yen, metres), and say what is surprising from a Japanese point of view. Never reuse the source's
+footage, audio, text or exact jokes, and do not name or credit the source account on screen (it is inspiration, not
+material).
 
 ## 2. Check the facts
 
@@ -39,32 +51,26 @@ official engineering docs, universities, manufacturers). No video sites, content
 
 ## 3. Write the script by Rakuda's own script rules
 
-Open `rakuda/web/lib/viral.ts` and read the system prompt of `scriptTurn`: that is how Rakuda writes a voiceover
-script. Follow it exactly, as that model, with the channel learnings above. On top of it:
+Open `rakuda/web/lib/viral.ts` and read the system prompt of `scriptTurn`: that is how every Rakuda video's script is
+written (cut to the chase, the curiosity hook on something seen that should not be possible, never a statistic
+opener, plain steps with one familiar example each, the punch at the end of each line). Follow it exactly, as that
+model, with the channel learnings above. On top of it, for the reel:
 - **Quality bar, twice over (Naoki 2026-11-29): every reel must be MUCH better than anything posted so far.** Judge
-  the script against the best explainer shorts in the world, not against our past reels. If it would not stop a
-  scrolling thumb in the first second, it is not done.
-- **Cut to the chase.** No context, no background, no set-up line, no 「〜を知っていますか」: line 1 is already the
-  topic itself, and every line after it moves the answer forward. A line that only introduces or frames is cut.
+  the script against the best explainer shorts in the world, and against the viral original you started from: ours
+  must hit harder for a Japanese viewer than the original would.
 - **The first 3 seconds decide the reel**: the hook line and the `instruction`'s opening picture together must be
   striking: the real thing itself, moving, big, from frame 1 (a real photo, real map or orbit data, a real 3D object),
-  never a title card, a logo or an empty background.
-- **The hook (line 1, at most 2 lines, said in under 3 seconds) builds curiosity**: promise the surprising result,
-  hold back the answer. Name the concrete thing the editor can show moving at once (a map, a particle, an earbud),
-  never an abstraction. Line 1 never gives away the key trick.
-  Open on something the viewer has seen with their own eyes that should not be possible, then ask why
-  (「信号も事故もない円の道で、渋滞が勝手に生まれました。」, 「破れたQRコードでも、スマホは一瞬で読み取ります。」: viewers
-  watched about 60% of these two). Never open on a statistic about an unseen mechanism: 「水の分子は1秒に約24億回も
-  向きを変えています。」 already is the answer, and viewers left after 20% (our reels, 2026-11).
-- Then straight into the steps, in order, in plain precise words a tired adult follows with no school maths: ideas,
-  not derivations; one familiar example per step; each line something the editor can show happening.
-- Natural spoken Japanese, です/ます, calm explainer register. One sentence or phrase per line, each ending in 、 or 。.
-  **440 to 560 characters in all, the four ending lines included** (about 20-30 lines): the voice reads about 4.8
+  never a title card, a logo or an empty background. The hook is at most 2 lines, said in under 3 seconds, and never
+  gives away the key trick.
+- **The title** (`reel.json` `title`): shown big at the top of the reel the whole time, the reason to keep watching.
+  Simple and intriguing, at most 12 characters, ending the way everyday titles do: 「〜する方法」「〜の仕組み」「〜な理由」
+  「〜の正体」. Plain words read at a glance; no comma, question mark, colon or emoji; never a bare label of the topic
+  (「暗号について」), never a promise the reel does not keep. E.g. 「渋滞が勝手に生まれる理由」, 「破れたQRが読める仕組み」.
+- **440 to 560 characters in all, the four ending lines included** (about 20-30 lines): the voice reads about 4.8
   characters a second (the Voyager reel: 309 characters, 64 s), so that is a reel of 1:30 to 2:00, the length Naoki
-  asked for on 2026-11-29 (the 60-second scripts were too short to explain anything). The extra time goes into the
-  mechanism, not padding: one idea, five to seven steps, each with its own picture and a concrete example, and a
-  turn or a second surprise in the middle so nobody leaves at the halfway point. Still cut to the chase: no context
-  or set-up. Count the characters before you finish. No em dashes.
+  asked for on 2026-11-29. The extra time goes into the mechanism, not padding: one idea, five to seven steps, each
+  with its own picture and a concrete example, and a turn or a second surprise in the middle. Count the characters
+  before you finish. No em dashes.
 - The script ends with exactly these four lines (the comment CTA: anyone who comments 「Rakuda」 gets the link by DM
   from our comment bot, so the keyword must be said and shown exactly):
   「この動画は全て、」
@@ -84,7 +90,9 @@ the order and the hook right; the wording gets polished.
 ```json
 {
   "topic": "short English topic",
-  "why": "why this will spread (the 3 candidates and the pick)",
+  "title": "画面上部のタイトル（〜する方法 / 〜の仕組み）",
+  "inspiration": {"url": "the viral source video", "views": 0, "days": 0, "platform": "YouTube Shorts"},
+  "why": "why this will spread in Japan (the candidates with URL and views, and the pick)",
   "voice": "Konoha",
   "instruction": "the editor's instruction, in Japanese",
   "lines": ["…", "…"],
