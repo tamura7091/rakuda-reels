@@ -1,0 +1,101 @@
+{
+  "topic": "How a vending machine tells a fake coin from a real one, told through Japan's 500-won scam (the Korean 500-won coin had the same 26.5 mm size and the same 75/25 cupronickel as the 1982 500-yen coin and was worth about a tenth; only the weight differed, 7.7 g vs 7.2 g, so shaved won coins fooled weight-checking machines and paid out change in 1999; in 2000 Japan changed the coin's metal to nickel-brass; a coin mech rolls the coin past coils whose alternating magnetic field induces eddy currents in it, the same physics as an IH hob, and how they flow depends on the metal, diameter and thickness, leaving a fingerprint in the coil signal that is compared with genuine coins, rejects drop to the return cup; the 2021 bicolor-clad coin (ring plus 3-layer core) has a new fingerprint, which is why some machines could not take it at first; in 2025 won coins still turn up in shop tills, fooling people instead of machines)",
+  "title": "自販機が偽物を見抜く理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/w_d6MNppr-g",
+    "views": 6000000,
+    "days": 10,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Candidates (YouTube Shorts uploaded in the last ~3 weeks, found via YouTube search with views and channel baselines; Reddit was blocked from this runner): (1) 'How a Vending Machine Filters Fake Coins' https://www.youtube.com/shorts/w_d6MNppr-g : 6.0M views in 10 days (2D animation explainer channel, 192K subs). (2) 'How You Invented the Mechanical Pencil' https://www.youtube.com/shorts/bKEWpFk_1I0 : 1.0M in 2 days on a 10K-subscriber channel whose shorts usually get 30K-250K, the strongest outlier; Japanese twist (Sharp, Kuru Toga) is strong but the click mechanism is a mild 'wait, what' and Japanese shorts on it already reached 1.88M and 86K. (3) 'I Can Make You See Colours That Don't Exist!' https://www.youtube.com/shorts/bxoDrbW3oMs : 1.8M in 3 weeks, channel usually 40K-350K; but it is a stare-for-20-seconds illusion, the opposite of a moving first 3 seconds. (4) 'The Crazy Invention of Matches' https://www.youtube.com/shorts/4c2IIetPx7Q : 3.2M in 3 weeks, channel usually 0.5-1.5M; a history montage with little mechanism. (5) 'How a River Becomes the Hoover Dam' https://www.youtube.com/shorts/Cvvc0m8bix0 : 0.9M in 2 days, channel usually ~200K; an American landmark with no Japanese hook. (6) 'Why Do Planes Land Sideways?' https://www.youtube.com/shorts/CqujBeOerUc : 316K, near its channel's usual. Pick (1): Japan is the vending-machine country (about 3.9 million machines and automatic service machines, JVMA 2023), everyone has had a coin spat back, and Japan has its own real story that the original lacks: the 500-won scam of 1999, where a coin of the same size and same metal, shaved to the same weight, made machines pay out change, which is why the 500-yen coin changed metal in 2000 and again in 2021 (and why new coins did not work in some machines at first). Searched in Japanese: only small AI explainer shorts on how coin mechs work (max about 26K views), none big, and none links the mechanism to the won scam. It animates beautifully: the two coins overlaid and matching, a scale tipping by 0.5 g, a coin shaved, the machine paying out, a coin rolling past glowing coils, eddy-current swirls like an IH hob, a waveform fingerprint matched or rejected, the bicolor coin's layers exploding apart. The ending gives a second twist: today the won coins fool shop staff, not machines.",
+  "voice": "Konoha",
+  "instruction": "日本人なら誰でも使う自販機の、中身の技術をテンポよく解説。冒頭（最初の3秒）はいきなり、夜の街角で光る日本の飲料自販機の投入口のアップに、銀色の硬貨が1枚吸い込まれ、次の瞬間おつり口から硬貨がジャラジャラ出てくる画から。タイトルカードやロゴは使わない。次に500円玉と500ウォン玉（実物の写真か忠実な3D）を左右に並べ、重ねると直径26.5mmでぴったり一致する。天びんにそれぞれを載せると、ウォン玉側が0.5g分だけ沈む。ウォン玉が削られて天びんが水平に戻り、自販機が500円と表示しておつりを出す。2000年に500円玉の色（金属）が変わる画。核心は自販機の断面カットアウェイ：硬貨が斜めのレールを転がり、横のコイルが光る。コイルから出る磁力線が向きを入れ替えながら波打ち、硬貨の中に渦巻きの電流が生まれる（IHコンロの上の鍋に同じ渦が生まれる小さな図を添える）。白銅・ニッケル黄銅など金属ごとに違う波形の信号がオシロスコープ風に描かれ、指紋のように見える。本物の指紋の帯と重ねて、合えば硬貨は奥の筒へ、外れれば返却口へ落ちる分岐を動きで見せる。2021年の新500円玉はリングと3層の板が分解して浮かぶ3D。最後はラーメン屋のレジのトレーの中に1枚だけ混ざったウォン玉にスポットライト。暗いネイビーの背景に、硬貨の銀と金、信号や電流を示す1色のシアンのアクセント。",
+  "lines": [
+    "日本中の自販機が、まんまとだまされました。",
+    "犯人は1999年の、韓国の500ウォン玉です。",
+    "500円玉と同じ大きさで同じ金属なのに、価値は約10分の1。",
+    "違うのは重さだけで、ウォン玉が0.5グラム重いんです。",
+    "削って重さを合わせると自販機は500円と認め、おつりまで出しました。",
+    "そこで2000年に、500円玉は金属そのものを変えました。",
+    "では自販機は、金属の違いをどう見分けるのか。",
+    "硬貨が転がる通り道の横に、コイルがあります。",
+    "コイルは、向きが入れ替わり続ける磁場を出します。",
+    "金属が通ると、中に渦のような電流が生まれます。",
+    "IHコンロが鍋を温めるのと、同じ仕組みです。",
+    "渦の流れ方は、金属や大きさや厚みで変わります。",
+    "それがコイルの信号に、硬貨ごとの指紋を残します。",
+    "自販機は指紋を本物と比べ、外れた硬貨は返却口へ。",
+    "重さはごまかせても、金属はごまかせません。",
+    "2021年の新500円玉は、2色の金属と3層の板を組み合わせました。",
+    "しばらく使えない自販機があったのは、新しい指紋をまだ知らなかったから。",
+    "ところが今、ウォン玉にだまされているのは、人間の方です。",
+    "2025年も、ラーメン屋のレジから見つかっています。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Finance Japan: Circulating coins (500 yen: cupronickel 1982-1999 7.20 g, nickel-brass 2000-2021 7.00 g, bicolor clad 2021- 7.10 g; all 26.5 mm)",
+      "url": "https://www.mof.go.jp/english/policy/currency/coin/circulating_coins/list.htm"
+    },
+    {
+      "title": "Bank of Korea: Introduction to coins (500 won: 75% copper, 25% nickel, 26.50 mm, 7.70 g, first issued June 12, 1982)",
+      "url": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400113"
+    },
+    {
+      "title": "Ministry of Finance Japan: New 500 yen coin, bicolor clad (two colours, three layers) of nickel-brass, cupronickel and copper, issued from Nov 1, 2021",
+      "url": "https://www.mof.go.jp/policy/currency/coin/211001.html"
+    },
+    {
+      "title": "Financial News (FNN report, Nov 2025): 500 won vs 500 yen, 26.5 mm, 7.7 g; 1999 shaved won coins in vending machines; 2025 cases at a ramen shop, bathhouse, gas station",
+      "url": "https://en.fnnews.com/news/202511211249088450"
+    },
+    {
+      "title": "Impress Watch: New 500 yen coin is a ring-shaped part plus a three-layer part of different metals, so it looks two-coloured",
+      "url": "https://www.watch.impress.co.jp/docs/news/1362914.html"
+    },
+    {
+      "title": "Hackaday: Coin acceptors are higher tech than you think (induction coils read the coin's material as it rolls past)",
+      "url": "https://hackaday.com/2022/04/10/coin-acceptors-are-higher-tech-than-you-think"
+    },
+    {
+      "title": "Financial Field: Why the new 500 yen coin did not work in vending machines (the coin-sorting sensor must be updated to recognise it)",
+      "url": "https://financial-field.com/living/entry-238740/2"
+    },
+    {
+      "title": "PBS NOVA: How do induction stoves work? (alternating magnetic field induces eddy currents in the pan)",
+      "url": "https://www.pbs.org/wgbh/nova/article/how-induction-stoves-work/"
+    },
+    {
+      "title": "Nihon Shokuryo Shimbun: JVMA, vending machines and automatic service machines in Japan at end-2023: 3,931,900",
+      "url": "https://news.nissyoku.co.jp/flash/1033194"
+    }
+  ],
+  "draft": [
+    "日本中の自販機が、ある硬貨にだまされました。",
+    "1999年、韓国の500ウォン玉です。",
+    "500円玉と同じ大きさ、同じ金属で、価値は約10分の1。",
+    "違うのは重さだけで、ウォン玉が、0.5グラム重いんです。",
+    "削って重さを合わせると、自販機は500円と認め、おつりまで出しました。",
+    "2000年、500円玉は金属そのものを、変えました。",
+    "では自販機は、金属の違いをどう見分けるのか。",
+    "硬貨が転がる通り道の横に、コイルがあります。",
+    "コイルは、向きが入れ替わり続ける磁場を出します。",
+    "金属が通ると、中に渦のような電流が生まれます。",
+    "IHコンロが鍋を温めるのと、同じ仕組みです。",
+    "渦の流れ方は、金属や大きさ、厚みで変わります。",
+    "それがコイルの信号に、硬貨ごとの指紋を残します。",
+    "自販機は指紋を本物と比べ、外れた硬貨は、返却口へ。",
+    "重さはごまかせても、金属は、ごまかせません。",
+    "2021年の新500円玉は、2色の金属と3層の板を、組み合わせました。",
+    "しばらく使えない自販機があったのは、新しい指紋を、まだ知らなかったから。",
+    "ところが今、ウォン玉にだまされているのは、人間の方です。",
+    "2025年も、ラーメン屋のレジから、見つかっています。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
