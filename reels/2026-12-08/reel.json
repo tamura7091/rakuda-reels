@@ -1,0 +1,72 @@
+{
+  "topic": "How a train turns corners with no steering wheel and both wheels locked to one solid axle (the treads are cones, about 1 in 20: on a curve the wheelset shifts outward, so the outer wheel rolls on its fat part and the inner on its thin part, and one turn carries the outer wheel farther, like a paper cup rolling in a circle; one lap of the Yamanote Line makes the outer rail about 7 m longer than the inner; a car needs a differential, a train needs geometry; the same cone pushes a drifting wheelset back to the centre on straight track, but overshoots, so it snakes side to side (hunting), violently at high speed, which is why Shinkansen wheels used a gentler 1/40 taper; on sharp curves the cone cannot make up the difference and the wheels slip, which is the squeal you hear)",
+  "title": "電車の車輪が斜めな理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/km4WmNgo9Js",
+    "views": 2558067,
+    "days": 26,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Candidates (YouTube Shorts search, Shorts filter, with channel baselines; checked 2026-12-08): (1) 'Why Flat Train Wheels Dont Work.' https://www.youtube.com/shorts/km4WmNgo9Js : 2.56M views in 26 days on a channel whose other shorts get 6K-75K (one at 431K), a ~40x outlier; a second channel's 'Why Train Wheels Aren't Flat' https://www.youtube.com/shorts/C0g6AATrjbQ got 444K in the same weeks, so the topic itself is spreading. (2) 'How Engineers Build Bridge Pillars 60 Feet Underwater.' https://www.youtube.com/shorts/yjWYgiy8RsM : 7.0M in 9 days, but we posted a bridge-construction reel (the swivel bridge) on 2026-12-07. (3) 'How fast does Jupiter spin?' https://www.youtube.com/shorts/kLsDD3MvOWY : 1.8M in 3 days, a single number with no mechanism. (4) 'How Does Your Seatbelt Know When to Lock?' https://www.youtube.com/shorts/Zu_Fc62eH8E : 183K in 1 day, good mechanism but a smaller signal. (5) 'What Sound Does a Basketball Make When You Dribble?' https://www.youtube.com/shorts/9664V6yMgSg : 1.06M in 3 days from a big sports academy, no Japanese angle. (6) 'Why Airplane Tires Don't Explode When They Land' https://www.youtube.com/shorts/d_kpR0KOXg0 : 218K in 6 days. (7) 'Why do my knees crack' 9.2M: medical, skipped. Pick (1): Japan is the country of trains, everyone has ridden the 山手線 and heard the キーッ on a sharp curve, yet nobody has looked at the wheels; the 'wait, what' (no steering, wheels locked together, still turns) needs no language. Japanese twist the original lacks: one lap of the Yamanote Line makes the outer rail about 7 m longer, the paper-cup demo every viewer can try at a コンビニ table, the Shinkansen's gentler 1/40 taper against hunting, and the squeal explained as the moment the trick runs out. Searched in Japanese (電車 車輪 カーブ / なぜ曲がれる): only small AI explainer shorts, the biggest about 3.6K views, and long videos at most 18K; nothing big, and none ties it to the Shinkansen and the squeal. It animates beautifully: a cutaway wheelset on a curve, the contact point sliding across the cone, two wheels' traces of different lengths, a paper cup rolling in a circle, a snaking path on straight track.",
+  "voice": "Konoha",
+  "instruction": "鉄道の仕組みをテンポよく解説。冒頭（最初の3秒）はいきなり、山手線のような銀と黄緑の電車が大きくカーブを曲がっていく画を、車輪の高さの真横ローアングルから。車輪がレールの上を回っているのがはっきり見える。タイトルカードやロゴは使わない。次に車両が透けて、左右の車輪が1本の車軸でつながった輪軸だけが光って浮かぶ（左右が一緒に回ることを、両輪に同じ印をつけて同時に回して見せる）。カーブの上から見た図で、外側と内側のレールの長さの差を2本の線が伸びて比べる。山手線の路線図の輪をなぞり、外側のレールが約7m長いと数字が出る。車のタイヤが別々の速さで回る小さな比較。核心は輪軸の正面断面のクローズアップ：車輪の踏面が外へ向かって細くなる円錐であることを、傾きを誇張した線で見せる。横に倒した紙コップが机の上で円を描いて転がる画。カーブで輪軸が外側へ数ミリずれ、接触点（光る点）が外側の車輪では太い所、内側では細い所に移り、同じ1回転で外側の軌跡が長く伸びて輪軸が自然に内側へ向く。直線でずれた輪軸が押し戻される。後半はその押し戻しが行きすぎて、上から見た輪軸の軌跡が蛇のようにくねくね揺れ、速度メーターが上がると揺れが大きくなる。新幹線の車輪の断面で傾きが1/20から1/40に半分になる。最後は急カーブで車輪とレールの接点から火花のような光と音の波が出る。暗いネイビーの背景に、鉄の銀と、接触点・軌跡を示す1色のイエローのアクセント。",
+  "lines": [
+    "電車には、ハンドルがありません。",
+    "左右の車輪も、1本の鉄の棒で固定されています。",
+    "なのに、カーブを曲がれます。",
+    "カーブでは、外側の車輪ほど長く走ります。",
+    "山手線1周で、外側のレールは約7メートル長くなります。",
+    "車なら左右のタイヤが別々に回って、この差を吸収します。",
+    "でも電車の車輪は、左右同じ回数しか回れません。",
+    "秘密は、車輪の形です。",
+    "車輪は平らではなく、外へ向かって細くなっています。",
+    "20進んで1下がる、ゆるい傾きです。",
+    "横に倒した紙コップは、転がすと勝手に曲がりますよね。",
+    "あれと同じです。",
+    "カーブに入ると、車輪は少し外側へずれます。",
+    "外側の車輪は太いところ、内側は細いところで転がります。",
+    "同じ1回転でも、太い方が遠くまで進むので、",
+    "勝手に内側へ曲がるんです。",
+    "まっすぐな所でずれても、太い側が押し戻します。",
+    "ところが、この形には弱点があります。",
+    "押し戻すと行きすぎて、車輪は左右に揺れ続けます。",
+    "これが蛇行動で、速いほど激しくなり、脱線の危険もあります。",
+    "だから新幹線の車輪は、傾きを半分の40分の1にしてきました。",
+    "逆に急カーブでは、傾きだけでは差を埋めきれません。",
+    "あのキーッという音は、車輪がレールの上を滑る音です。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Practical Engineering (Grady Hillhouse, licensed civil engineer): Why Are Rails Shaped Like That? (solid-axle wheelsets turn together; cars use a differential; on a curve the outer wheel rides on the larger-diameter part of its tread; conical wheels self-centre; hunting can slam trucks side to side and derail)",
+      "url": "https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that"
+    },
+    {
+      "title": "Wikipedia: Wheelset (rail transport) (wheels have a conical taper of about 1 in 20 to follow curves with less chance of flange contact)",
+      "url": "https://en.wikipedia.org/wiki/Wheelset_(rail_transport)"
+    },
+    {
+      "title": "Wikipedia: Hunting oscillation (conical treads steer the wheelset; Klingel 1883; above a critical speed the oscillation grows and can be violent, risking derailment; Shinkansen trucks used less-conical wheels to go faster)",
+      "url": "https://en.wikipedia.org/wiki/Hunting_oscillation"
+    },
+    {
+      "title": "Tanifuji & Sakuyama (Niigata Univ. / JR East), JSME Int. J. Ser. 3, 31(2), 1988: The characteristics of wheel wear in Shinkansen electric cars, in case of conical-shaped wheels with a conicity of 1/40",
+      "url": "https://www.jstage.jst.go.jp/article/jsmec1988/31/2/31_2_457/_article/-char/en"
+    },
+    {
+      "title": "乗りものニュース: 鉄道の車輪は真っ平らじゃない（踏面勾配は一般に1/20程度、フランジ側が太い、紙コップを転がすと曲がるのと同じ原理）",
+      "url": "https://trafficnews.jp/post/665263"
+    },
+    {
+      "title": "新潟市 鉄道資料館資料: 軌間 1067mmは明治以来の在来線、1435mmは新幹線 (Yamanote Line 1,067 mm gauge; one closed lap turns the track 360 degrees, so the outer rail is longer by 2π x about 1.1 m = about 7 m)",
+      "url": "https://www.city.niigata.lg.jp/akiha/about/kankou/rail/museum/guide.files/rail.pdf"
+    },
+    {
+      "title": "Thompson et al., University of Southampton: A state of the art review of curve squeal noise (tonal squeal in sharp curves from stick-slip due to lateral creepage, i.e. wheels slipping across the rail)",
+      "url": "https://eprints.soton.ac.uk/421407/"
+    }
+  ]
+}
