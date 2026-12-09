@@ -16,9 +16,20 @@ we make our own original version of it for Japanese viewers (Naoki 2026-12-06: v
 does not have to be serious: fun, surprising, satisfying and weird all count).
 
 Read first:
-- `history.json`: never repeat a topic, a close variant of one, or a source video already used (`inspiration`).
-- `rakuda/data/channels/6c5e10a070d9/channel.json` → `learnings`: what has worked on our reels (views per video).
-  These are strong defaults: the first 3 seconds must show the phenomenon itself moving.
+- `performance/brief.md` and `performance/selection.json`: the current feedback and experiment selection. Use mature,
+  same-account results as evidence, including weak examples; shared/collaboration distribution is not a standalone
+  Rakuda baseline. Missing retention or conversion data is unknown, not zero. Views suggest a hypothesis, not its cause.
+- `history.json`: never repeat an exact topic or a source video already used (`inspiration`). Related topics are allowed
+  when they test a successful mechanism with a genuinely different question, explanation and source.
+- The editing engine receives the same measured feedback as channel learnings.
+  Hacozy and overseas winners provide creative hypotheses, not same-account performance proof.
+
+Follow the selection's `instruction` and `mode` (`test` or `explore`); use its `references`, `low_references` and
+`evidence` without treating them as a proven recipe. Follow a family/variable when supplied; otherwise choose and
+record one creative variable and mechanism family that the evidence can reasonably inform. Record a falsifiable hypothesis: which single creative
+change should improve which available outcome, and why. Use a reference slug from the supplied same-account selection
+or null when no eligible reference exists. Never invent metrics, references or confidence. Keep the main mechanism
+stable while changing the selected variable so the next result can teach us something.
 
 Then search for shorts that went viral outside Japan in the last few weeks (English first, then Korean, Chinese and
 others): YouTube Shorts, TikTok and Instagram Reels with views far above their channel's usual, from explainer,
@@ -51,17 +62,26 @@ official engineering docs, universities, manufacturers). No video sites, content
 
 ## 3. Write the script by Rakuda's own script rules
 
-Open `rakuda/web/lib/viral.ts` and read the system prompt of `scriptTurn`: that is how every Rakuda video's script is
-written (cut to the chase, the curiosity hook on something seen that should not be possible, never a statistic
-opener, plain steps with one familiar example each, the punch at the end of each line). Follow it exactly, as that
-model, with the channel learnings above. On top of it, for the reel:
+Use the house narration rules supplied in your system instructions (from `rakuda/web/lib/viral.ts` `scriptTurn`): that is how the voiceover is written (cut to the chase, the curiosity hook on something seen that should not be possible, never a statistic
+opener, plain steps with one familiar example each, the punch at the end of each line). Follow those narration rules with the measured feedback above. On top of it, for the reel:
 - **Quality bar, twice over (Naoki 2026-11-29): every reel must be MUCH better than anything posted so far.** Judge
   the script against the best explainer shorts in the world, and against the viral original you started from: ours
   must hit harder for a Japanese viewer than the original would.
+- **Choose the opening before writing the body**: draft three genuinely different hook + opening-picture pairs.
+  Compare the visible prediction each invites, the unanswered question, and the evidence in `performance/brief.md`.
+  Select one that tests the chosen variable; record the candidates, selected index and a concise reason in `opening`.
+  Copy its complete hook exactly into `lines[0]` and its opening picture into `instruction`.
+  A high view count does not prove a hook caused success. If evidence is sparse, label the choice a hypothesis.
 - **The first 3 seconds decide the reel**: the hook line and the `instruction`'s opening picture together must be
   striking: the real thing itself, moving, big, from frame 1 (a real photo, real map or orbit data, a real 3D object),
-  never a title card, a logo or an empty background. The hook is at most 2 lines, said in under 3 seconds, and never
-  gives away the key trick.
+  never a title card, a logo or an empty background. Keep the hook on one short line, said in under 3 seconds, and never
+  gives away the key trick. Describe what the viewer can see or predict, not an announcement of today's topic.
+- **Build a causal curiosity chain**: begin with a concrete question and a prediction viewers can make; show a visible
+  test; reveal the surprising result; let that result raise the next question. Repeat this chain through the explanation
+  until the central question is paid off before the CTA. Each non-final beat's `next_question` must exactly equal the next beat's `question`. Every step must cause the next, not merely follow it.
+  Write at least two connected beats. Record the question, prediction, visual test, reveal and next question for each chain in `beats`, then make `lines` and
+  `instruction` deliver those same beats in that order. The final beat's `next_question` may be null once answered.
+  The pictures must expose the test/result (a comparison, changed condition, cutaway or motion), not decorate narration.
 - **The title** (`reel.json` `title`): shown big at the top of the reel the whole time, the reason to keep watching.
   Simple and intriguing, at most 12 characters, ending the way everyday titles do: 「〜する方法」「〜の仕組み」「〜な理由」
   「〜の正体」. Plain words read at a glance; no comma, question mark, colon or emoji; never a bare label of the topic
@@ -69,8 +89,9 @@ model, with the channel learnings above. On top of it, for the reel:
 - **440 to 560 characters in all, the four ending lines included** (about 20-30 lines): the voice reads about 4.8
   characters a second (the Voyager reel: 309 characters, 64 s), so that is a reel of 1:30 to 2:00, the length Naoki
   asked for on 2026-11-29. The extra time goes into the mechanism, not padding: one idea, five to seven steps, each
-  with its own picture and a concrete example, and a turn or a second surprise in the middle. Count the characters
-  before you finish. No em dashes.
+  with its own picture and a concrete example, and a turn or a second surprise in the middle. Remove unrelated
+  statistics, history, grand claims and repeated explanations. Earn the requested length with a second visible test,
+  a useful counterexample or a deeper causal step, never padding. Count the characters before you finish. No em dashes.
 - The script ends with exactly these four lines (the comment CTA: anyone who comments 「Rakuda」 gets the link by DM
   from our comment bot, so the keyword must be said and shown exactly):
   「この動画は全て、」
@@ -81,9 +102,8 @@ model, with the channel learnings above. On top of it, for the reel:
 Read the whole script aloud in your head as the viewer: cut every line that does not earn its place, sharpen every
 word. Rewrite until it is the best version you can make.
 
-After you, Gemini rewrites the lines into natural spoken Japanese (tools/naturalize.mjs; it keeps your facts, numbers
-and order, and the last phrase of each line after its last 、 is the one shown on the white bar). So get the facts,
-the order and the hook right; the wording gets polished.
+GPT-6.1 writes the final natural spoken Japanese itself. The selected hook, causal order, factual conditions and
+numbers must already be right in the final output; a second model does not rewrite them.
 
 ## 4. Write `REEL_DIR/reel.json`
 
@@ -93,6 +113,26 @@ the order and the hook right; the wording gets polished.
   "title": "画面上部のタイトル（〜する方法 / 〜の仕組み）",
   "inspiration": {"url": "the viral source video", "views": 0, "days": 0, "platform": "YouTube Shorts"},
   "why": "why this will spread in Japan (the candidates with URL and views, and the pick)",
+  "experiment": {
+    "hypothesis": "If we change X, outcome Y should improve because Z; unproven until measured",
+    "reference_slug": null,
+    "variable": "one creative variable chosen using the selection instruction",
+    "family": "the selected mechanism family"
+  },
+  "opening": {
+    "candidates": [
+      {"hook": "短い第一声", "visual": "最初に見える具体的なテスト"},
+      {"hook": "別の第一声", "visual": "別の見せ方"},
+      {"hook": "第三の第一声", "visual": "第三の見せ方"}
+    ],
+    "selected_index": 0,
+    "reason": "Measured evidence or explicitly labeled hypothesis; why this tests the chosen variable"
+  },
+  "beats": [
+    {"question": "What needs explaining?", "prediction": "What will viewers expect?",
+     "visual_test": "What condition changes on screen?", "reveal": "What actually happens?",
+     "next_question": "What does that result make us ask next?"}
+  ],
   "voice": "Konoha",
   "instruction": "the editor's instruction, in Japanese",
   "lines": ["…", "…"],

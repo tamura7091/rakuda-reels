@@ -4,19 +4,17 @@ A daily Japanese explainer reel for the **@rakuda.studio** Instagram, made by th
 nobody's computer on.
 
 Every day a GitHub Action ([.github/workflows/reel.yml](.github/workflows/reel.yml)) runs on Naoki's
-Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no model API keys:
+Claude plan for editing/review (`CLAUDE_CODE_OAUTH_TOKEN`), and OpenAI API for GPT-6.1 scripts (`OPENAI_API_KEY`); no Rakuda credits:
 
-1. **Topic and script**: Claude Code finds a short that went viral outside Japan in the last few weeks (views far above
-   its channel's usual) and makes our own original version of it for Japanese viewers, localized and not yet seen in
-   Japan; the topic need not be serious, virality is the point (Naoki 2026-12-06; `reel.json` `inspiration`, kept in
-   history.json so a source is never reused). It picks a topic
-   not in [history.json](history.json), writes the on-screen title (`title`, 「〜する方法」「〜の仕組み」), checks the facts on primary sources and writes the script by Rakuda's own
-   script rules ([prompts/script.md](prompts/script.md)).
-   Then Gemini (gemini-pro-latest, `GEMINI_API_KEY`, Naoki's personal key) rewrites the lines into natural spoken
-   Japanese ([tools/naturalize.mjs](tools/naturalize.mjs)); the rewrite is kept only when the facts' numbers, the four
-   Rakuda lines and the length (440-560 characters, a 1:30-2:00 reel since 2026-11-29) hold, and the draft stays in reel.json `draft`. The rules on top of
-   Rakuda's (2026-11-29): quality MUCH higher than past reels, cut to the chase (no context or set-up line), and a
-   striking first 3 seconds showing the real subject moving.
+1. **Topic and script**: GPT-6.1 (`gpt-6.1-sol`, high reasoning) researches at least five overseas viral candidates
+   with hosted web search, chooses a new source absent from [history.json](history.json), checks facts on primary
+   sources, and writes the final spoken Japanese itself ([tools/script.mjs](tools/script.mjs), [prompts/script.md](prompts/script.md)).
+   It reads fresh measured feedback, chooses one creative hypothesis/variable, compares three hook + picture pairs,
+   and writes at least two connected **prediction → visible test → reveal → next question** beats. The selected opening
+   and ordered visual tests go to the real editor, not just unused metadata. Every script must pass its contract before
+   voice/rendering: 440–560 characters (the requested 90–120 seconds), exact CTA, eligible experiment reference, distinct
+   hooks and complete beats. Source URLs must appear in actual research output. A rejected draft gets one GPT-6.1 repair;
+   otherwise the run stops. Gemini does not rewrite the daily script. Manual committed scripts still run as supplied.
 2. **Edit**: the Rakuda engine (private repo, checked out read-only with a deploy key) reads it with an ElevenLabs
    voice, exactly as 「AIに全部おまかせ」 does ([tools/project.mjs](tools/project.mjs)), then `pipeline.py hear` (plan,
    design, every section's visual built and reviewed by its director, captions, sound) and `export`.
@@ -55,6 +53,35 @@ Each run's summary has a timing table (model calls per engine step, export frame
 
 The repo is public so Actions minutes are free; nothing private is in it.
 
+## Performance feedback (2026-12-09)
+
+[Reel performance](.github/workflows/performance.yml) runs independently every four hours and on manual dispatch,
+including while a reel waits in the posting queue. It uses the existing `IG_TOKEN` to read Instagram `views`, likes and
+comments for automation posts from history, verifies the owning account, and commits only [timestamped public-facing
+observations](performance/snapshots.json). No private saves, shares, reach or watch-time data, tokens, or raw API errors
+are written to this public repository. Instagram API views can differ from UI counts, Facebook totals and boosted views.
+
+- Checkpoints at 24h, 72h and 7d retain the first actual observation within six hours after the target. Schedules can be
+  late: actual age and timestamp are always retained; missed historical checkpoints stay missing. Meta metrics can lag
+  up to 48h. Missing counts never become zero; a failed lookup keeps the earlier observation with its original timestamp.
+- Comparisons require at least three current-length (440–560 characters), same-account automation posts in a matching
+  checkpoint window; stale observations, declared collaborations and old shorter scripts are excluded. Without that
+  cohort, 7–28-day lifetime totals are exploratory context only, never an age-normalized success claim. Old shorter
+  outliers such as the quartz reel remain separately labeled creative context. Hacozy is not a Rakuda numeric baseline.
+- Before generation, `node tools/performance.mjs brief` derives ignored `performance/brief.md` and `selection.json`.
+  The script receives measured upper/lower examples and recorded experiment outcomes, with sample-size and uncertainty
+  caveats. The published-post sequence reserves one in four slots for exploration; the rest test one variable when comparable evidence exists. Views alone
+  do not prove retention, a causal winning hook, or conversion.
+- `node tools/performance.mjs apply <channel.json>` replaces the frozen learning text in the CI copy of `CHANNEL_JSON`
+  with current observations/caveats (under the engine's 3000-character limit), preserving channel rules and settings.
+  Thus script and editing read the same feedback. It does not modify the production channel or a queued reel.
+
+Test without posting: `node --test tests/*.test.mjs`; with `IG_TOKEN`, `node tools/performance.mjs`; then
+`node tools/performance.mjs brief` and `OPENAI_API_KEY=… node tools/script.mjs work/preview` (OpenAI API usage applies).
+[Check reel tools](.github/workflows/check.yml) runs contracts and JS syntax checks on code changes. A full render is
+still checked by the existing final-review gate. API references: [Meta media insights](https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights),
+[OpenAI web search](https://developers.openai.com/api/docs/guides/tools-web-search).
+
 ## The look: 上テキスト with a title (Rakuda's default since 2026-12-06)
 
 The reels' look is every Rakuda video's default now (Naoki 2026-12-06: anyone using Rakuda gets the same experience),
@@ -90,11 +117,12 @@ post.mjs leaves under each reel). `node tools/post.mjs --comment <media_id>` add
 
 | Secret | What | Where it came from |
 |---|---|---|
+| `OPENAI_API_KEY` | GPT-6.1 research and final script via Responses API (API usage billed separately) | Kaminari `OPENAI_API_KEY`, encrypted GitHub Actions secret |
 | `CLAUDE_CODE_OAUTH_TOKEN` | Claude Code on the Claude plan (1 year) | `claude setup-token` ([tools/connect.sh](tools/connect.sh)) |
 | `IG_TOKEN` | Meta system user "Rakuda Reels Publisher" (Rakuda business), app "Rakuda Reels", never expires; also Kaminari `RAKUDA_IG_TOKEN` and the Rakuda server's Fly secret `IG_TOKEN` (comment DMs) | Business settings → System users → トークンを生成 ([tools/connect.sh](tools/connect.sh) `ig`) |
 | `ELEVENLABS_API_KEY` | the voice | Kaminari `RAKUDA_ELEVENLABS_API_KEY` |
 | `RAKUDA_DEPLOY_KEY` | read-only deploy key of tamura7091/rakuda | generated for this repo |
-| `CHANNEL_JSON` | the channel's learnings (what worked on our reels), for the engine | rakuda/data/channels/6c5e10a070d9/channel.json |
+| `CHANNEL_JSON` | channel identity/rules; CI learning text is refreshed from measured performance | rakuda/data/channels/6c5e10a070d9/channel.json |
 
 ## Run by hand
 

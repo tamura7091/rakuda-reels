@@ -1,0 +1,580 @@
+{
+  "version": 1,
+  "posts": {
+    "18351351016284217": {
+      "media_id": "18351351016284217",
+      "slug": "2026-11-06",
+      "title": "How a battery-free Suica card talks to the ticket gate",
+      "posted": "2026-11-06T18:50:24+0000",
+      "permalink": "https://www.instagram.com/reel/DfaSLW9jk0U/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 424,
+      "hook": [
+        "Suicaの中には、電池が入っていません。",
+        "なのにタッチすると、0.2秒以内に支払いまで終わります。",
+        "カードの縁には、アンテナが何周も巻かれています。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 785.23,
+        "views": 3406,
+        "likes": 27,
+        "comments": 3
+      }
+    },
+    "18119862902013206": {
+      "media_id": "18119862902013206",
+      "slug": "2026-11-07-0703",
+      "title": "How an optical mouse knows it moved (a tiny camera comparing photos of your desk)",
+      "posted": "2026-11-06T23:11:08+0000",
+      "permalink": "https://www.instagram.com/reel/DfawUGTjb8-/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 400,
+      "hook": [
+        "普通のマウスの裏では、1秒に1500枚、写真が撮られています。",
+        "でも写っているのは、ただの机です。",
+        "裏の穴の奥には、とても小さなカメラがあります。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 780.89,
+        "views": 2024,
+        "likes": 23,
+        "comments": 2
+      }
+    },
+    "18093875630228191": {
+      "media_id": "18093875630228191",
+      "slug": "2026-11-11",
+      "title": "How two strangers agree on a secret key while everyone is listening (Diffie-Hellman key exchange, the paint-mixing trick behind HTTPS)",
+      "posted": "2026-11-10T16:17:31+0000",
+      "permalink": "https://www.instagram.com/reel/DfkUIWmDGvb/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 420,
+      "hook": [
+        "盗み聞きされたまま、",
+        "二人だけの合言葉を作れます。",
+        "スマホの鍵マークの裏で、毎日使われている仕組みです。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 691.78,
+        "views": 1773,
+        "likes": 22,
+        "comments": 1
+      }
+    },
+    "17916506106551589": {
+      "media_id": "17916506106551589",
+      "slug": "2026-11-13",
+      "title": "Why traffic jams appear out of nowhere (the 2008 Japanese ring-road experiment: 22 cars, no bottleneck, a jam wave moving backward)",
+      "posted": "2026-11-12T16:50:49+0000",
+      "permalink": "https://www.instagram.com/reel/DfphiSHDLRh/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 401,
+      "hook": [
+        "信号も事故もない円の道で、",
+        "渋滞が勝手に生まれました。",
+        "2008年、名古屋大学などの実験です。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 643.22,
+        "views": 2133,
+        "likes": 20,
+        "comments": 1
+      }
+    },
+    "17886693684652607": {
+      "media_id": "17886693684652607",
+      "slug": "2026-11-14",
+      "title": "Why a torn or dirty QR code still scans (finder patterns plus Reed-Solomon error correction: data stored as points on a line, so missing points can be redrawn)",
+      "posted": "2026-11-13T16:05:35+0000",
+      "permalink": "https://www.instagram.com/reel/DfsBJuICRy_/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 420,
+      "hook": [
+        "破れたQRコードでも、スマホは一瞬で読み取ります。",
+        "消えた部分は、どこから戻ってくるのでしょう。",
+        "まずカメラは、3つの角にある大きな四角を探します。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 619.98,
+        "views": 884,
+        "likes": 11,
+        "comments": 1
+      }
+    },
+    "17958167511337932": {
+      "media_id": "17958167511337932",
+      "slug": "2026-11-17",
+      "title": "How a microwave oven heats food (the electric field flips about 2.45 billion times a second, twisting water molecules until their friction becomes heat; ice can't turn so it barely heats; reflected waves make hot and cold spots, which is why the plate spins)",
+      "posted": "2026-11-16T18:04:44+0000",
+      "permalink": "https://www.instagram.com/reel/Dfz9MuGiDyB/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 371,
+      "hook": [
+        "電子レンジの中で、水の分子は1秒に約24億回も向きを変えています。",
+        "火を使わずに温まる秘密は、この動きです。",
+        "奥のマグネトロンという部品が、電波を出します。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 545.99,
+        "views": 2166,
+        "likes": 15,
+        "comments": 1
+      }
+    },
+    "18120302573042855": {
+      "media_id": "18120302573042855",
+      "slug": "2026-11-10",
+      "title": "How Face ID sees your face in 3D (30,000 invisible infrared dots and how their sideways shift becomes a depth map)",
+      "posted": "2026-11-21T11:45:07+0000",
+      "permalink": "https://www.instagram.com/reel/DgAJuwzjAdc/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 404,
+      "hook": [
+        "iPhoneは顔を向けるたび、あなたの顔に3万個以上の点を打っています。",
+        "でもその点は、目には一つも見えません。",
+        "画面上の黒い部分に、小さな投光器が隠れています。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 432.32,
+        "views": 9187,
+        "likes": 102,
+        "comments": 1
+      }
+    },
+    "18005292437805692": {
+      "media_id": "18005292437805692",
+      "slug": "2026-11-12",
+      "title": "How a flat Starlink dish tracks satellites racing across the sky without moving (phased array beam steering by tiny timing delays)",
+      "posted": "2026-11-22T10:01:40+0000",
+      "permalink": "https://www.instagram.com/reel/DgCirsPisT5/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 410,
+      "hook": [
+        "動かない板が、",
+        "秒速7キロを超える衛星を追いかけています。",
+        "スターリンクのアンテナです。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 410.04,
+        "views": 2440,
+        "likes": 21,
+        "comments": 1
+      }
+    },
+    "17982652379920207": {
+      "media_id": "17982652379920207",
+      "slug": "2026-11-14-2324",
+      "title": "How a plane lands in thick fog when the pilots cannot see the runway (ILS: two radio beams with a low and a high tone, and the plane flies where both sound equally loud)",
+      "posted": "2026-11-23T10:01:49+0000",
+      "permalink": "https://www.instagram.com/reel/DgFHgmgj8gs/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 414,
+      "hook": [
+        "霧で滑走路が見えなくても、旅客機はまっすぐ着陸できます。",
+        "見えない滑走路を、どうやって見つけるのでしょう。",
+        "鍵は、滑走路の向こう端に並ぶアンテナです。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 386.04,
+        "views": 3223,
+        "likes": 69,
+        "comments": 1
+      }
+    },
+    "18439304155198230": {
+      "media_id": "18439304155198230",
+      "slug": "2026-11-18",
+      "title": "Why a Shinkansen entering a tunnel makes a boom at the far exit, and why the 500 Series got a 15 m kingfisher-inspired nose (the train pushes a pressure wave ahead at the speed of sound; how loud the exit boom is depends on how suddenly the air was pushed; a nose whose cross-section grows at a steady pace pushes gently)",
+      "posted": "2026-11-25T10:29:44+0000",
+      "permalink": "https://www.instagram.com/reel/DgKUSVDh0Jg/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 427,
+      "hook": [
+        "新幹線がトンネルに入ると、出口で「ドン」と爆音が鳴ります。",
+        "列車は、まだ出口に着いてもいないのにです。",
+        "列車は、トンネルの空気を押し込みます。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 337.58,
+        "views": 536,
+        "likes": 7,
+        "comments": 1
+      }
+    },
+    "18117495668155392": {
+      "media_id": "18117495668155392",
+      "slug": "2026-11-19",
+      "title": "How a quartz watch counts one second (a tuning-fork-shaped quartz crystal bends when voltage is applied and rings 32,768 times a second; 32,768 is 2 to the 15th, so halving the count 15 times gives exactly one pulse a second that steps the second hand; Seiko's 1969 Quartz Astron was the first quartz wristwatch)",
+      "posted": "2026-11-26T12:20:09+0000",
+      "permalink": "https://www.instagram.com/reel/DgNFrAnCbB9/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 412,
+      "hook": [
+        "腕時計の中では、水晶が1秒に3万回以上も震えています。",
+        "しかも、その回数はわざと半端な数なのです。",
+        "中にあるのは、音叉の形に削った小さな水晶です。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 311.74,
+        "views": 71098,
+        "likes": 482,
+        "comments": 12
+      }
+    },
+    "17905384629378854": {
+      "media_id": "17905384629378854",
+      "slug": "2026-11-27",
+      "title": "How Japan's earthquake early warning makes your phone ring seconds before the shaking arrives (quakes send a fast weak P wave at about 7 km/s and a slow strong S wave at about 4 km/s; seismographs near the epicenter catch the P wave, JMA computes the source and strength at once, and the alert travels as an electric signal at nearly light speed, outrunning the S wave)",
+      "posted": "2026-11-28T10:02:21+0000",
+      "permalink": "https://www.instagram.com/reel/DgR_iHZzcwE/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 294,
+      "hook": [
+        "グラッと揺れる数秒前に、スマホの警報が鳴りだします。",
+        "まだ揺れていないのに、なぜわかるのでしょう。",
+        "地震の揺れは、速さのちがう2つの波で広がります。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 266.03,
+        "views": 481,
+        "likes": 1,
+        "comments": 1
+      }
+    },
+    "18199058539394329": {
+      "media_id": "18199058539394329",
+      "slug": "2026-11-29-voyager",
+      "title": "Voyager 1 becomes the first spacecraft one light-day from Earth (Nov 18, 2026): light takes 1.3 s to the Moon, about 4 h to Neptune and another 20 h to Voyager; a command takes a day to arrive and the reply another day; its plutonium battery loses about 4 W a year and it still sends a signal",
+      "posted": "2026-11-29T11:17:31+0000",
+      "permalink": "https://www.instagram.com/reel/DgUs6wMR7Ok/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 309,
+      "hook": [
+        "果てしない宇宙の彼方から、今も届く信号があります。",
+        "1977年9月5日に打ち上げられた、ボイジャー1号です。",
+        "2026年11月18日、地球から1光日に到達しました。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 240.78,
+        "views": 390,
+        "likes": 6,
+        "comments": 1
+      }
+    },
+    "18121400504061367": {
+      "media_id": "18121400504061367",
+      "slug": "2026-11-29",
+      "title": "Why car wheels look like they spin backwards on video (the wagon-wheel effect: video is about 24 still photos a second; between photos the wheel turns, and since every spoke looks the same the brain links each spoke to the nearest one; if the wheel turns just short of one spoke spacing per frame, each spoke lands just behind where its neighbour was, so the wheel seems to creep backwards; exactly one spacing per frame and it looks frozen)",
+      "posted": "2026-11-30T10:00:47+0000",
+      "permalink": "https://www.instagram.com/reel/DgXI9Gst4YR/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 309,
+      "hook": [
+        "走る車のタイヤが、動画だと逆向きに回って見えます。",
+        "前に進んでいるのに、なぜでしょう。",
+        "動画は、1秒に24枚ほどの写真をパラパラ漫画のようにつないだものです。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 218.06,
+        "views": 840,
+        "likes": 3,
+        "comments": 1
+      }
+    },
+    "17937568947422325": {
+      "media_id": "17937568947422325",
+      "slug": "2026-12-01-rsa",
+      "title": "The Nov 2026 rumor that an AI lab broke RSA-2048: how RSA works (multiplying two huge primes is instant, recovering them from the 617-digit product is practically impossible; HTTPS certificates and software updates rely on it), the real AI result behind the noise (RSA-896 factored Sept 19 2026 with Claude-ported GPU code, up to 2,048 GPUs for about 10 days; RSA-2048 needs about 35 billion times that work by the GNFS heuristic, about a billion years on the same fleet), no evidence as of Nov 30, and what to do if it ever falls (forged sites and updates; post-quantum ML-KEM, standardized by NIST in Aug 2024 and already used by Chrome and iOS 26; keep devices updated)",
+      "posted": "2026-12-01T09:55:59+0000",
+      "permalink": "https://www.instagram.com/reel/DgZtLtdgooY/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 558,
+      "hook": [
+        "ネットの安全を守る暗号が、AIに破られたかもしれません。",
+        "先週末、この噂が世界中に広まりました。",
+        "イーロン・マスク氏も、何人かから聞いたと反応しています。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 194.14,
+        "views": 1301,
+        "likes": 9,
+        "comments": 1
+      }
+    },
+    "17882135748564086": {
+      "media_id": "17882135748564086",
+      "slug": "2026-12-02",
+      "title": "How a phone touchscreen feels your finger (a hidden grid of transparent wires; a signal sent along one row leaks into the columns at each crossing; a conductive finger steals part of it, so the crossings under it read low; the phone scans row by row into a touch map; a glove is an insulator that keeps the finger away, while a watery, salty sausage conducts like a finger, which is why Koreans in the 2010 cold snap used snack sausages as styluses and sales rose 39%; the twist: the crossings are millimetres apart yet the finger is located finer, because it covers several crossings and the centre of their drops is computed; two fingers make two peaks, which is how pinch-zoom works)",
+      "posted": "2026-12-03T10:00:57+0000",
+      "permalink": "https://www.instagram.com/reel/Dge3WAstCN7/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 553,
+      "hook": [
+        "手袋だと無反応のスマホが、ソーセージだと動くんです。",
+        "画面が感じ取っているのは、押す力ではありません。",
+        "ガラスの下に張られているのは、透明な縦と横の電線です。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 146.06,
+        "views": 646,
+        "likes": 4,
+        "comments": 1
+      }
+    },
+    "18120642407021114": {
+      "media_id": "18120642407021114",
+      "slug": "2026-12-03",
+      "title": "How a falling cat turns over in mid-air with nothing to push against (the falling cat problem: Marey's 1894 photos show no spin at release yet the cat turns; the body is not rigid: it bends at the waist and twists front and back halves in opposite directions; tucking the front legs makes the front light to turn, so it turns about 90 degrees while the outstretched rear turns back only about 10; then the legs swap; total spin stays zero while the orientation changes 180 degrees; a 2026 Yamaguchi University study found the thoracic spine twists about 3 times more than the lumbar, and high-speed video shows the front turning first and the rear following 72 to 94 ms later; the US Air Force wrote this up in 1962 as a self-rotation technique for weightless astronauts)",
+      "posted": "2026-12-04T10:00:56+0000",
+      "permalink": "https://www.instagram.com/reel/DghcJtGMcxY/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 562,
+      "hook": [
+        "猫が足から着地するのは、物理の反則技です。",
+        "背中から落ちても、空中でくるりと回ります。",
+        "でも空中には、蹴るための床がありません。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 122.06,
+        "views": 2194,
+        "likes": 19,
+        "comments": 1
+      }
+    },
+    "18642722962061878": {
+      "media_id": "18642722962061878",
+      "slug": "2026-12-04",
+      "title": "How an air conditioner heats a room by pulling heat out of freezing outdoor air (heat pump: the coldest possible temperature is -273 C, so even -20 C air still holds heat; heat only flows from warm to cold, so the outdoor unit makes refrigerant colder than the outside air by dropping its pressure through a narrow valve, like a spray can going cold; it absorbs heat from the air and boils into gas; the compressor squeezes the gas until it is hotter than the room, like a bicycle pump warming up; the indoor unit releases that heat as warm air and the refrigerant returns as liquid; electricity only moves heat, so one unit of electricity delivers about 3 to 5 units of heat over a heating season, versus 1 for an electric heater; the cold outdoor coil collects frost, so the unit periodically stops heating to melt it, which is why heating pauses in winter; cooling is the same loop run backwards)",
+      "posted": "2026-12-05T10:00:59+0000",
+      "permalink": "https://www.instagram.com/reel/DgkA8aGqTUD/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 546,
+      "hook": [
+        "真冬のエアコンは、氷点下の外の空気で部屋を暖めています。",
+        "温度の底は、マイナス273度です。",
+        "だからマイナス20度の空気にも、熱は残っています。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 98.05,
+        "views": 6429,
+        "likes": 121,
+        "comments": 6
+      }
+    },
+    "18146672890624999": {
+      "media_id": "18146672890624999",
+      "slug": "2026-12-05",
+      "title": "The Monty Hall problem: why switching doors doubles your chance to win the car (1/3 vs 2/3, the 100-door picture, the 1990 Parade column that drew about 10,000 letters incl. about 1,000 from PhDs, Erdős unconvinced until a computer simulation, and pigeons that learn to switch 96% of the time in a 2010 study while humans stay near 66%)",
+      "posted": "2026-12-06T10:00:56+0000",
+      "permalink": "https://www.instagram.com/reel/DgmlugkvPkV/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 561,
+      "hook": [
+        "選び直すだけで、当たる確率が2倍になります。",
+        "3つの扉の1つに車、残り2つはヤギです。",
+        "あなたが、1つ選びます。"
+      ],
+      "experiment": null,
+      "checkpoints": {
+        "72h": {
+          "at": "2026-12-09T12:04:16.696Z",
+          "age_hours": 74.06,
+          "views": 1965,
+          "likes": 18,
+          "comments": 1
+        }
+      },
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 74.06,
+        "views": 1965,
+        "likes": 18,
+        "comments": 1
+      }
+    },
+    "18393289222235018": {
+      "media_id": "18393289222235018",
+      "slug": "2026-12-06",
+      "title": "巨大な橋を空中で回す方法",
+      "posted": "2026-12-07T10:00:51+0000",
+      "permalink": "https://www.instagram.com/reel/DgpKhgUBUdC/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 557,
+      "hook": [
+        "巨大な建造物が、空中でくるりと回りました。",
+        "重さ4万6000トンの、巨大な橋です。",
+        "2019年、中国で本当にあった工事です。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 50.06,
+        "views": 1426,
+        "likes": 7,
+        "comments": 1
+      }
+    },
+    "18132465313890238": {
+      "media_id": "18132465313890238",
+      "slug": "2026-12-07",
+      "title": "自販機が偽物を見抜く理由",
+      "posted": "2026-12-08T10:00:48+0000",
+      "permalink": "https://www.instagram.com/reel/DgrvUSoBe9n/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 556,
+      "hook": [
+        "日本中の自販機が、まんまとだまされました。",
+        "犯人は1999年の、韓国の500ウォン玉です。",
+        "500円玉と同じ大きさで同じ金属なのに、価値は約10分の1。"
+      ],
+      "experiment": null,
+      "checkpoints": {
+        "24h": {
+          "at": "2026-12-09T12:04:16.696Z",
+          "age_hours": 26.06,
+          "views": 1513,
+          "likes": 8,
+          "comments": 1
+        }
+      },
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 26.06,
+        "views": 1513,
+        "likes": 8,
+        "comments": 1
+      }
+    },
+    "17981797623152118": {
+      "media_id": "17981797623152118",
+      "slug": "2026-12-08",
+      "title": "電車の車輪が斜めな理由",
+      "posted": "2026-12-09T10:01:11+0000",
+      "permalink": "https://www.instagram.com/reel/DguUHetsm7D/",
+      "account": "rakuda.studio",
+      "origin": "automation",
+      "collaboration": false,
+      "script_chars": 559,
+      "hook": [
+        "電車には、ハンドルがありません。",
+        "左右の車輪も、1本の鉄の棒で固定されています。",
+        "なのに、カーブを曲がれます。"
+      ],
+      "experiment": null,
+      "checkpoints": {},
+      "latest": {
+        "at": "2026-12-09T12:04:16.696Z",
+        "age_hours": 2.05,
+        "views": 316,
+        "likes": 3,
+        "comments": 1
+      }
+    }
+  },
+  "last_attempt": "2026-12-09T12:04:16.696Z",
+  "failures": [
+    {
+      "slug": "2026-11-15",
+      "reason": "Meta API 100"
+    }
+  ],
+  "status": "partial",
+  "last_success": "2026-12-09T12:04:16.696Z"
+}

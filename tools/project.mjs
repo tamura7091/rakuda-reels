@@ -9,6 +9,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { visualInstructions } from './script-contract.mjs';
 
 const VOICES = { // rakuda/web/lib/voices.ts, Japanese
   Konoha: 'T7yYq3WpB94yAuOXraRi', Harune: 'c2XJrw7TvNGtOc6r0ijG', Akari: 'EkK6wL8GaH8IgBZTTDGJ', Satomi: 'wcs09USXSN5Bl7FXohVZ',
@@ -44,7 +45,7 @@ fs.writeFileSync(path.join(dir, 'project.json'), JSON.stringify({
   // the look (上テキスト, the big title, real material, BGM with a beat) is every Rakuda video's default since
   // 2026-12-06 (engine pipeline.layout, QUALITY, choose_music): the reel only adds its title and its own instruction
   script, asis: true, polished: true, voice, confirmed: true,
-  instruction: [reel.title ? `タイトルは「${reel.title}」。` : '', reel.instruction ?? ''].filter(Boolean).join('\n'),
+  instruction: [reel.title ? `タイトルは「${reel.title}」。` : '', reel.instruction ?? '', visualInstructions(reel)].filter(Boolean).join('\n'),
   plugins: { ...(reel.plugins ?? {}) }, // reel.json `plugins` turns more on for one reel
 }, null, 2));
 const seconds = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path.join(dir, 'recording.mp3')]).toString());
