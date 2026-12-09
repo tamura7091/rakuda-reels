@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { MODEL, parseGeneration, researchedURLs, responseRequest } from '../tools/script.mjs';
+import { MODEL, parseGeneration, researchedURLs, responseRequest, pollResponse } from '../tools/script.mjs';
 import { END } from '../tools/script-contract.mjs';
 function response() {
   const hook = 'この球はどこへ行く。';
@@ -41,4 +41,18 @@ test('API failure surfaces only status/code and never a raw error containing cre
     assert.equal(init.headers.Authorization,'Bearer secret-value');
     return {ok:false,status:401,json:async()=>({error:{code:'invalid_api_key',message:'secret-value'}})};
   }),error=>error.message.includes('401') && !error.message.includes('secret-value'));
+});
+
+
+test('retries transient polling failures without creating another paid response', async () => {
+  let requests = 0;
+  const result = await pollResponse('key', 'response-id', async (url, init) => {
+    assert.ok(url.includes('/response-id?')); assert.equal(init.method, undefined);
+    if (++requests === 1) throw new Error('connection lost');
+    if (requests === 2) return {ok:false,status:503};
+    return {ok:true,json:async()=>({id:'response-id',status:'completed'})};
+  },async()=>{});
+  assert.equal(result.status,'completed'); assert.equal(requests,3);
+  await assert.rejects(pollResponse('key','id',async()=>({ok:false,status:401}),async()=>{}),/401/);
+  await assert.rejects(pollResponse('key','id',async()=>{throw new Error('key')},async()=>{}),e=>!e.message.includes('key') && /four attempts/.test(e.message));
 });

@@ -41,13 +41,33 @@ export function parseGeneration(response, selection, history, knownURLs = new Se
   return result;
 }
 export async function responseRequest(key, body, fetcher = fetch) {
-  const response = await fetcher('https://api.openai.com/v1/responses', {
-    method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify(body), signal: AbortSignal.timeout(60000),
-  });
+  let response;
+  try {
+    response = await fetcher('https://api.openai.com/v1/responses', {
+      method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body), signal: AbortSignal.timeout(60000),
+    });
+  } catch { throw new Error('OpenAI request transport failure; do not automatically create a duplicate response'); }
   const result = await response.json();
   if (!response.ok || result.error) throw new Error(`OpenAI request failed (${response.status}, ${result.error?.code ?? 'unknown'})`);
   return result;
+}
+export async function pollResponse(key, id, fetcher = fetch, pause = sleep) {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    let response;
+    try {
+      response = await fetcher(`https://api.openai.com/v1/responses/${id}?include[]=web_search_call.action.sources`, {
+        headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(60000),
+      });
+    } catch { /* Polling is read-only: safe to retry a connection failure. */ }
+    if (response?.ok) {
+      try { return await response.json(); } catch { /* Retry a truncated response. */ }
+    } else if (response && response.status !== 429 && response.status < 500) {
+      throw new Error(`OpenAI polling failed (${response.status})`);
+    }
+    if (attempt < 3) await pause(1000 * 2 ** attempt);
+  }
+  throw new Error('OpenAI polling unavailable after four attempts; response ID is in the log');
 }
 async function completedResponse(key, body) {
   let response = await responseRequest(key, { ...body, background: true });
@@ -59,11 +79,7 @@ async function completedResponse(key, body) {
       throw new Error('GPT script research timed out');
     }
     await sleep(5000);
-    const polled = await fetch(`https://api.openai.com/v1/responses/${response.id}?include[]=web_search_call.action.sources`, {
-      headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(60000),
-    });
-    if (!polled.ok) throw new Error(`OpenAI polling failed (${polled.status})`);
-    response = await polled.json();
+    response = await pollResponse(key, response.id);
   }
   return response;
 }
