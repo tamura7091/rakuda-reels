@@ -1,0 +1,89 @@
+{
+  "topic": "How far can a stack of blocks reach past a table's edge (the block-stacking problem: a stack holds as long as the centre of mass of everything above each block sits over the block below, like a ruler that can stick out exactly half its length; building from the top, each block can be shifted 1/2, 1/4, 1/6, 1/8 ... of a length beyond the one below because the load above keeps growing; with 4 blocks the shifts add to 25/24, so the top block is entirely past the edge; the harmonic series never stops growing, so in theory any overhang is possible, but the cost explodes: 31 blocks for 2 lengths, 227 for 3, about 272 million for 10, a tower about 4,000 km tall at 1.5 cm a block, about ten times the ISS altitude; this one-block-per-level harmonic stack was in mechanics textbooks from the mid-19th century and widely believed optimal; in 2006 Paterson and Zwick dropped the one-per-level rule and used blocks side by side as counterweights: a parabolic stack of 111 blocks reaches an overhang of 3 instead of 227, and overhang grows like the cube root of the number of blocks instead of the logarithm, so 10 lengths takes a few thousand blocks instead of 272 million)",
+  "title": "積み木を無限にずらす方法",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/vHE_9gQSU1U",
+    "views": 5641475,
+    "days": 3,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Candidates (YouTube Shorts, checked 2026-12-09 via search and channel Shorts tabs, publish dates from each video page): (1) 'How Blocks Balance Past A Table's Edge' https://www.youtube.com/shorts/vHE_9gQSU1U : 5.64M views in 3 days (posted 2026-12-06), among the top of a big channel whose recent shorts get 1.3M-5.9M. (2) 'How An Elephant Trunk Works' https://www.youtube.com/shorts/oiU8ZD-gs-o : 4.59M in 3 days, same channel, biology with no Japanese angle. (3) 'How To Make Chalk From Eggshells' https://www.youtube.com/shorts/yFg_CkJnUAU : 4.30M in 1 day, a craft, no mechanism to animate. (4) 'What happens if I lower this weight into the water?' https://www.youtube.com/shorts/zEmabFZvdqA : 3.54M in 40 days, a buoyancy puzzle, older. (5) 'Why do deserts get cold at night?' https://www.youtube.com/shorts/rL0qEmTRI-I : 2.10M in 33 days. (6) 'How Ancient China Verified Military Orders' https://www.youtube.com/shorts/y5AxNh-KsiE : 1.54M in 2 days, history with little to animate. (7) 'The LONGEST time between two points is a straight line' https://www.youtube.com/shorts/w7u6VxT3S4Y : 227K in 12 days on a small math channel, relativity talk, hard to picture. Pick (1): the 'wait, what?' is a picture, not words: a block sitting entirely in the air past the desk edge, and it needs no language. It animates beautifully (blocks sliding into place one by one, a glowing centre-of-gravity dot over each edge, the 1/2, 1/4, 1/6, 1/8 shifts adding up, a tower rising to space, the counterweight stack). Our version goes further than the source with two second surprises: the tower to reach 10 lengths would be about 4,000 km tall, ten times the ISS, and the 2006 discovery that a 150-year textbook answer was beaten by putting blocks side by side (111 blocks instead of 227, a few thousand instead of 272 million). Searched in Japanese (積み木 はみ出す / 調和級数 積み木): a 2-year-old long video at 106K and shorts at 1K-9K; nothing big in short form and none with the counterweight turn.",
+  "voice": "Konoha",
+  "instruction": "数学のパズルをテンポよく、気持ちいい動きで。冒頭（最初の3秒）はいきなり、木の机の端に4個の白木の積み木が階段状に積まれ、一番上の1個が丸ごと机の外の空中に出ている3Dの画を、真横からやや見上げるアングルで大きく。机の端に縦の点線を入れ、一番上の積み木と点線の間にすき間があるのがはっきり見える。タイトルカードやロゴは使わない。重心のルールは、定規が机の端から半分まで出て、重心の光る点がちょうど机の角の上に来る画。次に、上から1個ずつ積み木がスライドしてずれ、それぞれに「1/2」「1/4」「1/6」「1/8」の数字が出て、上に乗った分の重心の点が下の積み木の角の上に乗る。4つの数字が足されて1を少し超え、一番上の積み木が点線の外に出る瞬間を強調。次にカメラが引いて積み木が31個、227個と増え、右へ伸びる階段が長くなる。10個分ではカメラがどんどん上昇し、塔が雲を抜けて宇宙まで届き、高度約400キロの宇宙ステーションの横を過ぎて、その10倍の高さへ。後半の転換では、1段1個の細い階段の横に、積み木を横に並べて重しにした放物線のような幅広い積み方が現れ、227個の階段と111個の幅広い積み方が同じ3個分の距離に届く比較。最後に2億7千万個と数千個の数字を並べる。明るいベージュの背景に白木の積み木、重心と点線は1色のオレンジのアクセント。",
+  "lines": [
+    "一番上の積み木、完全に机の外です。",
+    "それなのに、落ちません。",
+    "ルールは、たった1つです。",
+    "上に乗った部分の重心が、支えの上にあれば落ちません。",
+    "定規なら、ちょうど半分まで机から出せます。",
+    "コツは、上から順に考えることです。",
+    "一番上の1個は、下の積み木から半分ずらせます。",
+    "上の2個をまとめると重くなるので、次は4分の1です。",
+    "その次は6分の1で、その次は8分の1です。",
+    "足すと、積み木1個分を少しだけ超えます。",
+    "だから4個あれば、一番上が丸ごと机の外に出るんです。",
+    "積み木さえあれば、理論上どこまでも遠くへ伸ばせます。",
+    "ただし、必要な数が爆発します。",
+    "2個分はみ出すには31個で、3個分なら227個です。",
+    "10個分なら、約2億7千万個です。",
+    "厚さが1.5センチなら、高さは約4000キロです。",
+    "これは、宇宙ステーションの10倍です。",
+    "19世紀から教科書に載り、最善だと信じられてきました。",
+    "ところが2006年、2人の研究者が気づきます。",
+    "1段に1個という決まりは、どこにもないんです。",
+    "積み木を横に並べて、重しに使えばいいんです。",
+    "すると3個分はみ出すのに、227個ではなく111個で届きます。",
+    "10個分なら2億7千万個ではなく、数千個で済みます。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Paterson & Zwick, Overhang (American Mathematical Monthly 116, 2009; SODA 2006), arXiv:0710.2357: harmonic stack overhang 1/2 H_n, each i-th block from the top extends 1/(2i) beyond the one below; harmonic stacks in physics and mechanics textbooks from the mid-19th century and widely believed optimal; blocks used as counterweights; parabolic stack of 111 blocks gives overhang 3; parabolic stacks of about 2r^3/3 blocks reach r/2; overhang of order n^(1/3), exponentially better",
+      "url": "https://arxiv.org/abs/0710.2357"
+    },
+    {
+      "title": "Wolfram MathWorld: Book Stacking Problem (books needed for overhang 1..10: 4, 31, 227, 1674, 12367, 91380, 675214, 4989191, 36865412, 272400600)",
+      "url": "https://mathworld.wolfram.com/BookStackingProblem.html"
+    },
+    {
+      "title": "Wikipedia: Block-stacking problem (overhang 25/24 with 4 blocks; harmonic series diverges so any overhang is reachable; multi-wide stacks grow with the cube root)",
+      "url": "https://en.wikipedia.org/wiki/Block-stacking_problem"
+    },
+    {
+      "title": "NASA ISS lithograph (the station orbits at about 227 nautical miles, 420 km; 272,400,600 blocks x 1.5 cm = about 4,056 km, about 10 times that)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/06/lg-2023-05-010-jsc-iss-litho-updates.pdf"
+    }
+  ],
+  "draft": [
+    "一番上の積み木、机の外です。",
+    "なのに、落ちません。",
+    "ルールは、たった1つです。",
+    "上に乗った部分の重心が、支えの上にあれば落ちません。",
+    "定規なら、ちょうど半分まで机から出せます。",
+    "コツは、上から順に考えることです。",
+    "一番上の1個は、下の積み木から半分ずらせます。",
+    "上の2個をまとめると重くなるので、次は4分の1。",
+    "その次は6分の1、その次は8分の1。",
+    "足すと、積み木1個分を少しだけ超えます。",
+    "だから4個あれば、一番上が丸ごと机の外に出るんです。",
+    "しかも積み木さえあれば、理論上どこまでも遠くへ伸ばせます。",
+    "ただし、必要な数が爆発します。",
+    "2個分はみ出すには31個、3個分なら227個。",
+    "10個分なら、約2億7千万個。",
+    "積み木の厚さが1.5センチなら、高さ約4000キロ、",
+    "宇宙ステーションの10倍です。",
+    "この積み方は19世紀から教科書に載り、最善だと信じられてきました。",
+    "ところが2006年、2人の研究者が気づきます。",
+    "1段に1個という決まりは、どこにもないと。",
+    "積み木を横に並べて、重しに使えばいいんです。",
+    "すると3個分はみ出すのに、227個ではなく111個で届きます。",
+    "10個分なら、2億7千万個ではなく、数千個で済みます。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ]
+}
