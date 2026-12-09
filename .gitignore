@@ -3,3 +3,7 @@ rakuda/
 reels/*/reel.mp4
 reels/*/*.log
 .DS_Store
+work/
+# Derived at generation time; source observations alone are committed.
+performance/brief.md
+performance/selection.json
