@@ -296,5 +296,16 @@
   "media_id": "17981797623152118",
   "permalink": "https://www.instagram.com/reel/DguUHetsm7D/",
   "comment_id": "17916451287592413"
+ },
+ {
+  "date": "2026-12-10",
+  "posted": "2026-12-10T10:01:16.206Z",
+  "slug": "2026-12-09",
+  "title": "積み木を無限にずらす方法",
+  "topic": "How far can a stack of blocks reach past a table's edge (the block-stacking problem: a stack holds as long as the centre of mass of everything above each block sits over the block below, like a ruler that can stick out exactly half its length; building from the top, each block can be shifted 1/2, 1/4, 1/6, 1/8 ... of a length beyond the one below because the load above keeps growing; with 4 blocks the shifts add to 25/24, so the top block is entirely past the edge; the harmonic series never stops growing, so in theory any overhang is possible, but the cost explodes: 31 blocks for 2 lengths, 227 for 3, about 272 million for 10, a tower about 4,000 km tall at 1.5 cm a block, about ten times the ISS altitude; this one-block-per-level harmonic stack was in mechanics textbooks from the mid-19th century and widely believed optimal; in 2006 Paterson and Zwick dropped the one-per-level rule and used blocks side by side as counterweights: a parabolic stack of 111 blocks reaches an overhang of 3 instead of 227, and overhang grows like the cube root of the number of blocks instead of the logarithm, so 10 lengths takes a few thousand blocks instead of 272 million)",
+  "inspiration": "https://www.youtube.com/shorts/vHE_9gQSU1U",
+  "media_id": "17929973493204212",
+  "permalink": "https://www.instagram.com/reel/Dgw46GUB56a/",
+  "comment_id": "18094504025697595"
  }
 ]
