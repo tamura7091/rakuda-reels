@@ -1,0 +1,83 @@
+{
+  "topic": "What a shooting star really is, timed to the Geminids peak on Dec 14, 2026 (a visible meteor is a grain of sand to a small pebble; Geminids hit the air at about 35 km/s, about 400 times a 320 km/h Shinkansen, so per gram they carry about 150 times the energy of TNT; at about 100 km altitude the grain collides with air and vaporizes, and what glows is the air and the vaporized grain, which is why a sand grain draws a line across the sky; the shower comes on the same date because asteroid 3200 Phaethon, on a 1.4-year (524-day) orbit reaching 0.14 AU, inside Mercury's orbit, where its surface is baked to about 750 C, sheds grains that stay along its orbit, and Earth's orbit crosses that band at one place, reached every year around Dec 14; the grains arrive parallel, but perspective makes them seem to fan out from one point in Gemini, like railway tracks meeting in the distance; JAXA's DESTINY+ (H3 launch FY2028) is to fly by Phaethon in FY2030; NAOJ forecast for 2026: peak Dec 14 about 23:00 JST, Moon sets about 21:00, about 60 meteors an hour from 0 to 2 am under dark skies)",
+  "title": "砂粒が夜空で光る理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/aJv3QJrFp_Q",
+    "views": 3028076,
+    "days": 27,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Candidates (YouTube Shorts, views and publish dates read from each video page on 2026-12-10): (1) Mark Rober 'How Big Is a Shooting Star?' https://www.youtube.com/shorts/aJv3QJrFp_Q : 3.03M in 27 days, against 0.4M-1.3M for most of his recent shorts. (2) Veritasium 'This is not a thread...' (the molten-tin stream inside an EUV chip machine) https://www.youtube.com/shorts/LDloLvb3yno : 1.43M in 23 days, but Japan has already done EUV tin heavily (a 2.5M Japanese long video and dozens of shorts). (3) Veritasium 'Why you can't trust a test that's 99% accurate' https://www.youtube.com/shorts/2QSkkhbl3v4 : 1.77M in 29 days, but it's built on a medical test, and we only just did probability (Monty Hall). (4) 3Blue1Brown 'Encoding the encyclopedia on a rod' https://www.youtube.com/shorts/0IZcjWtWmDA : 915K in 23 days, fresh in Japan but abstract and a narrower audience. (5) Veritasium 'Can a roll of tape really make X-rays?' https://www.youtube.com/shorts/t81DrYDi3As : 479K in 14 days, but Japanese shorts on it are everywhere. (6) Veritasium 'Why do astronauts on the ISS float?' https://www.youtube.com/shorts/EAuscabJPAk : 968K in 9 days, but Japanese shorts on it already reached 13.5M. (7) Zack D. Films 'How This Machine Made Tiny Portraits' https://www.youtube.com/shorts/hXOcVdngiDQ : 3.79M in 1 day, normal for that channel and nothing to explain. Pick (1). It's the strongest outlier, and the timing in Japan is perfect: the Geminids, the year's biggest shower, peak on the night of Dec 14 (4 days after posting), and NAOJ calls it an ideal year (no moonlight after 21:00, about 60 an hour), so everyone in Japan will be looking up and searching for it. In Japanese, '流れ星の正体は砂粒' shorts exist, but only at 1K-11K views and none explain the full chain. Ours goes further than the source: why a sand grain is visible from 100 km away (35 km/s, 400 times a Shinkansen, 150 times the energy of explosives per gram, and it's the air that glows), then a second story: why it comes on the same date every year (a real-orbit animation of Phaethon's dust band crossing Earth's orbit), why every meteor seems to come from one point (railway-track perspective), JAXA's DESTINY+ heading for the parent asteroid, and this year's viewing times to close.",
+  "voice": "Konoha",
+  "instruction": "宇宙の雑学をテンポよく、美しく。冒頭（最初の3秒）はいきなり、本物の冬の星空（ふたご座とオリオン座が見える）を大きく、明るい黄色の流れ星が斜めに横切る画。光の線が伸びた瞬間、カメラがその光の先端に急ズームし、中心にある1ミリほどの砂粒1つを見せる（1円玉の上に乗せた砂粒と大きさ比較）。タイトルカードやロゴは使わない。スピードの場面は、新幹線と砂粒が横に並んで走り、砂粒が一瞬で画面の外へ消えて「秒速35km」「約400倍」。エネルギーは同じ重さの爆薬と比べる棒グラフで、砂粒側が150倍に伸びる。次に地球の大気の断面（高さの目盛り、100kmに線）で、砂粒が空気の分子に次々とぶつかり、粒が蒸発して周りの空気ごと光るアニメーション。粒は小さいまま、光の筒だけが長く伸びることを強調する。後半はJPLの実際の軌道データで描いた太陽系の俯瞰図に切り替える：太陽、水星、地球の軌道と、水星の内側まで入り込む細長い小惑星ファエトンの軌道（公転1.4年）。ファエトンが太陽の近くで赤く焼け、軌道に沿って砂粒の帯が伸びる。地球がその帯と交わる1点を光らせ、カレンダーの「12月14日」と重ねる。放射点は、平行に飛ぶ粒の3D俯瞰から地上の視点に回り込み、遠くで線路が1点に集まって見える画と重ねて、ふたご座の1点から放射状に飛び出して見える。探査機DESTINY+がファエトンへ向かうカット。最後は日本の冬の夜空にたくさんの流れ星が流れ、「12月14日 21時以降 1時間に約60個」。深い紺の夜空に、流れ星の黄色を1色のアクセントで。",
+  "lines": [
+    "この流れ星、正体は砂粒1つです。",
+    "なのに、100キロ先から見えるんです。",
+    "秘密は、スピードです。",
+    "粒は秒速35キロ、新幹線の約400倍で飛び込んできます。",
+    "同じ重さの爆薬の、約150倍のエネルギーです。",
+    "高さ約100キロで空気とぶつかり、一瞬で蒸発します。",
+    "光っているのは粒ではなく、周りの空気と粒の蒸気です。",
+    "だから砂粒1つでも、夜空を横切る光の線になるんです。",
+    "では、なぜ毎年同じ日に、たくさん降るのでしょう。",
+    "犯人は、ファエトンという小惑星です。",
+    "1.4年で太陽を回り、水星より内側まで近づきます。",
+    "表面は約750度に焼かれ、砂粒を飛ばしていると考えられています。",
+    "その砂粒が、通り道に帯のように残ります。",
+    "地球の通り道は、この帯と1か所で交わります。",
+    "地球がそこを通るのが、毎年12月14日ごろです。",
+    "粒はみんな平行に飛び込みますが、",
+    "線路が遠くで1点に集まって見えるのと同じで、",
+    "ふたご座の1点から、飛び出すように見えます。",
+    "2030年度には、JAXAの探査機がこの小惑星を訪れる予定です。",
+    "今年の極大は、12月14日の夜です。",
+    "月は21時ごろに沈み、暗い空なら1時間に約60個です。",
+    "その1つ1つが、砂粒1つです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "NAOJ: ふたご座流星群が極大（2026年12月） (peak about 23:00 Dec 14; Moon sets by about 21:00; 35-40 an hour at 21:00, about 60 an hour 0:00-2:00 on Dec 15 near Tokyo under dark skies)",
+      "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+    },
+    {
+      "title": "NAOJ: 流星群 (meteors are dust grains from about 1 mm to a few cm that collide with the air, heat up and vaporize, and the air and vaporized dust emit light; Earth crosses the parent's orbit at nearly the same date each year; grains enter nearly parallel, so they seem to radiate from one point)",
+      "url": "https://www.nao.ac.jp/astro/basic/meteor-shower.html"
+    },
+    {
+      "title": "NASA Science: Geminids (35 km/s; parent asteroid 3200 Phaethon, 1.4-year orbit; radiant in Gemini; Earth passes through its debris trail)",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+    },
+    {
+      "title": "American Meteor Society FAQ (visible meteors from sand-grain to small-pebble particles; most activity at 80-120 km altitude; 11-72 km/s; parallel paths converge by perspective like distant railway tracks)",
+      "url": "https://www.amsmeteors.org/faq/"
+    },
+    {
+      "title": "JPL Small-Body Database: 3200 Phaethon (q = 0.14 au, period 524 d, e = 0.89)",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3200"
+    },
+    {
+      "title": "NASA/JPL: Fizzing sodium could explain asteroid Phaethon's comet-like activity (orbit well within Mercury's; surface heated to about 750 C; sodium jets may eject rocky debris)",
+      "url": "https://www.jpl.nasa.gov/news/fizzing-sodium-could-explain-asteroid-phaethons-cometlike-activity"
+    },
+    {
+      "title": "JAXA ISAS: DESTINY+ (mission to Phaethon, parent of the Geminids; H3 launch with ESA's RAMSES)",
+      "url": "https://www.isas.jaxa.jp/en/missions/spacecraft/developing/destiny_plus.html"
+    },
+    {
+      "title": "DESTINY+ project: 打上げ年度とロケットの変更 (launch FY2028 on H3; Phaethon flyby in FY2030 unchanged)",
+      "url": "https://destiny.isas.jaxa.jp/2024-10-15-15-26"
+    },
+    {
+      "title": "JR East: E5系 maximum speed 320 km/h (35 km/s / 88.9 m/s = about 394 times)",
+      "url": "https://www.jreast.co.jp/train/shinkan/e5.html"
+    },
+    {
+      "title": "NIST Guide to the SI, Appendix B.8 (ton of TNT = 4.184e9 J, i.e. 4.184 MJ/kg; kinetic energy at 35 km/s is 0.5 x 35,000^2 = 6.1e8 J/kg, about 146 times)",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    }
+  ]
+}
