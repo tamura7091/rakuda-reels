@@ -1,0 +1,72 @@
+{
+  "topic": "Why a faint star vanishes when you stare straight at it and comes back when you look slightly away (averted vision: the retina has two kinds of light cells; colour-seeing cones work in bright light, rods work in the dark, about 92 million rods vs 4.6 million cones, 20 times more; rods are so sensitive that 5 to 14 rods each absorbing a single photon is enough to see a flash (Hecht 1942); but the centre of gaze has a rod-free zone about 1.25 degrees wide, about a little finger's width at arm's length, packed with cones for fine detail like reading; a faint star looked at straight lands on cones only and is too dim for them, so it disappears; looking away moves its light onto rods; known since about 325 BCE, but first measured with eye tracking in 2021 using simulated stars as faint as Megrez, the dimmest star of the Big Dipper: rod density peaks about 18 degrees out, yet detection was best at about 8 degrees, about a fist at arm's length; try it on the Geminids night of Dec 14)",
+  "title": "見つめると星が消える理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/3ibo0pnwpr8",
+    "views": 3759964,
+    "days": 14,
+    "platform": "YouTube Shorts",
+    "title": "Vsauce: I Can Only See It When I Look AWAY (Nov 27, 2026)"
+  },
+  "why": "Candidates (YouTube Shorts; views and upload dates read from each video page on 2026-12-11): (1) Vsauce 'I Can Only See It When I Look AWAY' https://www.youtube.com/shorts/3ibo0pnwpr8 : 3.76M in 14 days, one of the channel's top recent shorts (others 0.5M-3M); the idea is something you can only see when you look away from it, and you can test it yourself at once. (2) Vsauce 'How To Accidentally Sabotage The Government' https://www.youtube.com/shorts/SJNw4693JfE : 4.08M in 6 days, but it is the OSS Simple Sabotage Field Manual, already a well-known book and meme in Japan (サボタージュ・マニュアル), close to politics, and it does not animate. (3) Vsauce 'Ohio Is A Piano' https://www.youtube.com/shorts/53zGUdor9rU : 3.18M in 18 days, a US-geography joke that does not travel. (4) Mark Rober 'Extreme Gift Delivery' https://www.youtube.com/shorts/UuqDTnb53hY : 5.1M in 8 days, normal for that channel and a stunt with nothing to explain. (5) Vsauce 'Ghost Tape Number 10' https://www.youtube.com/shorts/sU3DYEJ1br0 : 4.66M in 38 days, Vietnam War psychological warfare (tragedy, skipped). (6) Veritasium 'Does adding helium reduce a balloon's mass?' https://www.youtube.com/shorts/HZjRoKgDnow : 584K in 21 days, normal for the channel. (7) Veritasium 'This gemstone contains one of Earth's most dangerous minerals' https://www.youtube.com/shorts/Cg6ROOBmBOk : 421K in 7 days, normal. Pick (1): the 'wait, what?' needs no language (your eye's sharpest spot goes blind in the dark), every viewer can try it tonight, and the timing in Japan is perfect: the Geminids peak on the night of Dec 14 and people will be outside looking for faint stars and meteors. In Japanese, そらし目 shorts exist only at 100 to 2K views (YouTube search on 2026-12-11) and none show the mechanism. Ours goes further than the source: real numbers on the retina (92M rods vs 4.6M cones, a 1.25-degree rod-free centre, 5-14 photons to see), a self-referential beat (you can read these subtitles only because of that rod-free spot), and a second surprise: a trick known for 2,300 years was only measured in 2021, with stars as faint as the dimmest star of 北斗七星, and the best spot (about 8 degrees, a fist at arm's length) is not where the rods are densest (about 18 degrees). Animates well: a gaze crosshair making a real star vanish and return, a cutaway of the eye with light landing on the retina, a mosaic of cones and rods with the rod-free hole in the middle, and a hand-at-arm's-length angle guide on the real sky.",
+  "voice": "Konoha",
+  "instruction": "目と星空の雑学をテンポよく、美しく。冒頭（最初の3秒）はいきなり、本物の冬の夜空を大きく。北斗七星の柄の付け根あたりにある暗い星に、視線を表す白い照準の円が重なった瞬間、その星がスッと消える。照準が少し横にずれると、星がふわっと戻る。これを1回はっきり見せる。タイトルカードやロゴは使わない。次に目の断面図へズームインし、星の光が瞳から入って奥の網膜に当たる。網膜を拡大して、細胞のモザイクを見せる：色つきの錐体（明るい場所用）と、細長い桿体（暗い場所用）。桿体が錐体の20倍いることを点の数で見せる。光の粒（光子）が1つずつ桿体に入り、5〜14個の桿体が光ると「見えた」になる。網膜のモザイクを引きで見せ、中心だけ桿体が1つもない穴がぽっかり空いている（中心窩、約1.25度）。腕を伸ばした手の小指の幅とその穴を重ねる。穴の中は錐体がぎっしりで、画面の字幕の文字にピントが合うカット。暗い星の光が中心の穴（錐体だけ）に落ちると反応せず消え、少しずれて桿体の多い場所に落ちると光る、を並べて見せる。後半は「紀元前325年ごろ」の古い書物の質感から「2021年」の視線計測の実験へ。中心からの角度を横軸に、桿体の多さのグラフ（約18度で山）と、一番よく見えた位置（約8度）の線をずらして重ね、予想とのズレを強調。最後は本物の夜空で、腕を伸ばした握りこぶし1つ分（約8〜10度）横を見ると北斗七星の暗い星が浮かび上がり、ふたご座流星群の流れ星が視界の端を走る。深い紺の夜空に、星の淡い黄色を1色のアクセントで。",
+  "lines": [
+    "暗い星は、じっと見つめると消えます。",
+    "でも少し横を見ると、また現れるんです。",
+    "秘密は、目の奥の網膜にあります。",
+    "光を感じる細胞は、2種類。",
+    "色が分かる錐体は、明るい場所用。",
+    "桿体は暗い場所用で、数は錐体の20倍です。",
+    "しかも、光の粒1つに反応するほど敏感で、",
+    "桿体5〜14個が粒を1つずつ受け取れば、もう光が見えます。",
+    "ところが視線のど真ん中には、桿体が1つもありません。",
+    "腕を伸ばした、小指の幅ほどの範囲です。",
+    "ここは錐体がぎっしり並ぶ、細かい物を見る場所。",
+    "今この字幕が読めるのも、ここのおかげです。",
+    "暗い星をまっすぐ見ると、光は錐体だけの場所に落ち、",
+    "暗すぎて、消えてしまうんです。",
+    "目をそらすと、光が桿体の多い場所に移って、星が戻ります。",
+    "この技は、2300年以上前から記録があります。",
+    "なのに視線を測って確かめたのは、2021年が初めてでした。",
+    "北斗七星で一番暗い星と、同じ明るさの光で実験すると、",
+    "桿体が一番多いのは中心から約18度なのに、",
+    "一番よく見えたのは、約8度でした。",
+    "腕を伸ばした、握りこぶし1つ分ほど横です。",
+    "14日の夜はふたご座流星群、暗い星は少し横を見て探してください。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Curcio CA, Sloan KR, Kalina RE, Hendrickson AE (1990) Human photoreceptor topography. J Comp Neurol 292:497-523 (average 4.6 million cones and 92 million rods; rod-free zone in the fovea 0.350 mm, 1.25 degrees wide; peak foveal cone density 199,000 per mm2)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2324310/"
+    },
+    {
+      "title": "Hecht S, Shlaer S, Pirenne MH (1942) Energy, quanta, and vision. J Gen Physiol 25:819-840 (threshold vision: one quantum absorbed by each of 5 to 14 rods)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2142545/"
+    },
+    {
+      "title": "Alexander RG et al. (2021) Gaze mechanisms enabling the detection of faint stars in the night sky. Eur J Neurosci 54:5357-5367 (averted vision first documented around 325 BCE; first study recording eye position during averted vision; stars of magnitude 3.3 and 3.5 matched to Megrez, the dimmest star in the Big Dipper; best detection at about 8 degrees, closer than the rod density peak predicts)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34160864/"
+    },
+    {
+      "title": "Webvision (Kolb), Photoreceptors (fovea has only cones; rod peak in a ring at about 4.5 mm or 18 degrees from the foveal pit; rods detect single quanta of light)",
+      "url": "https://www.webvision.pitt.edu/book/part-ii-anatomy-and-physiology-of-the-retina/photoreceptors/"
+    },
+    {
+      "title": "NASA Science Skywatching FAQ (a fist held at arm's length is about 10 degrees; three fingers about 5)",
+      "url": "https://science.nasa.gov/skywatching/faq"
+    },
+    {
+      "title": "Chandra X-ray Center: angular scales (at arm's length the little finger is about 1 degree, the fist about 10 degrees)",
+      "url": "https://chandra.si.edu/photo/scale.html"
+    },
+    {
+      "title": "NAOJ: ふたご座流星群が極大（2026年12月） (peak on the night of Dec 14)",
+      "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+    }
+  ]
+}
