@@ -1,0 +1,79 @@
+{
+  "topic": "How a rice cooker knows the rice is done and switches itself off without looking at the rice (boiling water cannot get hotter than 100 C because all added heat goes into turning it to steam, so the pot bottom sits at 100 C as long as free water remains; once the rice has absorbed it and the rest has steamed away, the bottom temperature shoots up; in the classic cooker a spring-loaded magnet under the pot sticks to a thermo-sensitive ferrite while cooking and is released when the ferrite passes its Curie point just above 100 C, click; told through Japan's own invention: Toshiba's ER-4 of 1955, Japan's first automatic electric rice cooker, which timed itself with one cup of water in the outer pot that took 20 minutes to boil away before a bimetal switch cut the power; priced at about a third of a monthly salary, in about half of Japanese homes within 4 years)",
+  "title": "炊飯器が勝手に止まる理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/qfhc8tTU9C8",
+    "views": 920509,
+    "days": 15,
+    "platform": "YouTube Shorts",
+    "title": "Exploded View TV: How does a rice cooker work? (Nov 27, 2026)"
+  },
+  "why": "Candidates (YouTube Shorts; views, upload dates and channel baselines read from each video page and channel Shorts tab on 2026-12-12): (1) 'How does a rice cooker work?' https://www.youtube.com/shorts/qfhc8tTU9C8 : 920K views in 15 days on a small tool-explainer channel whose other shorts get 3K-80K (one at 209K), a 50-100x outlier, the strongest relative signal found. (2) Cleo Abram 'What's In This Giant Hole?' (ITER fusion reactor) https://www.youtube.com/shorts/R4viO9hnz8U : 4.2M in 17 days vs 0.2M-1.4M usual; great 150-million-degree plasma next to -269 C magnets, but the word 核融合 skews toward news and policy in Japan this week and the mechanism is far from viewers' lives. (3) Run the Sim 'Why planes fly a curve: the map is what's bent' https://www.youtube.com/shorts/uZ0P1S7Duqw : 3.0M in 30 days on a channel usually at 2K-20K, a huge outlier, but great-circle routes are already everywhere in Japan (dozens of 大圏航路 shorts and long videos, a 3.01M Japanese short on Pacific routes). (4) Mark Rober 'How To Win Tic-Tac-Toe Every Time' https://www.youtube.com/shorts/s2k5dpgfy48 : 1.7M in 1 day, but 〇×ゲーム必勝法 shorts in Japan already reached 10M, 6M and 5M. (5) Cleo Abram 'Why Robots Suck At Hands' https://www.youtube.com/shorts/UlBFeDhGzx0 : 3.0M in 22 days, a fair outlier but no moving mechanism to explain in 90 s and no Japanese hook. (6) 'Why Does This Highway Take a GIANT Detour Over Water?' https://www.youtube.com/shorts/CX8a75JhC0I : 544K in 8 days, a North Carolina road with no Japanese angle. (7) Veritasium 'What happens if I lower this weight into the water?' https://www.youtube.com/shorts/zEmabFZvdqA : 3.5M in 40 days, normal for the channel. Pick (1): every Japanese home has a 炊飯器 and everyone has heard it finish, yet nobody knows how it knows; the 'wait, what' (it never looks at the rice) needs no language. Japanese searches on 2026-12-12 show only small shorts on it (largest 74K and 36K, most under 2K), nothing big. Ours goes further than the source and is localized: the reason boiling water is stuck at 100 C (a temperature plateau as a gauge), the magnet that lets go when it gets hot, and a second-half turn the original lacks: the automatic rice cooker is a Japanese invention, Toshiba's 1955 ER-4, whose 'timer' was a single cup of water in the outer pot that took exactly 20 minutes to boil off, priced at a third of a month's pay and in half of Japan's homes within four years. It animates beautifully: a cutaway pot with a live temperature gauge stuck on 100, water level falling, the gauge shooting up, a ferrite disc losing its pull and a spring snapping the magnet down with a click, then a 1955 double pot with its cup of water boiling away.",
+  "voice": "Konoha",
+  "instruction": "家電の仕組みをテンポよく、気持ちよく。冒頭（最初の3秒）はいきなり、本物っぽい白い炊飯器を大きく真正面から。蒸気口から湯気が勢いよく上がっていて、炊き上がりの瞬間、前面のスイッチがカチッと跳ね上がり「炊飯」から「保温」に切り替わる。それと同時に炊飯器が透けて断面図になり、中の釜とお米が見える。タイトルカードやロゴは使わない。次に釜の底に温度計の数字を大きく出し、火力を上げる矢印が増えても数字が「100℃」でぴたりと止まって動かない。熱の矢印が水面で湯気の粒に変わって上へ逃げていく様子で「熱が全部湯気に使われる」を見せる。断面図の中で水位がじわじわ下がり、お米が水を吸ってふくらむ。水が消えた瞬間、温度の数字が100から一気に駆け上がり、グラフの線も平らな台地から急に跳ね上がる（ここをアクセント色で強調）。続いて釜の底の真ん中をズームしたカットアウェイ：下からバネで押し上げられた磁石が、上の金属の円盤にくっついていて電気が流れる（電線が光る）。温度が100℃を少し超えると円盤の磁力線がフッと消え、バネが磁石を引き下ろし、レバーが動いてスイッチがカチッ。後半は1955年の古い白黒写真の質感で、二重になった釜（内釜と外釜）を断面図で。外釜にコップ1杯の水を注ぎ、沸騰して減っていく横に20分のタイマー表示が回る。水がなくなると金属の板（バイメタル）が反ってスイッチが切れる。値段は「月給の約1/3」を給料袋が3つに割れる絵で、4年後の日本地図や家の並びの半分に炊飯器が灯るアニメーション。最後は現代の台所の炊飯器に戻り、水滴が消える瞬間に「カチッ」。白とあたたかい米色のベースに、温度を表す赤オレンジ1色のアクセント。",
+  "lines": [
+    "炊飯器は、お米を一度も見ていません。",
+    "なのに炊けた瞬間、カチッと自分で止まります。",
+    "見ているのは、釜の底の温度だけ。",
+    "水は沸騰すると、いくら熱しても100度から上がりません。",
+    "熱は全部、水を湯気に変えるのに使われるからです。",
+    "だから水が残っている間、釜の底はずっと100度。",
+    "お米が水を吸い、残りが湯気になって消えると、",
+    "熱の行き場がなくなり、底の温度が一気に上がります。",
+    "この、100度を超えた瞬間が、炊き上がりの合図です。",
+    "スイッチを切るのは、釜の底にある、熱いと磁石につかなくなる金属。",
+    "スイッチを押すと、磁石がこの金属にくっつき、電気が流れます。",
+    "100度を少し超えると、金属は磁石を引きつける力を失い、",
+    "バネが磁石を引き離して、カチッ。",
+    "実は、自動で止まる炊飯器は日本生まれ。",
+    "1955年に東芝が売り出した、日本初の自動式電気釜です。",
+    "タイマー代わりは、外側の釜に入れたコップ1杯の水。",
+    "沸騰したその水が蒸発しきるまで、ちょうど20分。",
+    "水が消えて熱くなると、スイッチが切れました。",
+    "値段は月給の約3分の1なのに、",
+    "4年で、日本の家庭の約半分に広がりました。",
+    "炊飯器が待っているのはお米ではなく、水が消える瞬間なんです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "US Patent 4,234,783 'Electric rice cookers', Tokyo Shibaura Electric (Toshiba) 1980: while water remains the kettle bottom is held at about 100 C; when the water evaporates off the bottom temperature rises quickly and the magnetic member of the heat-responsive switch loses permeability, opening the switch",
+      "url": "https://patents.google.com/patent/US4234783A/en"
+    },
+    {
+      "title": "US Patent 5,111,026 'Control device and method for an electric rice cooker': in conventional cookers the ferrite of the automatic temperature switch under the inner pot loses its magnetic characteristics and the switch opens",
+      "url": "https://patents.google.com/patent/US5111026A/en"
+    },
+    {
+      "title": "JPS6040176Y2 電気炊飯器 (Hitachi Home Tec): magnetic thermostat in the centre of the hot plate, held by a spring; demagnetisation of the ferrite moves the magnet, which works the switch lever",
+      "url": "https://patents.google.com/patent/JPS6040176Y2/en"
+    },
+    {
+      "title": "TDK Tech-Mag, The Wonders of Electromagnetism: thermal sensors (ferrite below the pot holds a magnet; as cooking ends the bottom heats past the ferrite's Curie point and a spring pulls the magnet away to switch off)",
+      "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors"
+    },
+    {
+      "title": "TDK FAQ: Curie temperature (ferromagnetic below, paramagnetic above)",
+      "url": "https://product.tdk.com/en/contact/faq/ferrite-0027.html"
+    },
+    {
+      "title": "Penn State EARTH 111, Latent Heat and Freezing and Boiling Points (at 100 C the temperature levels off while heat goes into the latent heat of evaporation, about 540 cal/g vs 100 cal to warm 1 g from 0 to 100 C)",
+      "url": "https://courses.ems.psu.edu/earth111/node/841"
+    },
+    {
+      "title": "IEEE Spectrum, Toshiba's automatic rice cooker (ER-4, on sale 10 Dec 1955; double pot; bimetallic switch; boiling water holds at 100 C and soars once evaporated; one cup of water in the outer pot took 20 minutes to evaporate; 3,200 yen, about a third of the average monthly salary)",
+      "url": "https://spectrum.ieee.org/toshiba-rice-cooker"
+    },
+    {
+      "title": "東芝ライフスタイル 技術の歴史: 自動式電気釜 ER-4 (1955年、光伸社が発明、発売から4年後には全家庭の約半数に普及)",
+      "url": "https://www.toshiba-lifestyle.com/jp/corporate/rd/research/history/ricecooker/"
+    },
+    {
+      "title": "東芝未来科学館 展示ガイド: Japan's First Automatic Electric Rice Cooker (1955)",
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/en/history-zone/ichigoki/cooker.htm"
+    }
+  ]
+}
