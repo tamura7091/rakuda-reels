@@ -1,0 +1,70 @@
+{
+  "topic": "How a pile of about 300 matchboxes and coloured beads taught itself tic-tac-toe (Donald Michie's MENACE, 1961): tic-tac-toe is a forced draw with perfect play but full of traps (if X opens in a corner, O's only safe reply is the centre; the other 7 squares lose); Michie had no computer, so each matchbox is one board position (rotations and mirror images merged), each bead colour is a square; shake and tilt the box, the bead that reaches the V-shaped front is the move; at first every colour is equally common, so play is random; after a loss the beads used are confiscated, a draw adds 1 bead and a win adds 3 of the same colour; losing moves fade out and the machine avoids the traps by itself; against Michie playing optimally it drew consistently after about 20 games; nobody taught it strategy: this is reinforcement learning, the same way AlphaGo, which beat Lee Sedol 4-1 in 2016, improved by playing against itself",
+  "title": "マッチ箱が学習する仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/s2k5dpgfy48",
+    "views": 2376208,
+    "days": 2,
+    "platform": "YouTube Shorts",
+    "title": "Mark Rober: How To Win Tic-Tac-Toe Every Time (Dec 11, 2026)"
+  },
+  "why": "Candidates come from the Shorts tabs of about 35 English science and engineering channels (Reddit is blocked from this runner); views and upload dates were read from each video page on 2026-12-13. (1) Mark Rober 'How To Win Tic-Tac-Toe Every Time' https://www.youtube.com/shorts/s2k5dpgfy48 : 2.38M in 2 days. (2) Vsauce 'Ohio Is A Piano' https://www.youtube.com/shorts/53zGUdor9rU : 3.2M in 20 days, but a US-geography joke that does not travel to Japan. (3) Veritasium 'Why do astronauts on the ISS float?' https://www.youtube.com/shorts/EAuscabJPAk : 987K in 12 days (about 2x the channel's recent shorts), but 'astronauts are falling, not weightless' is already common trivia in Japan (JAXA explains it). (4) Veritasium 'This is not a thread...' https://www.youtube.com/shorts/LDloLvb3yno : 1.45M in 26 days, weak mechanism. (5) Mark Rober 'I Caught Lightning in a Bottle' https://www.youtube.com/shorts/mFfHRcFRvqk : 2.2M in 4 days, a stunt rather than a mechanism. (6) Scott Manley 'Why Did SpaceX's Superheavy Booster Not Return To Tower?' https://www.youtube.com/shorts/m2oGDCvDmdE : 1.17M in 30 days (about 8x the channel's usual 140K), but launch news ages fast. (7) Kurzgesagt 'Could You Have Two Hearts?' https://www.youtube.com/shorts/_ak28Nr7JAU : 1.2M in 6 days, medical, excluded. (8) 3Blue1Brown '16 ants on a circle' https://www.youtube.com/shorts/FRxrnyYaNuc : 292K in 2 days, a puzzle that needs maths. Pick (1): tic-tac-toe (マルバツゲーム) is played by every Japanese child, needs no language, and is a grid that animates perfectly. But its strategy is already well covered in Japanese articles (gendai.media etc.), so ours keeps the corner trap as the setup and turns on a far stranger reveal the original does not have: in 1961 a machine made of about 300 matchboxes and coloured beads learned to stop losing by itself, by confiscating beads after losses. It is the channel's strongest genre (CS mechanism moving on screen: sort 105K, route search 151K) plus an AI angle everyone cares about now, told with things a Japanese viewer has in a drawer. Japanese YouTube search (マッチ箱 三目並べ, MENACE マッチ箱) finds only a 12-view video and one long podcast episode on neural networks; no short on it.",
+  "voice": "Konoha",
+  "instruction": "AIの仕組みを、手品の種明かしのようにテンポよく。冒頭（最初の3秒）はいきなり、タンスのように積み上げた約300個の本物の茶色いマッチ箱の山を斜めから大きく画面いっぱいに。1つの箱の引き出しがスッと開き、中の色とりどりのビーズが前へ転がって、先頭のV字の仕切りで1粒が止まる。その瞬間、横の3×3のマス目にポンと〇が置かれる。タイトルカードやロゴは使わない。次にマス目だけを大きく：先手の×が角に入り、後手の残り8マスのうち7マスが赤く点滅（負け）、真ん中だけが緑に光る。赤いマスに打った場合は、×が2方向にリーチをかけて勝つ流れを短く再生。1961年の場面はマッチ箱の山に戻り、各箱の表面に違う盤面の絵が描かれているのを見せる。9マスそれぞれに色を割り当てた凡例（白、黒、赤、緑など9色）を出し、箱の中のビーズの色がそのまま打つマスになることを示す。箱を振って傾ける動き→先頭のビーズ→その色のマスに〇。最初はどの色も同じ数で、〇があちこちにデタラメに置かれる。負けた試合では使ったビーズが箱からパッと抜き取られて消え、引き分けでは同じ色が1粒、勝ちでは3粒ザラッと足される。対局を早回しで重ねると、箱の中で負ける手の色が減って偏っていき、勝敗グラフが約20戦目から引き分けばかりの平らな線になる。「作戦は誰も教えていない」で全体を引いて、マッチ箱の山を静かに見せる。最後は碁盤に切り替わり、AlphaGoが自分自身と何千局も打つ盤面が高速で重なっていく。背景は落ち着いた濃いネイビー、マッチ箱のクラフト色と、ビーズのカラフルな色だけをアクセントに。",
+  "lines": [
+    "このマッチ箱の山が、",
+    "マルバツゲームを、自分で覚えました。",
+    "マルバツは、正しく打てば必ず引き分け。",
+    "でも、落とし穴だらけです。",
+    "先手が角に打ったら、後手が助かるのは、真ん中だけ。",
+    "他の7マスだと、先手が必ず勝ちます。",
+    "1961年、コンピューターを使えなかった研究者が、",
+    "約300個のマッチ箱で、学ぶ機械を作りました。",
+    "箱1つが、盤面1つ。",
+    "中のビーズは、色ごとに、打つマスが決まっています。",
+    "今の盤面の箱を振って、",
+    "先頭に転がり出た色のマスに打ちます。",
+    "最初はどの色も同じ数。ただのデタラメです。",
+    "負けたら、その試合で使ったビーズを没収。",
+    "その手は、次から選ばれにくくなります。",
+    "引き分けなら1個、勝てば3個、同じ色を足します。",
+    "繰り返すと、負ける手のビーズが消えていき、",
+    "落とし穴を、自分で避けるようになります。",
+    "最善手で挑む開発者本人とも、約20戦で、引き分けが続くようになりました。",
+    "作戦は、誰も教えていません。",
+    "失敗した手を減らし、うまくいった手を増やすだけ。",
+    "この学び方は、強化学習と呼ばれます。",
+    "囲碁で世界トップ棋士に勝ったAlphaGoも、",
+    "自分自身と対局する、同じ学び方で強くなりました。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Michie, D. (1963) Experiments on the mechanization of game-learning, Part I. The Computer Journal 6(3):232-236: built from matchboxes and coloured beads, one box per essentially distinct position (variants by symmetry treated as one), bead colours = squares, shake and tilt, V-shaped partition picks the move, beads replicated 4/3/2/1 by stage, defeat confiscates the selected bead, draw +1, win +3",
+      "url": "https://academic.oup.com/comjnl/article/6/3/232/360077"
+    },
+    {
+      "title": "Wikipedia, Matchbox Educable Noughts and Crosses Engine: 304 matchboxes, Michie and Chambers 1961, no computer available, starts random, Michie used optimal strategy and they began to draw consistently after twenty games (Penguin Science Survey 1961)",
+      "url": "https://en.wikipedia.org/wiki/Matchbox_Educable_Noughts_and_Crosses_Engine"
+    },
+    {
+      "title": "Matthew Scroggs (UCL), MENACE: 304 matchboxes, starting beads 4/3/2/1, win +3, draw +1, loss removes the bead; Michie's tournament 220 games over 16 hours, drew consistently after 20 games",
+      "url": "http://www.mscroggs.co.uk/blog/19"
+    },
+    {
+      "title": "Chalkdust magazine (UCL), Menace: the Machine Educable Noughts And Crosses Engine: 304 matchboxes, MENACE always starts",
+      "url": "https://chalkdustmagazine.com/features/menace-machine-educable-noughts-crosses-engine/"
+    },
+    {
+      "title": "Wikipedia, Tic-tac-toe: a forced draw with best play; O must always respond to a corner opening with a centre mark, a corner or edge reply lets X force a win",
+      "url": "https://en.wikipedia.org/wiki/Tic-tac-toe"
+    },
+    {
+      "title": "Google DeepMind, AlphaGo: trained by reinforcement learning playing against versions of itself; won 4-1 against Lee Sedol in Seoul, March 2016",
+      "url": "https://deepmind.google/research/breakthroughs/alphago/"
+    }
+  ]
+}
