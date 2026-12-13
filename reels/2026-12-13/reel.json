@@ -1,0 +1,77 @@
+{
+  "topic": "How the whole 広辞苑 could in theory be stored in a single scratch on a chopstick, and why no ruler in the universe could ever read it back (every character already has a number in Unicode, e.g. あ = U+3042 = 12354; write the dictionary's numbers in a row behind '0.' to get one decimal between 0 and 1, and scratch the chopstick at that fraction of its length; reading it back is measuring the scratch's distance and dividing by the length; but the digits you can read depend on how finely you can measure: a 20 cm chopstick measured to one atom (~0.1 nm) gives about 9 digits, one character; even the 93-billion-light-year observable universe marked off in Planck lengths (1.616e-35 m) gives only about 61 digits, 12 characters)",
+  "title": "傷1本に辞書を入れる方法",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/0IZcjWtWmDA",
+    "views": 933740,
+    "days": 26,
+    "platform": "YouTube Shorts",
+    "title": "3Blue1Brown: Encoding the encyclopedia on a rod (Nov 17, 2026)"
+  },
+  "why": "Reddit was blocked from this runner, so candidates come from the Shorts tabs of about 50 English explainer, science and engineering channels (views and upload dates read from each video page on 2026-12-13). (1) 3Blue1Brown 'Encoding the encyclopedia on a rod' https://www.youtube.com/shorts/0IZcjWtWmDA : 934K in 26 days; the channel's other recent shorts sit at 46K-300K (median about 280K), so a 3x+ outlier on a math channel. (2) zackdfilms 'How Spies Hid Secrets In Chess Pieces' https://www.youtube.com/shorts/-z_6TmXdPaE : 3.6M in 2 days, but normal for that channel (1-2M) and a spy story with no mechanism to animate for 90 s. (3) Linus Tech Tips 'Display Ports Explained' https://www.youtube.com/shorts/8KrRpYH5Wg8 : 2.2M in 9 days (about 5x usual), but connector trivia is weak for a Japanese general audience. (4) ElectroBOOM 'Why Wires Twitch' https://www.youtube.com/shorts/XQfc_hxI6rQ : 636K in 3 days, normal for the channel; parallel wires pulling on each other is nice but a small 'wait what'. (5) Veritasium 'Why you can't trust a test that's 99% accurate' https://www.youtube.com/shorts/2QSkkhbl3v4 : 1.77M in 32 days, but it is told through medical testing (no medical topics). (6) Veritasium 'Why do deserts get cold at night?' https://www.youtube.com/shorts/rL0qEmTRI-I : 2.1M in 37 days, about the channel's normal. (7) Dr Ben Miles 'Norway Deploys 2,000 AI Laser Robots to Protect Salmon' https://www.youtube.com/shorts/4tZxbfxT3w8 : 4.1M in 26 days, a good salmon/sushi angle but news more than mechanism. Pick (1): the 'wait, what' (a whole dictionary in ONE scratch) needs no language, is pure picture, and the CS/encoding genre is the channel's strongest (sort 105K, vectorization). Japanese YouTube searches (棒 1本の傷 百科事典, 百科事典 棒に刻む, 3Blue1Brown 百科事典 棒, the English title) return nothing on it, and 3Blue1Brown Japan has not translated it. Ours is localized and goes further: a 割り箸 instead of a metal rod, the 広辞苑 instead of an encyclopedia, real Unicode numbers (あ = 12354), a concrete count of what atom-level precision buys (about 9 digits, one character), and a second, bigger turn the original does not have: even the whole observable universe as the ruler, marked in Planck lengths, reads only about 61 digits, 12 characters. Ending: it fits in theory, but no ruler in the universe can read it.",
+  "voice": "Konoha",
+  "instruction": "数学のアイデアを、手品の種明かしのようにテンポよく。冒頭（最初の3秒）はいきなり、本物の木の割り箸を真横から大きく、画面いっぱいに。カッターの刃がスッと1本だけ細い傷を引き、そこへカメラがぐっと寄る。タイトルカードやロゴは使わない。次に「あ」の文字がパタッと「12354」の数字に裏返り、続いて辞書の文字が次々に番号へ変わって右へ流れ、横にどこまでも伸びる1本の長い数字の列になる（桁数カウンターが1000万を超えて回る）。その先頭に「0.」がつき、0から1の数直線が割り箸の長さにぴったり重なる。0.5が割り箸の真ん中に落ちる例を見せたあと、長い小数の位置に傷が刻まれる。読み取りは、端から傷までの長さを測るメジャーと「÷ 割り箸の長さ」の式、出てきた小数が逆再生で文字に戻り、辞書のページになる。後半の落とし穴：傷の部分を顕微鏡のように何段もズームしていくと、木の繊維、さらに原子の粒の並びが見え、原子1個ぶん以上は測れない。読めた桁は「0.12354」のあと4桁ほどで止まり、文字は「あ」1文字だけが光る。次に定規がどんどん大きくなり、地球、太陽系、銀河を越えて宇宙全体（直径約930億光年）になる。そこに最小の目盛りを刻んでも、読める数字は61桁、文字はわずか12マスだけ埋まる。最後は割り箸の傷に戻り、ゆっくり引いて終わる。背景は落ち着いた濃いネイビー、木の色と、傷・数字を示すアクセントに明るい黄色1色。",
+  "lines": [
+    "この割り箸の傷1本に、",
+    "広辞苑を、丸ごと入れられます。",
+    "まず、文字を数字に変えます。",
+    "コンピューターの世界共通の文字コードでは、「あ」は12354番。",
+    "広辞苑の文字を全部番号にして、端から順に並べると、",
+    "1000万桁を超える、たった1つの巨大な数になります。",
+    "その頭に「0.」をつけると、0と1の間の小数です。",
+    "0.5なら、割り箸のちょうど真ん中。",
+    "広辞苑の小数が指す位置にも、傷を1本だけつけます。",
+    "読むときは、端から傷までの長さを、割り箸の長さで割るだけ。",
+    "出てきた小数が、そのまま広辞苑の全文に戻ります。",
+    "ただし、ここに落とし穴があります。",
+    "小数を何桁まで読めるかは、測る細かさで決まるんです。",
+    "20センチの割り箸を、原子1個ぶんの細かさで測っても、",
+    "読める桁は、せいぜい9桁。",
+    "「あ」1文字で5桁なので、入るのは、たった1文字です。",
+    "では、定規を宇宙の大きさにしたら。",
+    "直径約930億光年の宇宙全体を、",
+    "物理学で考えられる最小の長さ、プランク長で刻んでも、",
+    "読めるのは約61桁。",
+    "文字にして、わずか12文字です。",
+    "傷1本に、理屈では全部入ります。",
+    "でも、それを読み取れる定規は、この宇宙のどこにもないんです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "Unicode Standard code chart, Hiragana (U+3040-U+309F): U+3042 HIRAGANA LETTER A (hex 3042 = decimal 12354)",
+      "url": "https://www.unicode.org/charts/PDF/U3040.pdf"
+    },
+    {
+      "title": "NIST CODATA 2022: Planck length 1.616 255(18) x 10^-35 m",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?plkl"
+    },
+    {
+      "title": "Caltech IPAC Cool Cosmos, How big is the Universe?: the observable universe is about 92 billion light-years across once expansion is accounted for",
+      "url": "https://coolcosmos.ipac.caltech.edu/ask/237-How-big-is-the-Universe-"
+    },
+    {
+      "title": "Wikipedia, Observable universe: diameter about 28.5 Gpc, about 93 billion light-years or 8.8 x 10^26 m",
+      "url": "https://en.wikipedia.org/wiki/Observable_universe"
+    },
+    {
+      "title": "University of Wisconsin MRSEC, What is the nanoscale?: one atom measures about 0.1-0.3 nm depending on the element",
+      "url": "https://education.mrsec.wisc.edu/what-is-the-nanoscale-size-and-scale/"
+    },
+    {
+      "title": "紀伊國屋書店 広辞苑 第七版（普通版）岩波書店 2018年1月: 3,216ページ、総項目数25万 (even at 700 characters a page x 5 digits a character that is over 10 million digits)",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784000801317"
+    },
+    {
+      "title": "jmac.org, The Encoder notes: the encyclopedia encoded in a single straight scratch on a metal rod, a thought experiment attributed to Martin Gardner's Aha! books",
+      "url": "https://jmac.org/encoder/notes.html"
+    },
+    {
+      "title": "Calculation: 0.2 m / 1e-10 m = 2 x 10^9 (about 9 digits); 8.8e26 m / 1.616e-35 m = 5.4 x 10^61 (about 61 digits); Unicode BMP Japanese characters are 5-digit decimals, so 9 digits = 1 character and 61 digits = 12 characters",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?plkl"
+    }
+  ]
+}
