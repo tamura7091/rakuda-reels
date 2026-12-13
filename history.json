@@ -329,5 +329,16 @@
   "media_id": "18082187426481469",
   "permalink": "https://www.instagram.com/reel/Dg2Cm5kBFJg/",
   "comment_id": "17991816567108567"
+ },
+ {
+  "date": "2026-12-13",
+  "posted": "2026-12-13T10:01:01.439Z",
+  "slug": "2026-12-13",
+  "title": "傷1本に辞書を入れる方法",
+  "topic": "How the whole 広辞苑 could in theory be stored in a single scratch on a chopstick, and why no ruler in the universe could ever read it back (every character already has a number in Unicode, e.g. あ = U+3042 = 12354; write the dictionary's numbers in a row behind '0.' to get one decimal between 0 and 1, and scratch the chopstick at that fraction of its length; reading it back is measuring the scratch's distance and dividing by the length; but the digits you can read depend on how finely you can measure: a 20 cm chopstick measured to one atom (~0.1 nm) gives about 9 digits, one character; even the 93-billion-light-year observable universe marked off in Planck lengths (1.616e-35 m) gives only about 61 digits, 12 characters)",
+  "inspiration": "https://www.youtube.com/shorts/0IZcjWtWmDA",
+  "media_id": "18110994064982053",
+  "permalink": "https://www.instagram.com/reel/Dg4nSdmtJaE/",
+  "comment_id": "18140662534730193"
  }
 ]
