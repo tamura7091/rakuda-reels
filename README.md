@@ -77,6 +77,31 @@ most 5 hours, and if the time is still ahead it starts the next run with workflo
 the relay the moment it stages a reel, a post starts it toward the next staged reel, and any scheduled run GitHub does
 start joins it. Post at once by hand: Actions → Post reel → Run workflow with "now".
 
+## The admins' doc: ideas, comments, views (since 2026-12-14)
+
+The Google Doc [Rakuda reels](https://docs.google.com/document/d/1iPSkb2w8Rx2sBUaukT2PK2z39AmcxjadlcAgL-J5lyw/edit)
+(owned by team@hacozy.com) is where admins steer the reels, any time ([tools/doc.mjs](tools/doc.mjs)):
+- **「アイデア」 tab, first**: free ideas, one per line. The agent reads it before anything else and makes the first
+  unused idea it can make well; then it appends 「→ 使用済み（slug）」 to that line, so no idea is made twice.
+- **One tab per reel** (`<slug> <title>`, newest first): 状態, 再生数, title, source video, the idea used, script,
+  caption, sources. Added when the reel is staged, so admins can comment on it before and after it posts.
+- **Comments and suggestions** (suggestion mode) on any tab are instructions for the next reels. The agent answers
+  each comment it acted on with a one-line reply.
+- **When it reads**: at the start of every make run (step A0), which post.yml starts right after each 19:00 JST post
+  (about 19:05 JST; the 04:30 JST cron is the fallback). Anything written before then shapes the next reel.
+- **Views**: after each post, post.yml writes views, reach, average watch time, shares and saves of every reel posted
+  in the last 30 days into its tab's 再生数 line (so the previous night's reel shows its first-day numbers), and A0
+  refreshes them before the read.
+- **No repeats**: topics and source videos in history.json and in every reel tab, and every 使用済み idea, are off limits.
+
+Sign-in is keyless: the service account `rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com` (GCP project
+rakuda-engine, team@hacozy.com; the org forbids SA keys) is reached from this repo's Actions through Workload Identity
+Federation (pool `github`, provider `rakuda-reels`, limited to tamura7091/rakuda-reels) with
+google-github-actions/auth. The doc must be shared with that address as Editor. Every doc step is
+`continue-on-error`: the reel never waits on the doc. Locally:
+`GOOGLE_TOKEN=$(gcloud auth print-access-token --impersonate-service-account=rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com --scopes=https://www.googleapis.com/auth/documents,https://www.googleapis.com/auth/drive) node tools/doc.mjs read`
+(gcloud configuration `rakuda`, signed in as team@hacozy.com).
+
 ## The ending and comment DMs
 
 Every reel ends with 「この動画は全て、AI動画編集ツール「Rakuda」で編集しました。ツールが気になる方は、「Rakuda」とコメントしてください。」

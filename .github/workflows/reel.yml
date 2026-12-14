@@ -35,6 +35,7 @@ permissions:
   contents: write
   actions: write # tools/render.sh starts the sharded render (render.yml)
   issues: write # the alert when a reel that passed review is not posted
+  id-token: write # keyless Google sign-in for the admins' doc (tools/doc.mjs)
 concurrency: reel
 env:
   # WebGL through Mesa's llvmpipe (installed below), 3x faster than Chrome's SwiftShader on a runner without a GPU
@@ -104,6 +105,29 @@ jobs:
         with:
           path: ~/debs
           key: debs-reel-v1
+      - name: Sign in to Google as rakuda-reels-doc (keyless, the admins' doc)
+        id: gdoc
+        if: inputs.reel_dir == ''
+        continue-on-error: true # the reel never waits on the doc
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/167983293602/locations/global/workloadIdentityPools/github/providers/rakuda-reels
+          service_account: rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/documents,https://www.googleapis.com/auth/drive
+          create_credentials_file: false
+      - name: A0. Read the admins' doc (ideas, comments, suggestions, views)
+        if: inputs.reel_dir == ''
+        continue-on-error: true
+        env:
+          GOOGLE_TOKEN: ${{ steps.gdoc.outputs.access_token }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          node tools/doc.mjs ensure || true
+          node tools/doc.mjs views || echo "::warning::views were not written to the doc"
+          node tools/doc.mjs read > /tmp/doc.md \
+            || { echo "::warning::the admins' doc could not be read"; echo "The admins' doc could not be read today." > /tmp/doc.md; }
+          wc -c /tmp/doc.md
       - name: A. Topic and script (Claude Code)
         id: script
         run: |
@@ -115,7 +139,7 @@ jobs:
           dir="reels/$(TZ=Asia/Tokyo date +%F)"
           [ -e "$dir/reel.json" ] && dir="$dir-$(TZ=Asia/Tokyo date +%H%M)" # a second run that day keeps its own folder
           mkdir -p "$dir" && echo "dir=$dir" >> "$GITHUB_OUTPUT"
-          { echo "Today is $(TZ=Asia/Tokyo date +%F) (JST). REEL_DIR is $dir."; cat prompts/script.md; } > /tmp/prompt.md
+          { echo "Today is $(TZ=Asia/Tokyo date +%F) (JST). REEL_DIR is $dir. DOC_FILE is /tmp/doc.md."; cat prompts/script.md; } > /tmp/prompt.md
           claude -p "$(cat /tmp/prompt.md)" --model opus --dangerously-skip-permissions --output-format stream-json --verbose > "$dir/script.log"
           node -e 'const r=require("./'"$dir"'/reel.json");if(!r.lines?.length)process.exit(1);console.log(r.topic, "|", r.why);console.log(r.lines.join("\n"))'
       - name: A2. Gemini writes the script's Japanese (Claude keeps the facts)
@@ -198,6 +222,23 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "reel ${{ steps.script.outputs.dir }}"
           git pull --rebase -q && git push -q
+      - name: Sign in to Google as rakuda-reels-doc (keyless, the admins' doc)
+        id: gdoc2
+        if: success() && inputs.publish != true && (github.event_name == 'schedule' || inputs.stage || inputs.reel_dir != '')
+        continue-on-error: true # the reel never waits on the doc
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/167983293602/locations/global/workloadIdentityPools/github/providers/rakuda-reels
+          service_account: rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/documents,https://www.googleapis.com/auth/drive
+          create_credentials_file: false
+      - name: Add the reel's tab to the admins' doc (and mark its idea used, answer the comments)
+        if: success() && steps.gdoc2.outcome == 'success' && inputs.publish != true && (github.event_name == 'schedule' || inputs.stage || inputs.reel_dir != '')
+        continue-on-error: true
+        env:
+          GOOGLE_TOKEN: ${{ steps.gdoc2.outputs.access_token }}
+        run: node tools/doc.mjs tab ${{ steps.script.outputs.dir }}
       # A staged reel: start post.yml's relay so the post never waits on GitHub's unreliable schedule. Only after the push
       # above: post.yml finds the reel by its committed review.json, and a relay started before the push (2026-12-01)
       # checked out main 4 s too early, saw "Nothing staged" and ended the relay.

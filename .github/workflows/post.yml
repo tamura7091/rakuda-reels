@@ -23,6 +23,7 @@ permissions:
   contents: write
   issues: write
   actions: write # the relay: a run starts the next one
+  id-token: write # keyless Google sign-in for the admins' doc (tools/doc.mjs)
 concurrency: post
 jobs:
   post:
@@ -75,6 +76,23 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "posted ${{ steps.when.outputs.dir }}"
           git pull --rebase -q && git push -q
+      - name: Sign in to Google as rakuda-reels-doc (keyless, the admins' doc)
+        id: gdoc
+        if: success() && steps.when.outputs.dir
+        continue-on-error: true # the reel never waits on the doc
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/167983293602/locations/global/workloadIdentityPools/github/providers/rakuda-reels
+          service_account: rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/documents,https://www.googleapis.com/auth/drive
+          create_credentials_file: false
+      - name: Write the post and every recent reel's views into the admins' doc
+        if: success() && steps.gdoc.outcome == 'success' && steps.when.outputs.dir
+        continue-on-error: true
+        env:
+          GOOGLE_TOKEN: ${{ steps.gdoc.outputs.access_token }}
+        run: node tools/doc.mjs posted "${{ steps.when.outputs.dir }}" && node tools/doc.mjs views
       - name: Start the relay toward the next staged reel, and make the next reel
         if: success() && steps.when.outputs.dir
         run: |

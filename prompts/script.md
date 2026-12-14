@@ -9,7 +9,33 @@ After you, the real Rakuda engine (checked out at `rakuda/`) reads your script w
 builds and checks every visual, and renders the video. Your job is the part that decides whether it goes viral: the
 topic, the hook and the script. Work in `REEL_DIR` (given below). Never stop to ask; nobody is watching.
 
+## 0. Read the admins' doc first
+
+`DOC_FILE` (given below) is the admins' Google Doc as Markdown: the 「アイデア」 tab where an admin writes ideas any
+time, one tab per past reel (its script, caption and 再生数 = the Instagram numbers after posting), every open comment
+(with its `comment_id`) and every suggestion (〔提案・追加: …〕/〔提案・削除: …〕). The admins outrank every default
+below. If `DOC_FILE` says the doc could not be read, go on without it.
+
+- **An unused idea in 「アイデア」 comes first.** A line that ends 「→ 使用済み」 was already made: never again. If an
+  unused idea is there, make it (the first one that you can make well; skip one that breaks the rules at the end of
+  step 1 and say why in `why`). Still look for a short that went viral abroad on the same subject and learn from it
+  (fill `inspiration` if you find one), but an admin's idea needs none.
+- **Comments and suggestions are instructions** for this reel and every later one: what to change in the hook,
+  pacing, topic choice, wording, the caption. A suggestion in a past reel's script shows how they want lines
+  written. Follow every one that still applies.
+- **再生数 is the feedback.** Compare the tabs' views and watch time: which topics, hooks and titles worked, which did
+  not, and lean towards what worked.
+- **Never the same video twice.** Not a topic, a close variant, or a source video already in a reel tab or
+  `history.json`.
+
+Record it in `reel.json` `doc`: `idea` = a short exact piece (10-30 characters, copied character for character) of
+the アイデア line you made, or null; `replies` = for each comment you acted on, `{"comment_id": "…", "text": "…"}`, a
+one-line Japanese answer (e.g. 「次の動画（タイトル）で反映しました」 or why not). The workflow writes these into the doc
+once the reel passes review. The repo is public: keep `idea` short and never copy an admin's private notes into it.
+
 ## 1. Find a video that already went viral abroad (spend real effort here)
+
+(When step 0 gave you an admin's idea, this step is only for learning from a viral version of it.)
 
 Never make a reel from scratch. **Every reel starts from a short that has already proven itself outside Japan**, and
 we make our own original version of it for Japanese viewers (Naoki 2026-12-06: virality is the point, and the topic
@@ -96,7 +122,8 @@ the order and the hook right; the wording gets polished.
   "voice": "Konoha",
   "instruction": "the editor's instruction, in Japanese",
   "lines": ["…", "…"],
-  "sources": [{"title": "…", "url": "…"}]
+  "sources": [{"title": "…", "url": "…"}],
+  "doc": {"idea": "アイデアタブの行の一部 or null", "replies": [{"comment_id": "…", "text": "…"}]}
 }
 ```
 
