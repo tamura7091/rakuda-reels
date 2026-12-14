@@ -170,8 +170,8 @@ if (cmd === 'posted') {
   const row = read('history.json').find((r) => r.slug === slug);
   const tab = reelTab(await get('PREVIEW_WITHOUT_SUGGESTIONS'), slug);
   if (!row || !tab) { console.log(`no ${row ? 'tab' : 'history row'} for ${slug}`); process.exit(0); }
-  const at = new Date(Date.parse(row.posted) + 9 * 36e5).toISOString().slice(0, 16).replace('T', ' ');
-  await update(setLine(tab, '状態:', `状態: 投稿済み ${at} JST ${row.permalink}`));
+  const at = row.posted ? new Date(Date.parse(row.posted) + 9 * 36e5).toISOString().slice(0, 16).replace('T', ' ') + ' JST' : row.date; // early rows have only the date
+  await update(setLine(tab, '状態:', `状態: 投稿済み ${at} ${row.permalink}`));
   console.log(`marked ${slug} posted`);
   process.exit(0);
 }
@@ -180,7 +180,7 @@ if (cmd === 'views') {
   const ig = (process.env.IG_TOKEN ?? '').trim();
   if (!ig) throw new Error('IG_TOKEN is not set');
   const since = process.argv.includes('--all') ? 0 : Date.now() - 30 * 864e5;
-  const rows = read('history.json').filter((r) => r.media_id && Date.parse(r.posted ?? '') > since);
+  const rows = read('history.json').filter((r) => r.media_id && Date.parse(r.posted ?? r.date ?? '') >= since);
   const doc = await get('PREVIEW_WITHOUT_SUGGESTIONS');
   const now = new Date(Date.now() + 9 * 36e5).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
   for (const r of rows) {
