@@ -1,0 +1,46 @@
+# The admins' Google Doc by hand (tools/doc.mjs; README › The admins' doc). reel.yml and post.yml do all of this on
+# their own; this is for checking the sign-in and for backfilling a tab for each reel of the last 14 days.
+name: Admins' doc
+on:
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: Add a tab for every reel of the last 14 days that has none (posted or staged), then write views
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  doc:
+    runs-on: ubuntu-latest
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: gdoc
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/167983293602/locations/global/workloadIdentityPools/github/providers/rakuda-reels
+          service_account: rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/documents,https://www.googleapis.com/auth/drive
+          create_credentials_file: false
+      - name: Backfill, then read
+        env:
+          GOOGLE_TOKEN: ${{ steps.gdoc.outputs.access_token }}
+        run: |
+          node tools/doc.mjs ensure
+          if [ "${{ inputs.backfill }}" = true ]; then
+            since=$(TZ=Asia/Tokyo date -d '-14 days' +%F)
+            for d in $(ls reels | sort); do # oldest first: each new tab goes right after アイデア, so the newest ends on top
+              [ "${d:0:10}" \< "$since" ] && continue
+              [ -f "reels/$d/review.json" ] && node -e 'process.exit(require("./reels/'"$d"'/review.json").pass?0:1)' || continue
+              node tools/doc.mjs tab "reels/$d" && node tools/doc.mjs posted "reels/$d"
+            done
+            node tools/doc.mjs views
+          fi
+          node tools/doc.mjs read | tee /tmp/doc.md | head -c 3000

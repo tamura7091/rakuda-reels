@@ -114,7 +114,8 @@ if (cmd === 'tab') {
   const reel = read(path.join(dir, 'reel.json'));
   const caption = fs.readFileSync(path.join(root, dir, 'caption.txt'), 'utf8').trim();
   let doc = await get('PREVIEW_WITHOUT_SUGGESTIONS');
-  if (!reelTab(doc, slug)) {
+  if (reelTab(doc, slug)) { console.log(`${slug} already has its tab`); process.exit(0); } // so a rerun never replies twice
+  {
     const index = tabs(doc).some((t) => titleOf(t) === IDEAS) ? 1 : 0; // newest right after アイデア
     const r = await update([{ addDocumentTab: { tabProperties: { title: `${slug} ${reel.title ?? reel.topic}`.slice(0, 100), index } } }]);
     const tabId = r.replies[0].addDocumentTab.tabProperties.tabId;
