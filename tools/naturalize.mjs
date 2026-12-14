@@ -7,12 +7,12 @@
 //   GEMINI_API_KEY=… node tools/naturalize.mjs reels/<dir>
 import fs from 'node:fs';
 import path from 'node:path';
-import { apply, credits, words } from './offer.mjs';
+import { apply, offer, words } from './offer.mjs';
 
 const dir = path.resolve(process.argv[2]);
 const file = path.join(dir, 'reel.json');
 // the ending says what Rakuda offers today (tools/offer.mjs), whatever the draft was given
-const today = words(await credits()), END = today.end;
+const now = await offer(), today = words(now.credits, now.left), END = today.end;
 apply(dir, today);
 const reel = JSON.parse(fs.readFileSync(file, 'utf8'));
 const key = process.env.GEMINI_API_KEY;

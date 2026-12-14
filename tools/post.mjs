@@ -18,13 +18,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { credits, words } from './offer.mjs';
+import { offer, words } from './offer.mjs';
 
 const VERSION = 'v23.0';
 const API = `https://graph.facebook.com/${VERSION}`;
 const PAGE = '1324386664102091'; // the Rakuda Facebook Page, linked to @rakuda.studio
 // the pinned comment: what Rakuda offers when the reel goes up (tools/offer.mjs; free credits only while an offer is open)
-const COMMENT = words(await credits()).comment;
+const open = await offer();
+const COMMENT = words(open.credits, open.left).comment;
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const publish = args.includes('--publish');
