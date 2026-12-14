@@ -119,8 +119,11 @@ if (cmd === 'tab') {
   let doc = await get('PREVIEW_WITHOUT_SUGGESTIONS');
   if (reelTab(doc, slug)) { console.log(`${slug} already has its tab`); process.exit(0); } // so a rerun never replies twice
   {
-    const index = tabs(doc).some((t) => titleOf(t) === IDEAS) ? 1 : 0; // newest right after アイデア
-    const r = await update([{ addDocumentTab: { tabProperties: { title: `${slug} ${reel.title ?? reel.topic}`.slice(0, 100), index } } }]);
+    // newest first right after アイデア, wherever a backfill adds it: after every reel tab with a later slug
+    const top = doc.tabs ?? [];
+    const index = (top.some((t) => titleOf(t) === IDEAS) ? 1 : 0) + top.filter((t) => /^\d{4}-\d{2}-\d{2}/.test(titleOf(t)) && titleOf(t).split(' ')[0] > slug).length;
+    const name = reel.title ?? reel.topic.split(/[(:（]/)[0].trim();
+    const r = await update([{ addDocumentTab: { tabProperties: { title: [...`${slug} ${name}`].slice(0, 50).join('').trim(), index } } }]);
     const tabId = r.replies[0].addDocumentTab.tabProperties.tabId;
     const insp = reel.inspiration?.url ? `${reel.inspiration.url}${reel.inspiration.views ? `（${Number(reel.inspiration.views).toLocaleString('en')}回再生）` : ''}` : 'なし';
     const blocks = [
