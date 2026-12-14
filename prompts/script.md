@@ -16,7 +16,7 @@ time, one tab per past reel (its script, caption and 再生数 = the Instagram n
 (with its `comment_id`) and every suggestion (〔提案・追加: …〕/〔提案・削除: …〕). The admins outrank every default
 below. If `DOC_FILE` says the doc could not be read, go on without it.
 
-- **An unused idea in 「アイデア」 comes first.** A line that ends 「→ 使用済み」 was already made: never again. If an
+- **An unused idea in 「アイデア」 comes first.** A line with 「→ 作成済み」 (struck through) was already made: never again. If an
   unused idea is there, make it (the first one that you can make well; skip one that breaks the rules at the end of
   step 1 and say why in `why`). Still look for a short that went viral abroad on the same subject and learn from it
   (fill `inspiration` if you find one), but an admin's idea needs none.
@@ -36,6 +36,15 @@ once the reel passes review. The repo is public: keep `idea` short and never cop
 ## 1. Find a video that already went viral abroad (spend real effort here)
 
 (When step 0 gave you an admin's idea, this step is only for learning from a viral version of it.)
+
+**Rotate across three kinds of topic** (Naoki 2026-12-14: the topics should be wider), not only science:
+1. **地理 (geography)**: why a border, a city, a river, a coastline or a country is the way it is (an odd border, a
+   city built where it should not be, why a map lies), told on a real map.
+2. **歴史 (history)**: one moment or invention that changed how we live, and the surprising reason behind it.
+3. **〜の仕組み of everyday things**: how something a viewer holds or sees every day actually works (時計の仕組み,
+   カメラの仕組み, 電子レンジ, エレベーター, 自動ドア, ICカード), opened up so the mechanism moves.
+Look at the reel tabs and `history.json`: pick the kind the last few reels had least of, and search viral shorts of
+that kind (geography, history and how-it-works accounts count as much as science ones).
 
 Never make a reel from scratch. **Every reel starts from a short that has already proven itself outside Japan**, and
 we make our own original version of it for Japanese viewers (Naoki 2026-12-06: virality is the point, and the topic

@@ -82,7 +82,7 @@ start joins it. Post at once by hand: Actions → Post reel → Run workflow wit
 The Google Doc [Rakuda reels](https://docs.google.com/document/d/1iPSkb2w8Rx2sBUaukT2PK2z39AmcxjadlcAgL-J5lyw/edit)
 (owned by team@hacozy.com) is where admins steer the reels, any time ([tools/doc.mjs](tools/doc.mjs)):
 - **「アイデア」 tab, first**: free ideas, one per line. The agent reads it before anything else and makes the first
-  unused idea it can make well; then it appends 「→ 使用済み（slug）」 to that line, so no idea is made twice.
+  unused idea it can make well; then it appends 「→ 作成済み（slug）」 to that line and strikes it through, so no idea is made twice.
 - **One tab per reel** (`<slug> <title>`, newest first): 状態, 再生数, title, source video, the idea used, script,
   caption, sources. Added when the reel is staged, so admins can comment on it before and after it posts.
 - **Comments and suggestions** (suggestion mode) on any tab are instructions for the next reels. The agent answers
@@ -94,7 +94,12 @@ The Google Doc [Rakuda reels](https://docs.google.com/document/d/1iPSkb2w8Rx2sBU
   refreshes them before the read.
 - **Past videos**: Actions → Admins' doc → backfill adds a tab for every reel this pipeline made, and one tab
   「自動化以前の動画」 listing every other reel on @rakuda.studio (hand-posted, before 2026-11) with its views.
-- **No repeats**: topics and source videos in history.json and in every reel tab, and every 使用済み idea, are off limits.
+- **The look** (2026-12-14, Naoki: "make it clean UI"): each reel tab is a page with the title, one grey status line
+  (date, posted, Instagram link), a borderless row of big numbers, then 元ネタ, 台本, キャプション, 出典 under headings.
+  The numbers and the status line are edited in place; `node tools/doc.mjs restyle` lays every tab out again (refused
+  while comments are open, since rewriting a tab drops their anchors). In 「アイデア」 every idea is a bullet; made ones are
+  struck through in grey with 「→ 作成済み（slug）」, tidied before every read.
+- **No repeats**: topics and source videos in history.json and in every reel tab, and every 作成済み idea, are off limits.
 
 Sign-in is keyless: the service account `rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com` (GCP project
 rakuda-engine, team@hacozy.com; the org forbids SA keys) is reached from this repo's Actions through Workload Identity
