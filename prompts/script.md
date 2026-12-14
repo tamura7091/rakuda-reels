@@ -92,10 +92,11 @@ model, with the channel learnings above. On top of it, for the reel:
   Simple and intriguing, at most 12 characters, ending the way everyday titles do: 「〜する方法」「〜の仕組み」「〜な理由」
   「〜の正体」. Plain words read at a glance; no comma, question mark, colon or emoji; never a bare label of the topic
   (「暗号について」), never a promise the reel does not keep. E.g. 「渋滞が勝手に生まれる理由」, 「破れたQRが読める仕組み」.
-- **440 to 560 characters in all, the four ending lines included** (about 20-30 lines): the voice reads about 4.8
-  characters a second (the Voyager reel: 309 characters, 64 s), so that is a reel of 1:30 to 2:00, the length Naoki
-  asked for on 2026-11-29. The extra time goes into the mechanism, not padding: one idea, five to seven steps, each
-  with its own picture and a concrete example, and a turn or a second surprise in the middle. Count the characters
+- **440 to 500 characters in all, the four ending lines included, never more than 500** (about 20-26 lines): the
+  voice reads about 4.9 characters a second (2026-12-10 to 12-14: 540-566 characters came out at 1:45 to 2:00, and
+  Naoki said on 2026-12-14 that was too long), so that is a reel of 1:30 to 1:45. The time goes into the mechanism,
+  not padding: one idea, five or six steps, each with its own picture and a concrete example, and a turn or a second
+  surprise in the middle. Count the characters
   before you finish. No em dashes.
 - The script ends with exactly these four lines (the comment CTA: anyone who comments 「Rakuda」 gets the link by DM
   from our comment bot, so the keyword must be said and shown exactly):

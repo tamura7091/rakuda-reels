@@ -1,11 +1,11 @@
 # The admins' Google Doc by hand (tools/doc.mjs; README › The admins' doc). reel.yml and post.yml do all of this on
-# their own; this is for checking the sign-in and for backfilling a tab for each reel of the last 14 days.
+# their own; this is for checking the sign-in and for backfilling past reels.
 name: Admins' doc
 on:
   workflow_dispatch:
     inputs:
       backfill:
-        description: Add a tab for every reel of the last 14 days that has none (posted or staged), then write views
+        description: Add a tab for every reel ever made here (posted or staged) and the 自動化以前の動画 tab, then write views
         type: boolean
         default: false
 permissions:
@@ -35,12 +35,13 @@ jobs:
         run: |
           node tools/doc.mjs ensure
           if [ "${{ inputs.backfill }}" = true ]; then
-            since=$(TZ=Asia/Tokyo date -d '-14 days' +%F)
+            posted=$(node -e 'console.log(require("./history.json").map(r=>r.slug).filter(Boolean).join(" "))')
             for d in $(ls reels | sort); do # oldest first: each new tab goes right after アイデア, so the newest ends on top
-              [ "${d:0:10}" \< "$since" ] && continue
-              [ -f "reels/$d/review.json" ] && node -e 'process.exit(require("./reels/'"$d"'/review.json").pass?0:1)' || continue
+              [ -f "reels/$d/reel.json" ] && [ -f "reels/$d/caption.txt" ] || continue
+              case " $posted " in *" $d "*) ;; *) node -e 'process.exit(require("./reels/'"$d"'/review.json").pass?0:1)' 2>/dev/null || continue ;; esac
               node tools/doc.mjs tab "reels/$d" && node tools/doc.mjs posted "reels/$d"
             done
-            node tools/doc.mjs views
+            node tools/doc.mjs legacy
+            node tools/doc.mjs views --all
           fi
           node tools/doc.mjs read | tee /tmp/doc.md | head -c 3000

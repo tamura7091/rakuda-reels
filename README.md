@@ -46,7 +46,7 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
    the run put the first six reels out at 1 to 3 AM JST. [tools/post.mjs](tools/post.mjs) checks every file and has
    Instagram fetch the mp4 by URL (`video_url`; the resumable upload kept stalling), publishes it
    (retried once), records it in history.json and comments
-   「エディターのリンクが欲しい方は「Rakuda」とコメントしてね。DMでお送りします。」 under it (the API cannot pin a
+   「この動画は全てAI編集サイトRakudaで編集しました！Rakudaとコメントした方に自動DMでリンクを送ります🐪」 (Naoki 2026-12-14) under it (the API cannot pin a
    comment; pin it in the app if wanted). A reel that passed review but was not posted fails the run and opens a
    GitHub issue saying how to post it by hand.
 
@@ -90,8 +90,10 @@ The Google Doc [Rakuda reels](https://docs.google.com/document/d/1iPSkb2w8Rx2sBU
 - **When it reads**: at the start of every make run (step A0), which post.yml starts right after each 19:00 JST post
   (about 19:05 JST; the 04:30 JST cron is the fallback). Anything written before then shapes the next reel.
 - **Views**: after each post, post.yml writes views, reach, average watch time, shares and saves of every reel posted
-  in the last 30 days into its tab's 再生数 line (so the previous night's reel shows its first-day numbers), and A0
+  in the last 30 days into its tab's 再生数 line (Admins' doc workflow with backfill: every reel ever) (so the previous night's reel shows its first-day numbers), and A0
   refreshes them before the read.
+- **Past videos**: Actions → Admins' doc → backfill adds a tab for every reel this pipeline made, and one tab
+  「自動化以前の動画」 listing every other reel on @rakuda.studio (hand-posted, before 2026-11) with its views.
 - **No repeats**: topics and source videos in history.json and in every reel tab, and every 使用済み idea, are off limits.
 
 Sign-in is keyless: the service account `rakuda-reels-doc@rakuda-engine.iam.gserviceaccount.com` (GCP project

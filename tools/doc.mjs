@@ -10,8 +10,10 @@
 //   node tools/doc.mjs tab reels/<slug>     add the reel's tab (script, caption, sources), mark its アイデア line used and
 //                                           answer the comments it acted on (reel.json `doc`); once, when it is staged
 //   node tools/doc.mjs posted reels/<slug>  set the tab's 状態 to posted, with the link (history.json)
-//   node tools/doc.mjs views                write views/reach/watch time/shares/saves of every reel posted in the last
-//                                           30 days into its tab (needs IG_TOKEN)
+//   node tools/doc.mjs views [--all]        write views/reach/watch time/shares/saves of every reel posted in the last
+//                                           30 days (or ever) into its tab (needs IG_TOKEN)
+//   node tools/doc.mjs legacy               (re)write the 「自動化以前の動画」 tab: every other reel on @rakuda.studio,
+//                                           with its views (needs IG_TOKEN)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -74,6 +76,7 @@ function setLine(tab, label, text) {
 }
 
 const cmd = process.argv[2];
+const n = (x) => Number(x ?? 0).toLocaleString('en');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), 'utf8'));
 
 if (cmd === 'read') {
@@ -173,7 +176,7 @@ if (cmd === 'posted') {
 if (cmd === 'views') {
   const ig = (process.env.IG_TOKEN ?? '').trim();
   if (!ig) throw new Error('IG_TOKEN is not set');
-  const since = Date.now() - 30 * 864e5;
+  const since = process.argv.includes('--all') ? 0 : Date.now() - 30 * 864e5;
   const rows = read('history.json').filter((r) => r.media_id && Date.parse(r.posted ?? '') > since);
   const doc = await get('PREVIEW_WITHOUT_SUGGESTIONS');
   const now = new Date(Date.now() + 9 * 36e5).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
@@ -186,12 +189,44 @@ if (cmd === 'views') {
     const j = await (await fetch(u)).json();
     if (j.error) { console.log(`::warning::${r.slug}: ${j.error.message}`); continue; }
     const v = Object.fromEntries((j.data ?? []).map((m) => [m.name, m.values?.[0]?.value ?? 0]));
-    const n = (x) => Number(x ?? 0).toLocaleString('en');
     const line = `再生数: ${n(v.views)}（リーチ ${n(v.reach)}、平均視聴 ${(Number(v.ig_reels_avg_watch_time ?? 0) / 1000).toFixed(1)}秒、シェア ${n(v.shares)}、保存 ${n(v.saved)}）${now} JST時点`;
     // one tab at a time: each update moves the indexes of that tab only
     await update(setLine(tab, '再生数:', line));
     console.log(`${r.slug}: ${line}`);
   }
+  process.exit(0);
+}
+
+if (cmd === 'legacy') { // every reel on the account that this pipeline did not post, newest first, with its views
+  const ig = (process.env.IG_TOKEN ?? '').trim();
+  if (!ig) throw new Error('IG_TOKEN is not set');
+  const mine = new Set(read('history.json').map((r) => r.media_id).filter(Boolean));
+  const fb = async (p, q) => { const u = new URL(`https://graph.facebook.com/v23.0/${p}`); for (const [k, v] of Object.entries({ ...q, access_token: ig })) u.searchParams.set(k, v); const j = await (await fetch(u)).json(); if (j.error) throw new Error(j.error.message); return j; };
+  const media = [];
+  for (let page = await fb('17841427417353234/media', { fields: 'id,caption,timestamp,permalink,media_product_type', limit: '100' }); ; ) {
+    media.push(...page.data);
+    if (!page.paging?.next) break;
+    page = await (await fetch(page.paging.next)).json();
+  }
+  const lines = ['@rakuda.studio のリール のうち、自動化（2026-11）より前や手動で投稿したもの。新しい順。毎回の動画作成の前にエージェントが読みます。', ''];
+  for (const m of media.filter((m) => m.media_product_type === 'REELS' && !mine.has(m.id))) {
+    let v = {};
+    try { v = Object.fromEntries((await fb(`${m.id}/insights`, { metric: 'views,reach,shares,saved' })).data.map((x) => [x.name, x.values?.[0]?.value ?? 0])); } catch {}
+    const head = (m.caption ?? '').split('\n')[0].slice(0, 60);
+    lines.push(`${m.timestamp.slice(0, 10)} ${head}　再生数 ${n(v.views)}、リーチ ${n(v.reach)}、シェア ${n(v.shares)}、保存 ${n(v.saved)}　${m.permalink}`);
+  }
+  const TITLE = '自動化以前の動画';
+  let doc = await get('PREVIEW_WITHOUT_SUGGESTIONS');
+  let tab = tabs(doc).find((t) => titleOf(t) === TITLE);
+  if (!tab) {
+    await update([{ addDocumentTab: { tabProperties: { title: TITLE, index: tabs(doc).length } } }]); // last
+    doc = await get('PREVIEW_WITHOUT_SUGGESTIONS');
+    tab = tabs(doc).find((t) => titleOf(t) === TITLE);
+  }
+  const tabId = tab.tabProperties.tabId;
+  const end = tab.documentTab.body.content.at(-1).endIndex;
+  await update([...(end > 2 ? [{ deleteContentRange: { range: { tabId, startIndex: 1, endIndex: end - 1 } } }] : []), { insertText: { location: { tabId, index: 1 }, text: lines.join('\n') } }]);
+  console.log(`${TITLE}: ${lines.length - 2} reels`);
   process.exit(0);
 }
 
