@@ -1,0 +1,75 @@
+{
+  "topic": "Why a birthday comes twice a day on Mercury, and how old you are on each planet (age = laps around the Sun: a 20-year-old is 83 on Mercury, 10 on Mars, 1 on Jupiter; outer planets have a longer path AND move slower because the Sun's pull is weaker, Earth 29.8 km/s vs Neptune 5.4 km/s, 30x the distance, about 1/5 the speed, so Neptune's year is about 165 years; Neptune, found in 1846, finished its first lap since discovery only in 2011; Jupiter's ~12-year year (11.86) made it the 'Year Star' 歳星 in ancient China, and one theory says the 12-year 干支 cycle comes from it, so your Jupiter age is about the number of times you have been 年男/年女 and 還暦 at 60 is 5 on Jupiter; Mercury orbits in 88 days but rotates so slowly that sunrise to sunrise takes 176 days, exactly two Mercury years, so one birthday falls in the day and one at night)",
+  "title": "誕生日が1日2回来る理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/d2jE022Zg6M",
+    "views": 1356143,
+    "days": 9,
+    "platform": "YouTube Shorts",
+    "title": "Cleo Abram: How Old Are You On Each Planet? (Dec 5, 2026)"
+  },
+  "why": "Candidates come from the Shorts tabs of about 40 English science, engineering and explainer channels (views and upload dates read from each video page on 2026-12-14; Reddit is blocked from this runner). (1) Cleo Abram 'How Old Are You On Each Planet?' https://www.youtube.com/shorts/d2jE022Zg6M : 1.36M in 9 days, about 4x her recent shorts (141K to 539K). (2) Zack D. Films 'Why Dirty Soap Still Cleans Your Hands' https://www.youtube.com/shorts/zi__hgwsAhU : 3.1M in 1 day, but hygiene advice sits next to medical claims and 固形石鹸は不潔? is already a common Japanese article topic. (3) Zack D. Films 'Why Moms Are So Good At Finding Things' https://www.youtube.com/shorts/xgrfQMgRBw0 : 5.5M in 2 days, but it rests on weak evolutionary-psychology claims and a gender stereotype. (4) Mark Rober 'My Genius Invention' https://www.youtube.com/shorts/P2sZ6mdVERE : 15.4M in 3 days, a gadget gag with no mechanism to explain. (5) Vsauce 'How To Accidentally Sabotage The Government' https://www.youtube.com/shorts/SJNw4693JfE : 4.4M in 9 days, the WWII sabotage-manual idea, already a known book in Japan (サボタージュ・マニュアル) and close to politics. (6) Veritasium 'Why you can't trust a test that's 99% accurate' https://www.youtube.com/shorts/2QSkkhbl3v4 : 1.78M in 33 days, medical testing, excluded. (7) Branch Education 'The Flattest Surface in the World' https://www.youtube.com/shorts/VUPxowV0fsk : 789K in 59 days (about 5x usual), too old. Pick (1): everyone has a birthday and an age, needs no language, and it animates perfectly with real orbit data (planets circling at their true periods, age counters racing or crawling). Ours goes further than the original with two things it does not have: the hook that on Mercury a birthday comes twice in one day (a 176-day solar day is two 88-day years), and a Japanese twist timed for the year-end 干支 season (2027 is the year of the sheep): Jupiter, the 'Year Star' of ancient China, circles the sky in about 12 years, the theory behind the 12-year 干支 cycle, so your Jupiter age is about how many times you have been 年男/年女 and 還暦 is age 5 there. Japanese YouTube search (水星 誕生日 2回, 惑星ごとの年齢, 干支 木星 由来) finds only videos with 1 to a few hundred views on the subject; no short on it.",
+  "voice": "Konoha",
+  "instruction": "宇宙の雑学を、驚きの連続でテンポよく。冒頭（最初の3秒）はいきなり、NASAの探査機画像の質感の本物の水星を画面いっぱいに大きく。太陽光の当たる昼の側と夜の側の境目がゆっくり表面を動き、その横でバースデーケーキのアイコンが「1回目」「2回目」とポンポンと2回現れる。タイトルカードやロゴは使わない。次に真上から見た太陽系（実際の公転周期の比率で水星・金星・地球・火星・木星を回す）に切り替え、各惑星に年齢カウンターを付ける：地球が20歳になる間に、水星のカウンターは83まで高速で回り、火星は10、木星は1でほぼ止まって見える。遠い星の説明では地球と海王星の軌道を並べ、軌道の長さ30倍と速さの矢印（秒速30km vs 5km）を比べる。海王星は1846年の発見位置に旗を立て、2011年に同じ位置へ戻ってくる1周を早回しで見せ、「まだ1歳」のカウンター。木星のパートは夜空の円を12区画に分け、各区画に十二支の動物（子・丑・寅…）を配置、木星が1年に1区画ずつ進んで12年で1周する動き。横で人の年齢が12、24、36と進むたびに「年男」スタンプが増え、木星年齢と同じ数になる。60歳で木星年齢5を示す。最後は水星に戻り、ゆっくり自転する水星と公転を同時に見せ、日の出から次の日の出までの176日のタイムライン上に88日ごとのケーキが昼と夜に1つずつ乗る。背景は深い宇宙の黒に近いネイビー、アクセントは太陽のオレンジ1色。",
+  "lines": [
+    "水星では、1日のうちに、誕生日が2回来ます。",
+    "年齢とは、太陽の周りを回った回数のこと。",
+    "20歳のあなたは、水星なら83歳。",
+    "火星なら10歳、木星なら、まだ1歳です。",
+    "遠い星は、道のりが長いうえに、",
+    "太陽に引かれる力が弱いので、ゆっくり回ります。",
+    "地球は秒速30キロ、海王星は秒速5キロ。",
+    "道のりは30倍、速さは5分の1ほど。",
+    "だから海王星の1年は、165年です。",
+    "1846年に見つかった海王星は、",
+    "2011年にやっと、発見後はじめての1周を終えました。",
+    "人類が知る海王星は、まだ1歳と少しです。",
+    "そして、日本人と縁が深いのが木星。",
+    "木星の1年は、約12年です。",
+    "古代中国で木星は「歳星」、年の星と呼ばれ、",
+    "夜空を12年でひと回りする動きが、",
+    "干支が12年で巡る、元になったという説があります。",
+    "つまり木星での年齢は、年男や年女になった回数と、ほぼ同じ。",
+    "還暦の60歳は、木星なら5歳です。",
+    "では、水星の誕生日は、なぜ1日に2回なのか。",
+    "水星は、88日で太陽を1周します。",
+    "ところが自転がとても遅く、",
+    "日の出から次の日の出まで、176日もかかります。",
+    "1日が、1年のちょうど2倍。",
+    "だから昼に1回、夜に1回、誕生日が来るのです。",
+    "この動画は全て、",
+    "AI動画編集ツール「Rakuda」で編集しました。",
+    "ツールが気になる方は、",
+    "「Rakuda」とコメントしてください。"
+  ],
+  "sources": [
+    {
+      "title": "NASA NSSDCA Planetary Fact Sheet: orbital periods (Mercury 88.0 d, Mars 687.0 d, Jupiter 4,331 d, Neptune 59,800 d), orbital velocities (Earth 29.8 km/s, Neptune 5.4 km/s), distances from the Sun (Earth 149.6, Neptune 4,515 million km), Mercury rotation 1,407.6 h and length of day 4,222.6 h",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "NASA Science, Mercury Facts: rotates once every 59 Earth days, orbits every 88 Earth days, one solar day (full day-night cycle) is 176 Earth days, just over two Mercury years",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "title": "NASA Science / Hubble, Neptune's 165-year-long orbit: on July 12, 2011 Neptune arrived at the same place where it was discovered 165 years earlier, its first circuit since discovery",
+      "url": "https://science.nasa.gov/asset/hubble/neptunes-165-year-long-orbit-with-music"
+    },
+    {
+      "title": "Physics Today, Neptune completes its first orbit since discovery (discovered by Galle on Sept 23, 1846)",
+      "url": "https://physicstoday.aip.org/news/neptune-completes-its-first-orbit-since-discovery"
+    },
+    {
+      "title": "Wikipedia, Earthly Branches: one theory is that the Earthly Branches were adapted from observations of Jupiter (歲星 Suixing, 'Year Star'), whose orbital period is roughly twelve years",
+      "url": "https://en.wikipedia.org/wiki/Earthly_Branches"
+    },
+    {
+      "title": "National Geographic, What is the Chinese zodiac?: some researchers think the 12-year cycle was inspired by sightings of Jupiter slowly moving through the night sky",
+      "url": "https://www.nationalgeographic.com/history/article/what-is-the-chinese-zodiac"
+    },
+    {
+      "title": "国立天文台 暦Wiki 歳星紀年法: 木星（歳星）の公転周期は約12年（実際は11.862年）で、その位置で年を数えた（ページは検索結果の要約で確認、ランナーから直接は開けず）",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BDBDC6F3BCA1.html"
+    }
+  ]
+}
