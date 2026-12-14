@@ -18,11 +18,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { credits, words } from './offer.mjs';
 
 const VERSION = 'v23.0';
 const API = `https://graph.facebook.com/${VERSION}`;
 const PAGE = '1324386664102091'; // the Rakuda Facebook Page, linked to @rakuda.studio
-const COMMENT = 'この動画は全てAI編集サイトRakudaで編集しました！Rakudaとコメントした方にDMで1500円分の無料クレジットをお送りします🐪'; // Naoki 2026-12-14: new accounts get 1,500 credits (¥1 each at list rate)
+// the pinned comment: what Rakuda offers when the reel goes up (tools/offer.mjs; free credits only while an offer is open)
+const COMMENT = words(await credits()).comment;
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const publish = args.includes('--publish');
