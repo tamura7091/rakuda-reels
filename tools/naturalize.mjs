@@ -15,7 +15,7 @@ const key = process.env.GEMINI_API_KEY;
 if (!key) { console.log('::warning::GEMINI_API_KEY is not set: the script stays as Claude wrote it'); process.exit(0); }
 if (reel.draft) { console.log('already naturalized'); process.exit(0); }
 
-const END = ['この動画は全て、', 'AI動画編集ツール「Rakuda」で編集しました。', 'ツールが気になる方は、', '「Rakuda」とコメントしてください。'];
+const END = ['この動画は全て、', 'AI編集サイト「Rakuda」で編集しました。', '「Rakuda」とコメントした方に、', '1500円分の無料クレジットをDMでお送りします。'];
 const draft = reel.lines.map((l) => l.trim()).filter(Boolean);
 const chars = (ls) => ls.join('').length;
 const numbers = (ls) => (ls.join('').match(/[0-9０-９][0-9０-９.,，．]*/g) ?? []).map((n) => n.replace(/[,，]/g, '')).sort().join(' ');

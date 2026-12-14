@@ -108,11 +108,12 @@ model, with the channel learnings above. On top of it, for the reel:
   surprise in the middle. Count the characters
   before you finish. No em dashes.
 - The script ends with exactly these four lines (the comment CTA: anyone who comments 「Rakuda」 gets the link by DM
-  from our comment bot, so the keyword must be said and shown exactly):
+  from our comment bot, and signing up there gives 1,500 free credits, ¥1,500 at list rate; the keyword must be said
+  and shown exactly):
   「この動画は全て、」
-  「AI動画編集ツール「Rakuda」で編集しました。」
-  「ツールが気になる方は、」
-  「「Rakuda」とコメントしてください。」
+  「AI編集サイト「Rakuda」で編集しました。」
+  「「Rakuda」とコメントした方に、」
+  「1500円分の無料クレジットをDMでお送りします。」
 
 Read the whole script aloud in your head as the viewer: cut every line that does not earn its place, sharpen every
 word. Rewrite until it is the best version you can make.
@@ -145,7 +146,7 @@ the order and the hook right; the wording gets polished.
 ## 5. Write `REEL_DIR/caption.txt`
 
 The Instagram caption in Japanese: line 1 the hook as a question or surprise; 2-3 short lines on what the video shows;
-then exactly 「この動画は全てAI動画編集ツール「Rakuda」で編集しました。ツールが気になる方は「Rakuda」とコメントしてください。DMでリンクをお送りします。」;
+then exactly 「この動画は全てAI編集サイト「Rakuda」で編集しました。「Rakuda」とコメントした方に、1500円分の無料クレジットをDMでお送りします。」;
 then 5-8 hashtags
 (#雑学 #仕組み #Rakuda plus topic tags). No em dashes.
 

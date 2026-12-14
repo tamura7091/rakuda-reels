@@ -46,7 +46,7 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
    the run put the first six reels out at 1 to 3 AM JST. [tools/post.mjs](tools/post.mjs) checks every file and has
    Instagram fetch the mp4 by URL (`video_url`; the resumable upload kept stalling), publishes it
    (retried once), records it in history.json and comments
-   「この動画は全てAI編集サイトRakudaで編集しました！Rakudaとコメントした方に自動DMでリンクを送ります🐪」 (Naoki 2026-12-14) under it (the API cannot pin a
+   「この動画は全てAI編集サイトRakudaで編集しました！Rakudaとコメントした方にDMで1500円分の無料クレジットをお送りします🐪」 (Naoki 2026-12-14) under it (the API cannot pin a
    comment; pin it in the app if wanted). A reel that passed review but was not posted fails the run and opens a
    GitHub issue saying how to post it by hand.
 
@@ -111,10 +111,11 @@ google-github-actions/auth. The doc must be shared with that address as Editor. 
 
 ## The ending and comment DMs
 
-Every reel ends with 「この動画は全て、AI動画編集ツール「Rakuda」で編集しました。ツールが気になる方は、「Rakuda」とコメントしてください。」
-and the caption says the same plus 「DMでリンクをお送りします。」 ([prompts/script.md](prompts/script.md); the review fails a reel
-without it). The DM itself is sent by the Rakuda server, not this repo: whoever comments Rakuda / ラクダ / らくだ on a
-post from the last 7 days gets one private reply with the link (rakuda `web/lib/comment-dm.ts`, docs/hosting.md ›
+Every reel ends with 「この動画は全て、AI編集サイト「Rakuda」で編集しました。「Rakuda」とコメントした方に、1500円分の無料クレジットをDMでお送りします。」
+and the caption says the same ([prompts/script.md](prompts/script.md), tools/naturalize.mjs; the review fails a reel
+without it). 1500円分 is the 1,500 credits every new Rakuda account gets (¥1 each at list rate). The DM itself is sent
+by the Rakuda server, not this repo: whoever comments Rakuda / ラクダ / らくだ on a post from the last 7 days gets one
+private reply with the sign-up link and the 1,500 credits (rakuda `web/lib/comment-dm.ts`, docs/hosting.md ›
 Comment DMs). It uses the same system user token as `IG_TOKEN` here, and skips the account's own comments (the one
 post.mjs leaves under each reel). `node tools/post.mjs --comment <media_id>` adds that comment to a reel posted by hand.
 

@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 const VERSION = 'v23.0';
 const API = `https://graph.facebook.com/${VERSION}`;
 const PAGE = '1324386664102091'; // the Rakuda Facebook Page, linked to @rakuda.studio
-const COMMENT = 'この動画は全てAI編集サイトRakudaで編集しました！Rakudaとコメントした方に自動DMでリンクを送ります🐪'; // Naoki 2026-12-14: the old wording was unclear
+const COMMENT = 'この動画は全てAI編集サイトRakudaで編集しました！Rakudaとコメントした方にDMで1500円分の無料クレジットをお送りします🐪'; // Naoki 2026-12-14: new accounts get 1,500 credits (¥1 each at list rate)
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const publish = args.includes('--publish');
