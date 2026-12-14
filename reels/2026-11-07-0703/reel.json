@@ -23,8 +23,18 @@
     "「Rakuda」とコメントしてください。"
   ],
   "sources": [
-    {"title": "Agilent/Avago ADNS-2610 Optical Mouse Sensor datasheet: sequential surface images (frames), direction and magnitude of movement, 324 pixels per frame (18x18), 1500 fps frame rate, 400 cpi, up to 12 ips, 639 nm red LED illumination", "url": "https://datasheet.sic-components.com/ADNS-2610.pdf"},
-    {"title": "US Patent 6,433,780 (Gordon, Knee, Badyal, Hartlove; Agilent): surface lit from the side at a low angle (about 5 to 20 degrees) to bring out highlights and shadows of micro texture such as paper fibers and wood; reference and sample frames compared over eight one-pixel shifts plus a null shift, the best correlation gives the motion; smooth glass gives no pattern", "url": "https://patents.google.com/patent/US6433780B1/en"},
-    {"title": "Optical mouse (overview: grazing-angle LED light makes surface texture cast shadows like hilly terrain at sunset; digital image correlation)", "url": "https://en.wikipedia.org/wiki/Optical_mouse"}
-  ]
+    {
+      "title": "Agilent/Avago ADNS-2610 Optical Mouse Sensor datasheet: sequential surface images (frames), direction and magnitude of movement, 324 pixels per frame (18x18), 1500 fps frame rate, 400 cpi, up to 12 ips, 639 nm red LED illumination",
+      "url": "https://datasheet.sic-components.com/ADNS-2610.pdf"
+    },
+    {
+      "title": "US Patent 6,433,780 (Gordon, Knee, Badyal, Hartlove; Agilent): surface lit from the side at a low angle (about 5 to 20 degrees) to bring out highlights and shadows of micro texture such as paper fibers and wood; reference and sample frames compared over eight one-pixel shifts plus a null shift, the best correlation gives the motion; smooth glass gives no pattern",
+      "url": "https://patents.google.com/patent/US6433780B1/en"
+    },
+    {
+      "title": "Optical mouse (overview: grazing-angle LED light makes surface texture cast shadows like hilly terrain at sunset; digital image correlation)",
+      "url": "https://en.wikipedia.org/wiki/Optical_mouse"
+    }
+  ],
+  "title": "光学マウスの仕組み"
 }

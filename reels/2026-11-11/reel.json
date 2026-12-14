@@ -41,5 +41,6 @@
       "title": "Diffie and Hellman, New Directions in Cryptography, IEEE Transactions on Information Theory, 1976 (Stanford copy)",
       "url": "https://ee.stanford.edu/~hellman/publications/24.pdf"
     }
-  ]
+  ],
+  "title": "盗み聞きされても鍵を共有する方法"
 }

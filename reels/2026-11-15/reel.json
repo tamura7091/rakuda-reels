@@ -28,5 +28,6 @@
       "title": "Avery Li-Chun Wang, \"An Industrial-Strength Audio Search Algorithm\" (Shazam Entertainment, ISMIR 2003): spectrogram peaks kept only if louder than their neighbours, a sparse 'constellation map' that resembles a star field, robust to noise and EQ; hashes from pairs of peaks (anchor and target zone) made of two frequencies plus the time difference; each hash stored with its time offset; a match is a diagonal line of time pairs found with a histogram of offset differences; a heavily corrupted 15 s sample matches with only about 1-2% of hashes surviving; works through voices, traffic noise and other music; database over a million tracks",
       "url": "https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf"
     }
-  ]
+  ],
+  "title": "Shazamが曲を当てる仕組み"
 }

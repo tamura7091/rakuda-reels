@@ -24,7 +24,14 @@
     "「Rakuda」とコメントしてください。"
   ],
   "sources": [
-    {"title": "Avery Li-Chun Wang, An Industrial-Strength Audio Search Algorithm (ISMIR 2003, Shazam Entertainment): spectrogram peaks as constellation maps robust to noise, anchor points paired with points in a target zone (two frequencies plus time difference packed into a 32-bit hash), hashes sorted by value, the correct track shows matches on a diagonal line / one time-offset histogram peak", "url": "https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf"},
-    {"title": "Apple Newsroom: Shazam hits 100 billion song recognitions (Nov 2024)", "url": "https://www.apple.com/newsroom/2024/11/shazam-hits-100-billion-song-recognitions/"}
-  ]
+    {
+      "title": "Avery Li-Chun Wang, An Industrial-Strength Audio Search Algorithm (ISMIR 2003, Shazam Entertainment): spectrogram peaks as constellation maps robust to noise, anchor points paired with points in a target zone (two frequencies plus time difference packed into a 32-bit hash), hashes sorted by value, the correct track shows matches on a diagonal line / one time-offset histogram peak",
+      "url": "https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf"
+    },
+    {
+      "title": "Apple Newsroom: Shazam hits 100 billion song recognitions (Nov 2024)",
+      "url": "https://www.apple.com/newsroom/2024/11/shazam-hits-100-billion-song-recognitions/"
+    }
+  ],
+  "title": "Shazamが曲を当てる仕組み"
 }

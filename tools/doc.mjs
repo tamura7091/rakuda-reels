@@ -18,6 +18,7 @@
 //   node tools/doc.mjs posted reels/<slug>  the tab's status line: posted, with the link (history.json)
 //   node tools/doc.mjs views [--all]        the numbers of every reel posted in the last 30 days (or ever) (needs IG_TOKEN)
 //   node tools/doc.mjs legacy               (re)write 「自動化以前の動画」: every other reel on @rakuda.studio (needs IG_TOKEN)
+//   node tools/doc.mjs drop reels/<slug>    remove the reel's tab (then `tab` makes it again, e.g. with a new title)
 //   node tools/doc.mjs restyle              lay every reel tab out again from its files (refused while the doc has open
 //                                           comments: rewriting a tab would drop their anchors)
 import fs from 'node:fs';
@@ -326,6 +327,13 @@ if (cmd === 'restyle') {
   process.exit(0);
 }
 
+if (cmd === 'drop') { // remove a reel's tab (to make it again with `tab`, e.g. after its title changed)
+  const tab = reelTab(await get(), path.basename(process.argv[3]));
+  if (tab) await update([{ deleteTab: { tabId: tab.tabProperties.tabId } }]);
+  console.log(tab ? `dropped ${titleOf(tab)}` : 'no such tab');
+  process.exit(0);
+}
+
 if (cmd === 'posted') {
   const slug = path.basename(process.argv[3]);
   const row = read('history.json').find((r) => r.slug === slug && r.media_id);
@@ -337,8 +345,8 @@ if (cmd === 'posted') {
 }
 
 if (cmd === 'views') {
-  const since = process.argv.includes('--all') ? 0 : Date.now() - 30 * 864e5;
   const only = process.argv[3]?.startsWith('20') ? process.argv[3] : null;
+  const since = process.argv.includes('--all') || only ? 0 : Date.now() - 30 * 864e5;
   const rows = read('history.json').filter((r) => r.media_id && Date.parse(r.posted ?? r.date ?? '') >= since && (!only || r.slug === only));
   const at = now();
   for (const r of rows) {

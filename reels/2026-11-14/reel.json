@@ -40,5 +40,6 @@
       "title": "UC Berkeley CS70 Note 9, Error Correcting Codes: a polynomial of degree n-1 is determined by any n of its values, so the message is rebuilt from any n of the n+k packets sent (Reed-Solomon erasure recovery)",
       "url": "https://sp26.eecs70.org/assets/pdf/notes/n9.pdf"
     }
-  ]
+  ],
+  "title": "汚れたQRが読める仕組み"
 }
