@@ -340,5 +340,16 @@
   "media_id": "18110994064982053",
   "permalink": "https://www.instagram.com/reel/Dg4nSdmtJaE/",
   "comment_id": "18140662534730193"
+ },
+ {
+  "date": "2026-12-14",
+  "posted": "2026-12-14T10:01:05.946Z",
+  "slug": "2026-12-13-1901",
+  "title": "マッチ箱が学習する仕組み",
+  "topic": "How a pile of about 300 matchboxes and coloured beads taught itself tic-tac-toe (Donald Michie's MENACE, 1961): tic-tac-toe is a forced draw with perfect play but full of traps (if X opens in a corner, O's only safe reply is the centre; the other 7 squares lose); Michie had no computer, so each matchbox is one board position (rotations and mirror images merged), each bead colour is a square; shake and tilt the box, the bead that reaches the V-shaped front is the move; at first every colour is equally common, so play is random; after a loss the beads used are confiscated, a draw adds 1 bead and a win adds 3 of the same colour; losing moves fade out and the machine avoids the traps by itself; against Michie playing optimally it drew consistently after about 20 games; nobody taught it strategy: this is reinforcement learning, the same way AlphaGo, which beat Lee Sedol 4-1 in 2016, improved by playing against itself",
+  "inspiration": "https://www.youtube.com/shorts/s2k5dpgfy48",
+  "media_id": "18019253435967656",
+  "permalink": "https://www.instagram.com/reel/Dg7MFm1PEfF/",
+  "comment_id": "17962938633291753"
  }
 ]
