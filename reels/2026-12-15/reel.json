@@ -1,0 +1,68 @@
+{
+ "topic": "How a phone camera makes colour: the image sensor is colourblind, so a Bayer mosaic of red/green/blue filters (green doubled) lets each pixel measure one colour, and two thirds of every photo's colour values are estimated from neighbours (demosaicing); its misses show up as false rainbow colours on fine stripes",
+ "title": "スマホが色を作る仕組み",
+ "inspiration": {
+  "url": "https://www.youtube.com/watch?v=NzE7qj20Xwo",
+  "views": 2697381,
+  "days": null,
+  "platform": "YouTube"
+ },
+ "why": "Admin idea in the アイデア tab: 「カメラの仕組み」 (unused), so it comes first. The everyday-device mechanism reels are our best by far (クオーツ時計 85,098 views, Face ID 9,195, エアコン 7,171; the pre-automation iPhoneキーボード reel 395K), and the last five reels were space/maths/AI, so a how-it-works topic also fills the rotation gap. Angle: of everything inside a camera, the most surprising fact a Japanese viewer has never heard is that the sensor is colourblind and two thirds of every photo's colour is estimated, which the editor can show by zooming into a real photo until it becomes an R/G/B mosaic. Candidates searched (yt-dlp YouTube search; per-video ages could not be read because YouTube asked this runner to sign in): Mrwhosetheboss 'How smartphone cameras ACTUALLY work!' https://www.youtube.com/watch?v=NzE7qj20Xwo 2.70M views (long-form, the proven viral version of the topic, used as inspiration); TED-Ed 'Your phone's camera isn't as good as you think' https://www.youtube.com/watch?v=7dm2AsJ3-E8 336K (sensor size, less visual); Canon 'How Lenses Function' https://www.youtube.com/watch?v=EL9J3Km6wxI 1.20M (lens only, dry); LifeAda 'How Does DSLR Camera Works? 3D Animation' https://www.youtube.com/watch?v=1AlgIBb_WtY 793K (DSLR mirror, outdated for phone users); gui577b 'The Rolling Shutter Effect' https://www.youtube.com/watch?v=EaB9EHeDLSk 131K (close to our weak 車輪が逆回り reel, so skipped). No recent short of this angle above 1M was found, and Japanese results on the Bayer filter were small technical videos, so it has not gone around in Japan. Our version is original: our own order (photo hook, buckets of electrons, the colourblind turn, the 2:1:1 mosaic, the four-neighbour average, the rainbow-shirt miss everyone has seen), with an iPhone and 4,800万 pixels as the familiar example.",
+ "voice": "Konoha",
+ "instruction": "テック系の解説をテンポよく、映像で驚かせる。冒頭1フレーム目から、真っ赤なイチゴの写真が画面いっぱいに映り、そのままぐんぐんズームインして、粒々の赤・緑・青だけのモザイクに変わる画から始める（タイトルカードやロゴは出さない）。次にスマホの背面カメラからレンズの奥へ入り、イメージセンサーの格子状の画素が並ぶ断面図へ。光の粒が画素に落ちて電子がたまる様子を、雨粒がバケツにたまる動きで見せる。赤い光と青い光が同じ灰色の電子になる対比で「色が見えない」転換を強調し、センサーの映像を一瞬モノクロに。各画素に赤・緑・青のフィルターが1枚ずつかぶさり、2×2の4マス（緑2・赤1・青1）が敷き詰められていくアニメーション。人の目の感度カーブで緑が一番高いことを1カットで。赤い画素の上下左右の緑4つが光って平均され、空いた色が埋まっていく動き。終盤は縞模様のシャツの写真に偽の虹色が出る実例と、推測が外れる瞬間のモザイク拡大。1976年の特許図面風の格子で締める。暗いチャコールに、赤・緑・青の3色だけをアクセントに。",
+ "lines": [
+  "このイチゴの写真、",
+  "色の3分の2は、スマホが計算で埋めた推測です。",
+  "レンズの奥に並ぶ画素は、iPhoneなら4800万個。",
+  "光が当たると、画素の中に電子がたまります。",
+  "雨をバケツで受けるように、明るいほど多く。",
+  "でも、赤い光も青い光も、電子になれば同じです。",
+  "センサーには色が見えず、明るさしか分かりません。",
+  "そこで画素ごとに、色のフィルターをかぶせます。",
+  "赤か緑か青、1色だけを通すセロハンです。",
+  "並びは4マスごとに、緑が2つ、赤と青が1つずつ。",
+  "人の目は緑に一番敏感なので、緑を倍にしました。",
+  "すると、どの画素も3色のうち1色しか測れません。",
+  "残りの2色は、隣の画素から借ります。",
+  "赤の画素の緑なら、上下左右の緑4つの平均です。",
+  "こうして写真の色の3分の2が、推測で埋まるんです。",
+  "縞のシャツを撮ると、ない虹色が出ることがあります。",
+  "あれは、この推測が外れた跡です。",
+  "この並びは1976年、コダックの技術者が考えました。",
+  "今もほぼ全てのスマホが、この方法で色を描いています。",
+  "この動画は全て、",
+  "AI編集サイト「Rakuda」で編集しました。",
+  "「Rakuda」とコメントした方に、",
+  "1500円分の無料クレジットをDMでお送りします。"
+ ],
+ "sources": [
+  {
+   "title": "Evident (Olympus) Microscopy Resource Center, CMOS Image Sensors: CMOS and CCD chips sense light by the photoelectric effect and are inherently monochromatic, responding only to the number of electrons accumulated in the photodiodes, not to the colour of the light; a Bayer filter array captures colour and the missing values are obtained by interpolation",
+   "url": "https://evidentscientific.com/en/microscope-resource/knowledge-hub/digitalimaging/cmosimagesensors"
+  },
+  {
+   "title": "Wikipedia, Bayer filter: named after Bryce Bayer of Eastman Kodak, US Patent 3,971,065 (1976); half green, a quarter red, a quarter blue, green doubled to mimic the human eye's sensitivity; demosaicing interpolates full RGB per pixel; moiré and false colour artifacts; almost universal in consumer digital cameras",
+   "url": "https://en.wikipedia.org/wiki/Bayer_filter"
+  },
+  {
+   "title": "US Patent 3,971,065, Color imaging array (Bryce E. Bayer, Eastman Kodak, granted July 20, 1976)",
+   "url": "https://patents.google.com/patent/US3971065A"
+  },
+  {
+   "title": "Wikipedia, Demosaicing: reconstructs a full colour image from a colour filter array; in bilinear interpolation the missing value is the average of the two or four adjacent pixels of that colour; false colour artifacts and zippering; CFA subsampling causes aliasing",
+   "url": "https://en.wikipedia.org/wiki/Demosaicing"
+  },
+  {
+   "title": "Apple Newsroom, Apple debuts iPhone 14 Pro and iPhone 14 Pro Max (2022): a new 48MP Main camera with a quad-pixel sensor",
+   "url": "https://www.apple.com/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/"
+  },
+  {
+   "title": "Apple Newsroom, Apple debuts iPhone 18 Pro and iPhone 18 Pro Max (2026): 48MP Fusion Main camera",
+   "url": "https://apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+  }
+ ],
+ "doc": {
+  "idea": "カメラの仕組み",
+  "replies": []
+ }
+}
