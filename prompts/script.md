@@ -108,6 +108,14 @@ model, with the channel learnings above. On top of it, for the reel:
   - A new word (絞り, センサー, シャッター) is said in plain words the first time: what it is and what it does.
   - Whole spoken sentences, not telegraph: no runs of noun-ending fragments.
   - Fewer steps explained fully beats more steps half explained.
+- **Answer the real question behind the title, not a tour of its parts** (Naoki 2026-12-16, the カメラの仕組み script he
+  chose after rejecting a pinhole → lens → aperture → shutter → sensor walk-through: 「上下とかはどうでもいい。なぜ画像を
+  記録できるのかでしょう」). 「Xの仕組み」 asks *how does X do its job*: for a camera, why it can keep a picture at all.
+  Find that one question, open on it as a question the viewer has never thought to ask (「シャッターを押した瞬間、
+  カメラは何を保存しているんでしょうか？」), give the surprising answer in the next line (「…を表す数字です。」),
+  then explain it with **one concrete example carried from start to end** (a red apple on a white desk), and close by
+  restating the answer in plain words. Leave out true but beside-the-point facts (the image is upside down, focus,
+  aperture) however interesting.
 - **The first 3 seconds decide the reel**: the hook line and the `instruction`'s opening picture together must be
   striking: the real thing itself, moving, big, from frame 1 (a real photo, real map or orbit data, a real 3D object),
   never a title card, a logo or an empty background. The hook is at most 2 lines, said in under 3 seconds, and never

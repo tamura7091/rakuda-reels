@@ -1,5 +1,5 @@
 {
-  "topic": "How a camera works, from a dark room to a phone (camera obscura: a pinhole in a dark room projects the outside scene upside down because light travels in straight lines; a small hole is dark, a big one blurry; a lens re-gathers each point's spread light into one point, so a big opening stays sharp; nearer objects come into focus farther behind the lens, so focusing moves the lens back and forth; the aperture blades set the opening, changing the light and the background blur; the shutter sets the time, 1/1000 s lets a 300 km/h Shinkansen move only about 8 cm; phones read the sensor row by row (rolling shutter), so a spinning propeller comes out bent; the sensor is about 48 million light buckets (iPhone 16 main camera, 48 MP) turning light into electric charge; the image on the sensor is upside down too, as it is on the retina, where the brain flips it)",
+  "topic": "Why a camera can record an image: the shutter moment saves numbers for where, what colour and how much light arrived. Example carried through: a red apple on a white desk. The lens gathers light from each spot of the scene to separate places on the sensor, so the scene appears as a pattern of light; millions of photosites collect charge in proportion to the light; the camera measures it into brightness numbers; red/green/blue filters over the photosites (Bayer filter) let it compute each pixel's colour from neighbours (demosaicing); saved to a file, the same colours show at the same places later.",
   "title": "カメラの仕組み",
   "inspiration": {
     "url": "https://www.youtube.com/shorts/q763htV89iI",
@@ -10,23 +10,32 @@
   },
   "why": "The admins' アイデア tab has one unused idea, 「カメラの仕組み」, and the 2026-12-15 reel made from it (スマホが色を作る仕組み) was dropped because it narrowed the subject; so this reel is the idea as written, titled exactly カメラの仕組み, and explains the whole camera: light through a hole, lens, focus, aperture, shutter, sensor. The admins' ideas need no viral source, but I looked for one to learn from (YouTube search and Shorts tabs, views and dates read from each video page on 2026-12-16; Reddit is blocked from this runner): (1) HYPOTHETICHOLIC 'How a DSLR Camera Works Inside | 3D Cutaway Animation' https://www.youtube.com/shorts/q763htV89iI : 63,080 views in 5 days, while the same channel's other recent shorts have 348 to 3,634, so the 3D cutaway of a camera is the strongest fresh signal (picked as inspiration: show the camera opened up, light moving through it). (2) Marques Brownlee 'Phone Camera PSA' https://www.youtube.com/shorts/oeHtfMFdzIY : 8.0M, but from Sept 2025 and not an explainer. (3) Steve Mould 'The stroboscopic effect and rolling shutter' https://www.youtube.com/shorts/LLlghvxVoH0 : 370K, July 2025; its bent-propeller picture became our mid-reel turn. (4) Physics Girl 'This Camera Sees Minutes Into the Past' https://www.youtube.com/shorts/p7YSGK_V2vM : 118K, Sept 2026, off topic. (5) Aperiodic 'How Can a Tiny Hole Take a Picture?' https://www.youtube.com/shorts/Tu6eKdwwvmo : 3.5K, Dec 2026, the pinhole idea. (6) Big IF 'How the Camera Evolved: Camera Obscura to Smartphone' https://www.youtube.com/shorts/zm800tmpEWs : 5.1K, Nov 2026. In Japan, 「カメラの仕組み」 on YouTube is long lectures (10 years old) and the room camera obscura only appears in old translated clips, so the hook (a dark room whose wall shows the street outside upside down) is fresh here. Our order: something everyone can try at home and that looks impossible, then each part of the camera added as the fix to the previous problem (dark, blurry, focus, light, time), a turn in the middle (phones have no shutter curtain and read row by row, which bends propellers), and a closing second surprise that ties back to the hook (the image is upside down on the sensor and in your own eye).",
   "voice": "Konoha",
-  "instruction": "身近な仕組みの解説を、テンポよく、毎行で絵が動くように。冒頭（最初の3秒）はいきなり、カーテンを閉めた真っ暗な日本の部屋の壁いっぱいに、窓の外の住宅街の景色（電柱、青空、走る車）が上下逆さまに映っている本物の写真のような画。窓の小さな穴から光の筋が差し込んでいる。タイトルカードやロゴは使わない。次に部屋を真横から見た断面図にし、木のてっぺんと根元から出た光の線が穴で交差して壁の上下が入れ替わる様子。穴を小さく（暗い）・大きく（ぼやける）するとスライダーで変わる比較。穴にレンズがはまり、広がった光の線が1点に集まり直して像がくっきりする。ここから先はカメラの3D断面図（レンズ、絞り、シャッター、センサーが前から順に並ぶカットアウェイ）で、各パーツが光り順に紹介される。ピントは、近くの花と遠くの山で光の集まる位置が前後にずれ、レンズが前後にスライドして合う。絞りは羽根が開閉する本物の絞りの動きと、背景のボケが変わる写真。シャッターは2枚の幕が走るスローモーションと、1000分の1秒で新幹線が8cmだけ進む図。真ん中の転回で、スマホのセンサーが上から1行ずつ読み取られる走査線と、回るプロペラがぐにゃりと曲がって写る写真。センサーのアップは無数の小さな受け皿（画素）に光の粒が溜まり数字になる。最後はセンサー上の像が逆さまで、人の目の断面図でも網膜に逆さまに映り、脳が回転させる。締めは冒頭の暗い部屋に戻る。背景はチャコールに近い黒、アクセントは光の黄色1色。",
+  "instruction": "身近な仕組みの解説を、テンポよく、毎行で絵が動くように。冒頭（最初の3秒）はいきなり、スマホのシャッターボタンが押される瞬間のアップと、白い机の上の赤いりんごの本物の写真のような画。タイトルカードやロゴは使わない。最初から最後まで「白い机の上の赤いりんご」を一つの例として使い続ける。保存されるのが数字だとわかる所で、りんごの写真の一部が拡大されて格子状の画素になり、各マスに色と数字が浮かぶ。光がりんごと机に当たって跳ね返り、カメラに向かう光の線。レンズが、りんごから来た光と机から来た光をセンサー上の別々の場所に集め、センサーにりんごの光の模様が現れる断面図。センサーのアップは無数の小さな受け皿（受光部）が並び、光の粒が当たると電荷が溜まり、多く当たった所ほど高く溜まって、明るさの数字になる。赤・緑・青のフィルターが市松模様に並ぶ図で、りんごの部分は赤が強く光り、机の部分は三色とも強く光る。近くのマスの値を組み合わせて画素の色が決まる様子。最後はりんごを片づけた後の机と、画面に同じりんごの写真がもう一度表示される場面。背景はチャコールに近い黒、アクセントはりんごの赤と光の黄色。",
   "lines": [
-    "カメラの中では、外の景色が逆さまに映ります。",
-    "その光を、どうやって写真に変えるのでしょうか。",
-    "真っ暗な部屋の窓に小さな穴を開けると、向かいの壁に景色が映ります。",
-    "光はまっすぐ進むので、高いところから来た光は穴を通って壁の下に届きます。",
-    "低いところから来た光は壁の上に届き、景色が逆さまになります。",
-    "穴が小さいと通る光が少なく、景色は暗くなります。",
-    "穴を広げると光は増えますが、同じ場所から来た光が壁のあちこちに届いてぼやけます。",
-    "そこでレンズが光を集め直し、明るくくっきり映します。",
-    "カメラでは壁の代わりに、センサーという部品が光を受けます。",
-    "レンズを前後に動かし、光がセンサーの上で集まるようにピントを合わせます。",
-    "穴の広さを変えて光を加減するのが、絞りです。",
-    "一方で光を受ける時間を決めるのが、シャッターです。",
-    "1000分の1秒なら、新幹線が8センチほど進む間だけ光を受けます。",
-    "センサーに映る景色も、壁と同じく逆さまです。",
-    "カメラは、センサーが光を変えた電気の信号から写真を作ります。",
+    "シャッターを押した瞬間、カメラは何を保存しているんでしょうか？",
+    "デジタルカメラが保存しているのは、",
+    "画面のどこに、どんな色の光が、どれくらい届いたかを表す数字です。",
+    "たとえば、白い机の上に赤いりんごを置いて撮ってみます。",
+    "机にもりんごにも光が当たって、",
+    "その一部がカメラに向かって跳ね返ります。",
+    "レンズは、りんごの表面から来た光と、机から来た光を、",
+    "センサーの別々の場所に集めます。",
+    "こうして、レンズの前にあった景色が、",
+    "センサーの上に光の模様として現れます。",
+    "センサーには、光を受け取る小さな部品が何百万個も並んでいます。",
+    "一つひとつの部品は、光が当たると電荷をためます。",
+    "たくさん光が当たったところには、たくさんの電荷がたまる。",
+    "カメラはその量を測って、その場所の明るさを数字にします。",
+    "色を知るために、多くのセンサーでは、",
+    "受光部の上に赤、緑、青のフィルターが並んでいます。",
+    "りんごの部分では赤いフィルターを通った光が強く、",
+    "白い机の部分では赤、緑、青のどれも強い。",
+    "カメラは近くの受光部の測定値を組み合わせて、",
+    "一つひとつの画素の色を計算します。",
+    "その数字を画像ファイルに保存すれば、りんごを片づけたあとでも、",
+    "画面の同じ場所に同じ色を表示できます。",
+    "シャッターを押した瞬間に届いた光を、",
+    "あとから何度でも見られる形に変えたものが、デジタル写真です。",
     "この動画は全て、",
     "AI編集サイト「Rakuda」で編集しました。",
     "「Rakuda」とコメントした方に、",
@@ -34,52 +43,16 @@
   ],
   "sources": [
     {
-      "title": "George Eastman Museum, How to turn a room into a camera obscura (a small hole of a couple of millimetres in a darkened room projects the view outside upside down and in reverse; light travels in straight lines; your eyes see upside down too and the brain flips the picture)",
-      "url": "https://www.eastman.org/sites/default/files/2020_GEM-CameraObscura_HowTo.pdf"
-    },
-    {
-      "title": "Wikipedia, Camera obscura (Latin for dark chamber; image inverted and reversed; a smaller hole is sharper but dimmer; lenses replaced pinholes because a larger lens aperture stays bright while keeping focus, Cardano 1550)",
-      "url": "https://en.wikipedia.org/wiki/Camera_obscura"
-    },
-    {
-      "title": "Wikipedia, Thin lens (1/so + 1/si = 1/f: as the object comes closer, the image forms farther behind the lens)",
-      "url": "https://en.wikipedia.org/wiki/Thin_lens"
-    },
-    {
-      "title": "Wikipedia, Voice coil (voice coil motors are used for electronic focus adjustment in digital cameras)",
-      "url": "https://en.wikipedia.org/wiki/Voice_coil"
-    },
-    {
-      "title": "Nikon USA, Understanding maximum aperture (aperture is the opening of the lens diaphragm; a lower f-stop lets in more light and gives less depth of field, a blurrier background)",
-      "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture"
-    },
-    {
-      "title": "Wikipedia, F-number (each full stop halves the light)",
-      "url": "https://en.wikipedia.org/wiki/F-number"
-    },
-    {
-      "title": "Wikipedia, Focal-plane shutter (two curtains; exposure set by the gap between them; fastest speeds 1/4000 to 1/8000 s)",
-      "url": "https://en.wikipedia.org/wiki/Focal-plane_shutter"
-    },
-    {
-      "title": "Wikipedia, Rolling shutter (the frame is scanned rather than captured at once; most consumer CMOS sensors use a rolling shutter; a propeller photographed with a Pixel 3 comes out distorted)",
-      "url": "https://en.wikipedia.org/wiki/Rolling_shutter"
-    },
-    {
-      "title": "Sony Semiconductor Solutions, Image sensors (each photodiode turns light into electricity)",
-      "url": "https://www.sony-semicon.com/en/technology/is/index.html"
-    },
-    {
-      "title": "Wikipedia, Image sensor (light is held as a small electrical charge in each photodiode)",
+      "title": "Wikipedia, Image sensor (CCD/CMOS photosites convert light into electric charge, read out and digitised into numbers)",
       "url": "https://en.wikipedia.org/wiki/Image_sensor"
     },
     {
-      "title": "Apple, iPhone 16 Technical Specifications (48MP Fusion main camera, f/1.6)",
-      "url": "https://support.apple.com/en-us/121029"
+      "title": "Wikipedia, Bayer filter (red, green and blue filters over the photosites; each pixel's full colour is interpolated from neighbours, demosaicing)",
+      "url": "https://en.wikipedia.org/wiki/Bayer_filter"
     },
     {
-      "title": "Calculation: 300 km/h = 83.3 m/s, so in 1/1000 s a Shinkansen moves about 8.3 cm",
-      "url": "https://en.wikipedia.org/wiki/Shinkansen"
+      "title": "Wikipedia, Digital camera (the lens focuses the scene on the sensor; the image is stored as a file)",
+      "url": "https://en.wikipedia.org/wiki/Digital_camera"
     }
   ],
   "doc": {
@@ -115,50 +88,83 @@
     "「Rakuda」とコメントした方に、",
     "1500円分の無料クレジットをDMでお送りします。"
   ],
-  "writer": "gpt-6.2-sol (from scratch, 2026-12-16)",
+  "previous": {
+    "lines": [
+      "カメラの中では、外の景色が逆さまに映ります。",
+      "その光を、どうやって写真に変えるのでしょうか。",
+      "真っ暗な部屋の窓に小さな穴を開けると、向かいの壁に景色が映ります。",
+      "光はまっすぐ進むので、高いところから来た光は穴を通って壁の下に届きます。",
+      "低いところから来た光は壁の上に届き、景色が逆さまになります。",
+      "穴が小さいと通る光が少なく、景色は暗くなります。",
+      "穴を広げると光は増えますが、同じ場所から来た光が壁のあちこちに届いてぼやけます。",
+      "そこでレンズが光を集め直し、明るくくっきり映します。",
+      "カメラでは壁の代わりに、センサーという部品が光を受けます。",
+      "レンズを前後に動かし、光がセンサーの上で集まるようにピントを合わせます。",
+      "穴の広さを変えて光を加減するのが、絞りです。",
+      "一方で光を受ける時間を決めるのが、シャッターです。",
+      "1000分の1秒なら、新幹線が8センチほど進む間だけ光を受けます。",
+      "センサーに映る景色も、壁と同じく逆さまです。",
+      "カメラは、センサーが光を変えた電気の信号から写真を作ります。",
+      "この動画は全て、",
+      "AI編集サイト「Rakuda」で編集しました。",
+      "「Rakuda」とコメントした方に、",
+      "1500円分の無料クレジットをDMでお送りします。"
+    ],
+    "critic": [
+      {
+        "round": 1,
+        "pass": false,
+        "problems": [
+          "1行目の「知っていましたか」は定型的で、「景色が逆さまに映る」という意外な事実が弱く聞こえます。驚きは言い切って、次の行で理由を知りたくなる問いを置きたいです。",
+          "2〜3行目の「窓の小さな穴」「その穴からだけ」は、聞いた瞬間に部屋の様子を描きにくいです。先に暗い部屋を思い浮かべられれば、小さな穴だけが光の入り口だとわかります。",
+          "4〜5行目は「まっすぐ進む」から「壁の下に届く」までが速く、なぜ下なのかで引っかかります。穴を抜けた光が、そのまま斜め下へ進むと聞ければ、上下が入れ替わる様子を追えます。",
+          "7〜8行目の「同じ場所から来た光」が続き、光が壁の上でどう変わるのかを一度でつかみにくいです。広がっていた光を、レンズが壁の一点に戻すという対比をはっきりさせたいです。",
+          "10〜14行目は「〜のが、センサーです」「〜のが、ピント合わせです」と用語の定義が続き、教科書のように聞こえます。特に13行目の「光を当てる時間」は、その短さの実感がわかないまま次へ進んでしまいます。"
+        ]
+      },
+      {
+        "round": 2,
+        "pass": false,
+        "problems": [
+          "2〜3行目：「暗い部屋の窓で確かめます」と言われても、窓を見るのか、壁を見るのかがまだわかりません。穴を開けると向かいの壁に景色が映る、と先に聞ければ、そのあとの光の動きを追えます。",
+          "4〜5行目：「そのまま斜め下へ」「逆に上へ」と向きが続きますが、光がまっすぐ進むことが明言されず、最初の光が壁のどこに届くかも後回しです。上下が入れ替わる理由を一度で思い描きにくいです。",
+          "7〜9行目：7行目では「景色の同じ場所から来た光」の話なのに、8行目では単に「広がる光を壁の一点に」と言うので、景色全体の光を一か所に集めるように聞こえます。レンズをどこに入れるのかもわからず、9行目でなぜ大きな穴でもぼやけないのかが残ります。",
+          "10〜12行目：暗い部屋がカメラの原型だという橋渡しがないまま、センサー、ピント、絞りと続きます。特に12行目の「穴」は窓の穴がそのまま残っているように聞こえ、実際のカメラのどこを調整しているのか見失います。",
+          "13〜14行目：新幹線の例は意外で面白いのですが、「進むのもわずか8センチほどです」だけでは速さの豆知識で終わります。その8センチを進む間だけセンサーが光を受ける、と結びつけると、シャッターの説明として伝わります。"
+        ]
+      },
+      {
+        "round": 3,
+        "pass": false,
+        "problems": [
+          "1〜2行目の「逆さま」は引きになりますが、「なぜ逆さまになるか」だけを問うので、写真ができる仕組みではなく、上下が入れ替わる理由だけを解説する動画に聞こえます。",
+          "6行目の「これ」が、暗い部屋と穴の仕組みを指すのか、景色が逆さまになる現象を指すのか、一度聞いただけでは曖昧です。",
+          "7〜8行目は、小さい穴が暗くなる理由を省いたまま、大きい穴でぼやける話へ進みます。その直後に「同じ場所から来た光」が繰り返されるので、穴を広げて得られる明るさを、レンズでぼかさずに生かすという流れが埋もれています。",
+          "10〜11行目は「センサー」が出た直後に「ピント」が出ます。光を受ける部品だと先に言い切り、レンズを動かすとその部品の上で光がきちんと集まる、と順を追って聞かせたいです。",
+          "12〜14行目は「通り道の広さ」と「光を受ける時間」の定義が続きます。絞りは穴の広さ、シャッターは時間の調整だと短く対比させないと、新幹線の例がどちらの話なのかを聞き逃しやすいです。",
+          "15行目まで聞いても、冒頭の「逆さま」が実際のカメラのどこで起こるのかに戻りません。暗い部屋の壁とカメラのセンサーがつながらないまま終わります。"
+        ]
+      },
+      {
+        "round": 4,
+        "pass": false,
+        "problems": [
+          "8行目：「そこでレンズが」と急に部品が出てきます。前の行まで窓の穴を想像していたので、レンズをその穴に入れると聞かないと、何が変わったのか一度ではつかめません。",
+          "10行目：「光がセンサーの上で集まるようにピントを合わせます」では、レンズを動かすと何が変わるのかが埋もれています。光が集まる位置をセンサーに合わせること自体が、ピント合わせだと伝えてほしいです。",
+          "14行目：「景色も、壁と同じく逆さまです」は、1行目の驚きを繰り返すだけです。新幹線の例のあとで、写真になる話がまた先送りされたように感じます。",
+          "15行目：「センサーが光を変えた電気の信号」は、何が何に変わったのか耳だけでは取りにくいです。センサーが光を信号に変える段階と、カメラが信号から写真を作る段階を分けてほしいです。"
+        ]
+      }
+    ],
+    "writer": "gpt-6.2-sol (from scratch, 2026-12-16)"
+  },
+  "writer": "Naoki's ChatGPT conversation 2026-12-16 (used as written)",
   "critic": [
     {
-      "round": 1,
-      "pass": false,
+      "round": 0,
+      "pass": true,
       "problems": [
-        "1行目の「知っていましたか」は定型的で、「景色が逆さまに映る」という意外な事実が弱く聞こえます。驚きは言い切って、次の行で理由を知りたくなる問いを置きたいです。",
-        "2〜3行目の「窓の小さな穴」「その穴からだけ」は、聞いた瞬間に部屋の様子を描きにくいです。先に暗い部屋を思い浮かべられれば、小さな穴だけが光の入り口だとわかります。",
-        "4〜5行目は「まっすぐ進む」から「壁の下に届く」までが速く、なぜ下なのかで引っかかります。穴を抜けた光が、そのまま斜め下へ進むと聞ければ、上下が入れ替わる様子を追えます。",
-        "7〜8行目の「同じ場所から来た光」が続き、光が壁の上でどう変わるのかを一度でつかみにくいです。広がっていた光を、レンズが壁の一点に戻すという対比をはっきりさせたいです。",
-        "10〜14行目は「〜のが、センサーです」「〜のが、ピント合わせです」と用語の定義が続き、教科書のように聞こえます。特に13行目の「光を当てる時間」は、その短さの実感がわかないまま次へ進んでしまいます。"
-      ]
-    },
-    {
-      "round": 2,
-      "pass": false,
-      "problems": [
-        "2〜3行目：「暗い部屋の窓で確かめます」と言われても、窓を見るのか、壁を見るのかがまだわかりません。穴を開けると向かいの壁に景色が映る、と先に聞ければ、そのあとの光の動きを追えます。",
-        "4〜5行目：「そのまま斜め下へ」「逆に上へ」と向きが続きますが、光がまっすぐ進むことが明言されず、最初の光が壁のどこに届くかも後回しです。上下が入れ替わる理由を一度で思い描きにくいです。",
-        "7〜9行目：7行目では「景色の同じ場所から来た光」の話なのに、8行目では単に「広がる光を壁の一点に」と言うので、景色全体の光を一か所に集めるように聞こえます。レンズをどこに入れるのかもわからず、9行目でなぜ大きな穴でもぼやけないのかが残ります。",
-        "10〜12行目：暗い部屋がカメラの原型だという橋渡しがないまま、センサー、ピント、絞りと続きます。特に12行目の「穴」は窓の穴がそのまま残っているように聞こえ、実際のカメラのどこを調整しているのか見失います。",
-        "13〜14行目：新幹線の例は意外で面白いのですが、「進むのもわずか8センチほどです」だけでは速さの豆知識で終わります。その8センチを進む間だけセンサーが光を受ける、と結びつけると、シャッターの説明として伝わります。"
-      ]
-    },
-    {
-      "round": 3,
-      "pass": false,
-      "problems": [
-        "1〜2行目の「逆さま」は引きになりますが、「なぜ逆さまになるか」だけを問うので、写真ができる仕組みではなく、上下が入れ替わる理由だけを解説する動画に聞こえます。",
-        "6行目の「これ」が、暗い部屋と穴の仕組みを指すのか、景色が逆さまになる現象を指すのか、一度聞いただけでは曖昧です。",
-        "7〜8行目は、小さい穴が暗くなる理由を省いたまま、大きい穴でぼやける話へ進みます。その直後に「同じ場所から来た光」が繰り返されるので、穴を広げて得られる明るさを、レンズでぼかさずに生かすという流れが埋もれています。",
-        "10〜11行目は「センサー」が出た直後に「ピント」が出ます。光を受ける部品だと先に言い切り、レンズを動かすとその部品の上で光がきちんと集まる、と順を追って聞かせたいです。",
-        "12〜14行目は「通り道の広さ」と「光を受ける時間」の定義が続きます。絞りは穴の広さ、シャッターは時間の調整だと短く対比させないと、新幹線の例がどちらの話なのかを聞き逃しやすいです。",
-        "15行目まで聞いても、冒頭の「逆さま」が実際のカメラのどこで起こるのかに戻りません。暗い部屋の壁とカメラのセンサーがつながらないまま終わります。"
-      ]
-    },
-    {
-      "round": 4,
-      "pass": false,
-      "problems": [
-        "8行目：「そこでレンズが」と急に部品が出てきます。前の行まで窓の穴を想像していたので、レンズをその穴に入れると聞かないと、何が変わったのか一度ではつかめません。",
-        "10行目：「光がセンサーの上で集まるようにピントを合わせます」では、レンズを動かすと何が変わるのかが埋もれています。光が集まる位置をセンサーに合わせること自体が、ピント合わせだと伝えてほしいです。",
-        "14行目：「景色も、壁と同じく逆さまです」は、1行目の驚きを繰り返すだけです。新幹線の例のあとで、写真になる話がまた先送りされたように感じます。",
-        "15行目：「センサーが光を変えた電気の信号」は、何が何に変わったのか耳だけでは取りにくいです。センサーが光を信号に変える段階と、カメラが信号から写真を作る段階を分けてほしいです。"
+        "Naoki chose this script himself; the critic step skips it"
       ]
     }
   ]
