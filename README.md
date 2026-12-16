@@ -14,7 +14,11 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
    script rules ([prompts/script.md](prompts/script.md)).
    Then GPT (gpt-6.2-sol at medium effort, asked in Japanese 「以下の内容について自然な日本語でスクリプトを作ってください。」; `OPENAI_API_KEY`, the Hacozy-org key) rewrites the lines into natural spoken
    Japanese ([tools/naturalize.mjs](tools/naturalize.mjs)); the rewrite is kept only when the facts' numbers, the four
-   Rakuda lines and the length (440-560 characters, a 1:30-2:00 reel since 2026-11-29) hold, and the draft stays in reel.json `draft`. The rules on top of
+   Rakuda lines and the length (440-560 characters, a 1:30-2:00 reel since 2026-11-29) hold, and the draft stays in reel.json `draft`.
+   Then the critic layer ([tools/critic.mjs](tools/critic.mjs), every reel, since 2026-12-16): a separate gpt-6.2-sol
+   call hears it as a tired first-time viewer, fails it where they would lose the thread or stop watching (abrupt lines,
+   an opening that says nothing, a dull summary, the title's promise not kept) and rewrites, up to three times; its
+   verdicts stay in reel.json `critic`. The rules on top of
    Rakuda's (2026-11-29): quality MUCH higher than past reels, cut to the chase (no context or set-up line), and a
    striking first 3 seconds showing the real subject moving.
 2. **Edit**: the Rakuda engine (private repo, checked out read-only with a deploy key) reads it with an ElevenLabs

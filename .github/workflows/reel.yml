@@ -43,7 +43,7 @@ env:
   RENDER_SHARDS: '16'
   REELS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
   ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-  OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }} # tools/naturalize.mjs: gpt-6.2-sol writes the script's Japanese (Hacozy-org key, never Speak's)
+  OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }} # tools/naturalize.mjs + tools/critic.mjs: gpt-6.2-sol writes and critiques the script's Japanese (Hacozy-org key, never Speak's)
   # the engine's spending caps count what the API would have charged; the plan pays nothing here
   RAKUDA_RUN_BUDGET_USD: '1000'
   RAKUDA_MONTH_BUDGET_USD: '100000'
@@ -145,6 +145,8 @@ jobs:
       - name: A2. GPT writes the script's Japanese (Claude keeps the facts)
         if: inputs.reel_dir == ''
         run: node tools/naturalize.mjs ${{ steps.script.outputs.dir }}
+      - name: A3. Critic layer (a separate GPT reads it as a first-time viewer and rewrites until it is clear)
+        run: node tools/critic.mjs ${{ steps.script.outputs.dir }}
       - name: B. Rakuda edits and exports it
         id: edit
         env:
