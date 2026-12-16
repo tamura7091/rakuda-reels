@@ -1,0 +1,127 @@
+{
+  "topic": "How a camera works, from a dark room to a phone (camera obscura: a pinhole in a dark room projects the outside scene upside down because light travels in straight lines; a small hole is dark, a big one blurry; a lens re-gathers each point's spread light into one point, so a big opening stays sharp; nearer objects come into focus farther behind the lens, so focusing moves the lens back and forth; the aperture blades set the opening, changing the light and the background blur; the shutter sets the time, 1/1000 s lets a 300 km/h Shinkansen move only about 8 cm; phones read the sensor row by row (rolling shutter), so a spinning propeller comes out bent; the sensor is about 48 million light buckets (iPhone 16 main camera, 48 MP) turning light into electric charge; the image on the sensor is upside down too, as it is on the retina, where the brain flips it)",
+  "title": "カメラの仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/q763htV89iI",
+    "views": 63080,
+    "days": 5,
+    "platform": "YouTube Shorts",
+    "title": "HYPOTHETICHOLIC: How a DSLR Camera Works Inside | 3D Cutaway Animation (Dec 11, 2026)"
+  },
+  "why": "The admins' アイデア tab has one unused idea, 「カメラの仕組み」, and the 2026-12-15 reel made from it (スマホが色を作る仕組み) was dropped because it narrowed the subject; so this reel is the idea as written, titled exactly カメラの仕組み, and explains the whole camera: light through a hole, lens, focus, aperture, shutter, sensor. The admins' ideas need no viral source, but I looked for one to learn from (YouTube search and Shorts tabs, views and dates read from each video page on 2026-12-16; Reddit is blocked from this runner): (1) HYPOTHETICHOLIC 'How a DSLR Camera Works Inside | 3D Cutaway Animation' https://www.youtube.com/shorts/q763htV89iI : 63,080 views in 5 days, while the same channel's other recent shorts have 348 to 3,634, so the 3D cutaway of a camera is the strongest fresh signal (picked as inspiration: show the camera opened up, light moving through it). (2) Marques Brownlee 'Phone Camera PSA' https://www.youtube.com/shorts/oeHtfMFdzIY : 8.0M, but from Sept 2025 and not an explainer. (3) Steve Mould 'The stroboscopic effect and rolling shutter' https://www.youtube.com/shorts/LLlghvxVoH0 : 370K, July 2025; its bent-propeller picture became our mid-reel turn. (4) Physics Girl 'This Camera Sees Minutes Into the Past' https://www.youtube.com/shorts/p7YSGK_V2vM : 118K, Sept 2026, off topic. (5) Aperiodic 'How Can a Tiny Hole Take a Picture?' https://www.youtube.com/shorts/Tu6eKdwwvmo : 3.5K, Dec 2026, the pinhole idea. (6) Big IF 'How the Camera Evolved: Camera Obscura to Smartphone' https://www.youtube.com/shorts/zm800tmpEWs : 5.1K, Nov 2026. In Japan, 「カメラの仕組み」 on YouTube is long lectures (10 years old) and the room camera obscura only appears in old translated clips, so the hook (a dark room whose wall shows the street outside upside down) is fresh here. Our order: something everyone can try at home and that looks impossible, then each part of the camera added as the fix to the previous problem (dark, blurry, focus, light, time), a turn in the middle (phones have no shutter curtain and read row by row, which bends propellers), and a closing second surprise that ties back to the hook (the image is upside down on the sensor and in your own eye).",
+  "voice": "Konoha",
+  "instruction": "身近な仕組みの解説を、テンポよく、毎行で絵が動くように。冒頭（最初の3秒）はいきなり、カーテンを閉めた真っ暗な日本の部屋の壁いっぱいに、窓の外の住宅街の景色（電柱、青空、走る車）が上下逆さまに映っている本物の写真のような画。窓の小さな穴から光の筋が差し込んでいる。タイトルカードやロゴは使わない。次に部屋を真横から見た断面図にし、木のてっぺんと根元から出た光の線が穴で交差して壁の上下が入れ替わる様子。穴を小さく（暗い）・大きく（ぼやける）するとスライダーで変わる比較。穴にレンズがはまり、広がった光の線が1点に集まり直して像がくっきりする。ここから先はカメラの3D断面図（レンズ、絞り、シャッター、センサーが前から順に並ぶカットアウェイ）で、各パーツが光り順に紹介される。ピントは、近くの花と遠くの山で光の集まる位置が前後にずれ、レンズが前後にスライドして合う。絞りは羽根が開閉する本物の絞りの動きと、背景のボケが変わる写真。シャッターは2枚の幕が走るスローモーションと、1000分の1秒で新幹線が8cmだけ進む図。真ん中の転回で、スマホのセンサーが上から1行ずつ読み取られる走査線と、回るプロペラがぐにゃりと曲がって写る写真。センサーのアップは無数の小さな受け皿（画素）に光の粒が溜まり数字になる。最後はセンサー上の像が逆さまで、人の目の断面図でも網膜に逆さまに映り、脳が回転させる。締めは冒頭の暗い部屋に戻る。背景はチャコールに近い黒、アクセントは光の黄色1色。",
+  "lines": [
+    "穴ひとつで、景色が化ける。",
+    "部屋を真っ暗にして、窓に小さな穴を開けます。",
+    "壁に、外の景色が逆さまに映ります。",
+    "光はまっすぐ進むので、上下が入れ替わります。",
+    "これが、カメラの原型です。",
+    "穴が小さいと、暗くなります。",
+    "広げると、ぼやけます。",
+    "そこで、レンズをはめます。",
+    "虫めがねのように、光を1点に集め直すので、",
+    "穴が大きくても、明るくくっきり。",
+    "近い物ほど、光はレンズの奥で集まるので、",
+    "レンズを前後に動かして、ピントを合わせます。",
+    "羽根で穴の大きさを変えるのが、絞り。",
+    "光の量と、背景のボケが変わります。",
+    "シャッターが決めるのは、光を当てる時間。",
+    "1000分の1秒なら、新幹線も8センチしか進みません。",
+    "でもスマホは、センサーを上から1行ずつ読むので、",
+    "回るプロペラが、ぐにゃりと写ります。",
+    "センサーには、4800万個の光の受け皿。",
+    "光を電気に変えて、数えます。",
+    "そこに映る景色も、逆さまです。",
+    "目の奥でも景色は逆さまで、",
+    "脳がひっくり返しています。",
+    "カメラも目も、あの真っ暗な部屋なんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "George Eastman Museum, How to turn a room into a camera obscura (a small hole of a couple of millimetres in a darkened room projects the view outside upside down and in reverse; light travels in straight lines; your eyes see upside down too and the brain flips the picture)",
+      "url": "https://www.eastman.org/sites/default/files/2020_GEM-CameraObscura_HowTo.pdf"
+    },
+    {
+      "title": "Wikipedia, Camera obscura (Latin for dark chamber; image inverted and reversed; a smaller hole is sharper but dimmer; lenses replaced pinholes because a larger lens aperture stays bright while keeping focus, Cardano 1550)",
+      "url": "https://en.wikipedia.org/wiki/Camera_obscura"
+    },
+    {
+      "title": "Wikipedia, Thin lens (1/so + 1/si = 1/f: as the object comes closer, the image forms farther behind the lens)",
+      "url": "https://en.wikipedia.org/wiki/Thin_lens"
+    },
+    {
+      "title": "Wikipedia, Voice coil (voice coil motors are used for electronic focus adjustment in digital cameras)",
+      "url": "https://en.wikipedia.org/wiki/Voice_coil"
+    },
+    {
+      "title": "Nikon USA, Understanding maximum aperture (aperture is the opening of the lens diaphragm; a lower f-stop lets in more light and gives less depth of field, a blurrier background)",
+      "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture"
+    },
+    {
+      "title": "Wikipedia, F-number (each full stop halves the light)",
+      "url": "https://en.wikipedia.org/wiki/F-number"
+    },
+    {
+      "title": "Wikipedia, Focal-plane shutter (two curtains; exposure set by the gap between them; fastest speeds 1/4000 to 1/8000 s)",
+      "url": "https://en.wikipedia.org/wiki/Focal-plane_shutter"
+    },
+    {
+      "title": "Wikipedia, Rolling shutter (the frame is scanned rather than captured at once; most consumer CMOS sensors use a rolling shutter; a propeller photographed with a Pixel 3 comes out distorted)",
+      "url": "https://en.wikipedia.org/wiki/Rolling_shutter"
+    },
+    {
+      "title": "Sony Semiconductor Solutions, Image sensors (each photodiode turns light into electricity)",
+      "url": "https://www.sony-semicon.com/en/technology/is/index.html"
+    },
+    {
+      "title": "Wikipedia, Image sensor (light is held as a small electrical charge in each photodiode)",
+      "url": "https://en.wikipedia.org/wiki/Image_sensor"
+    },
+    {
+      "title": "Apple, iPhone 16 Technical Specifications (48MP Fusion main camera, f/1.6)",
+      "url": "https://support.apple.com/en-us/121029"
+    },
+    {
+      "title": "Calculation: 300 km/h = 83.3 m/s, so in 1/1000 s a Shinkansen moves about 8.3 cm",
+      "url": "https://en.wikipedia.org/wiki/Shinkansen"
+    }
+  ],
+  "doc": {
+    "idea": "カメラの仕組み",
+    "replies": []
+  },
+  "draft": [
+    "部屋を真っ暗にして、窓に小さな穴を開けると、",
+    "壁に、外の景色が逆さまに映ります。",
+    "光はまっすぐ進むので、上下が入れ替わるんです。",
+    "これが、カメラの原型です。",
+    "ただ穴が小さいと、暗い。",
+    "大きくすると、ぼやけます。",
+    "そこで穴に、レンズをはめます。",
+    "虫めがねのように、光を1点に集め直すので、",
+    "大きな穴でも、明るくくっきり。",
+    "近い物ほど、光はレンズの奥で集まるので、",
+    "レンズを前後に動かして、ピントを合わせます。",
+    "穴の大きさを羽根で変えるのが、絞り。",
+    "光の量と、背景のボケが変わります。",
+    "光を当てる時間を決めるのが、シャッター。",
+    "1000分の1秒なら、新幹線も8センチしか進みません。",
+    "でもスマホは、センサーを上から1行ずつ読むので、",
+    "回るプロペラが、ぐにゃりと曲がって写ります。",
+    "センサーには、4800万個の光の受け皿。",
+    "届いた光を、電気に変えて数えます。",
+    "そこに映る景色も、実は逆さま。",
+    "あなたの目の奥でも景色は逆さまで、",
+    "脳がひっくり返しています。",
+    "カメラも目も、あの真っ暗な部屋なんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ]
+}

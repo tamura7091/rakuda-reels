@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "summary": "Pass: round 1's only blocker is fixed. From 53.5 s on, section 6 now shows a large white Shinkansen nose on its track (y 700-1300), with a yellow 8cm ruler at the nose and '1/1000秒' and '8cm' below it. The change added no new blockers: the spoken line at the top stays readable, music, captions, 1080x1920 and the Rakuda ending are all as in round 1.",
+  "blockers": [],
+  "revise": []
+}
