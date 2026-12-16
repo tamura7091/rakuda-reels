@@ -20,6 +20,11 @@ below. If `DOC_FILE` says the doc could not be read, go on without it.
   unused idea is there, make it (the first one that you can make well; skip one that breaks the rules at the end of
   step 1 and say why in `why`). Still look for a short that went viral abroad on the same subject and learn from it
   (fill `inspiration` if you find one), but an admin's idea needs none.
+- **An admin's idea is made as written.** Its words are the topic and the title: 「カメラの仕組み」 is a reel titled
+  `カメラの仕組み` that explains how a camera works as a whole (light through the lens, focus, aperture, shutter,
+  sensor), not a narrower angle or a different subject (2026-12-15 made 「スマホが色を作る仕組み」 from it, and Naoki
+  wanted 「カメラの仕組み」). `title` = the idea's own words, character for character, when they fit in 20 characters;
+  the hook still comes first, from inside that subject.
 - **Comments and suggestions are instructions** for this reel and every later one: what to change in the hook,
   pacing, topic choice, wording, the caption. A suggestion in a past reel's script shows how they want lines
   written. Follow every one that still applies.
@@ -115,7 +120,7 @@ model, with the channel learnings above. On top of it, for the reel:
 Read the whole script aloud in your head as the viewer: cut every line that does not earn its place, sharpen every
 word. Rewrite until it is the best version you can make.
 
-After you, Gemini rewrites the lines into natural spoken Japanese (tools/naturalize.mjs; it keeps your facts, numbers
+After you, GPT (gpt-6.2-sol) rewrites the lines into natural spoken Japanese (tools/naturalize.mjs; it keeps your facts, numbers
 and order, and the last phrase of each line after its last 、 is the one shown on the white bar). So get the facts,
 the order and the hook right; the wording gets polished.
 

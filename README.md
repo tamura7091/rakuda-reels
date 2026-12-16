@@ -12,7 +12,7 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
    history.json so a source is never reused). It picks a topic
    not in [history.json](history.json), writes the on-screen title (`title`, 「〜する方法」「〜の仕組み」), checks the facts on primary sources and writes the script by Rakuda's own
    script rules ([prompts/script.md](prompts/script.md)).
-   Then Gemini (gemini-pro-latest, `GEMINI_API_KEY`, Naoki's personal key) rewrites the lines into natural spoken
+   Then GPT (gpt-6.2-sol at medium effort, asked in Japanese 「以下の内容について自然な日本語でスクリプトを作ってください。」; `OPENAI_API_KEY`, the Hacozy-org key) rewrites the lines into natural spoken
    Japanese ([tools/naturalize.mjs](tools/naturalize.mjs)); the rewrite is kept only when the facts' numbers, the four
    Rakuda lines and the length (440-560 characters, a 1:30-2:00 reel since 2026-11-29) hold, and the draft stays in reel.json `draft`. The rules on top of
    Rakuda's (2026-11-29): quality MUCH higher than past reels, cut to the chase (no context or set-up line), and a
@@ -82,7 +82,8 @@ start joins it. Post at once by hand: Actions → Post reel → Run workflow wit
 The Google Doc [Rakuda reels](https://docs.google.com/document/d/1iPSkb2w8Rx2sBUaukT2PK2z39AmcxjadlcAgL-J5lyw/edit)
 (owned by team@hacozy.com) is where admins steer the reels, any time ([tools/doc.mjs](tools/doc.mjs)):
 - **「アイデア」 tab, first**: free ideas, one per line. The agent reads it before anything else and makes the first
-  unused idea it can make well; then it appends 「→ 作成済み（slug）」 to that line and strikes it through, so no idea is made twice.
+  unused idea it can make well, as written: the idea's words are the reel's topic and title (「カメラの仕組み」 → a reel
+  titled カメラの仕組み about how a camera works, not a narrower angle); then it appends 「→ 作成済み（slug）」 to that line and strikes it through, so no idea is made twice.
 - **One tab per reel** (`<slug> <title>`, newest first): 状態, 再生数, title, source video, the idea used, script,
   caption, sources. Added when the reel is staged, so admins can comment on it before and after it posts.
 - **Comments and suggestions** (suggestion mode) on any tab are instructions for the next reels. The agent answers

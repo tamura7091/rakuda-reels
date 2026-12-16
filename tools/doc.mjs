@@ -19,6 +19,7 @@
 //   node tools/doc.mjs views [--all]        the numbers of every reel posted in the last 30 days (or ever) (needs IG_TOKEN)
 //   node tools/doc.mjs legacy               (re)write 「自動化以前の動画」: every other reel on @rakuda.studio (needs IG_TOKEN)
 //   node tools/doc.mjs drop reels/<slug>    remove the reel's tab (then `tab` makes it again, e.g. with a new title)
+//   node tools/doc.mjs unmade reels/<slug>  give the アイデア line that reel used back (its 「→ 作成済み（slug）」 removed), to be made again
 //   node tools/doc.mjs restyle              lay every reel tab out again from its files (refused while the doc has open
 //                                           comments: rewriting a tab would drop their anchors)
 import fs from 'node:fs';
@@ -324,6 +325,16 @@ if (cmd === 'restyle') {
     console.log(`restyled ${slug}`);
   }
   await tidyIdeas(await get());
+  process.exit(0);
+}
+
+if (cmd === 'unmade') { // an idea whose reel was thrown away: waiting again, made by the next run
+  const slug = path.basename(process.argv[3]);
+  const ideas = tabs(await get()).find((t) => titleOf(t) === IDEAS);
+  const mark = ` ${MADE}（${slug}）`;
+  const p = ideas && paragraphs(ideas).find((x) => !x.table && x.text.includes(mark));
+  if (p) { const i = p.start + p.text.indexOf(mark); await update([{ deleteContentRange: { range: { tabId: ideas.tabProperties.tabId, startIndex: i, endIndex: i + mark.length } } }]); await tidyIdeas(await get()); }
+  console.log(p ? `「${p.text.replace(mark, '')}」 is waiting again` : `no idea marked ${slug}`);
   process.exit(0);
 }
 

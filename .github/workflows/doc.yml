@@ -8,6 +8,10 @@ on:
         description: Add a tab for every reel ever made here (posted or staged) and the 自動化以前の動画 tab, then write views
         type: boolean
         default: false
+      run:
+        description: "doc.mjs commands to run first, separated by ;  (e.g. drop reels/2026-12-15; unmade reels/2026-12-15)"
+        type: string
+        default: ""
 permissions:
   contents: read
   id-token: write
@@ -32,8 +36,10 @@ jobs:
       - name: Backfill, then read
         env:
           GOOGLE_TOKEN: ${{ steps.gdoc.outputs.access_token }}
+          RUN: ${{ inputs.run }}
         run: |
           node tools/doc.mjs ensure
+          echo "$RUN" | tr ';' '\n' | while read -r c; do [ -n "$c" ] && node tools/doc.mjs $c; done
           if [ "${{ inputs.backfill }}" = true ]; then
             posted=$(node -e 'console.log(require("./history.json").map(r=>r.slug).filter(Boolean).join(" "))')
             for d in $(ls reels | sort); do # oldest first: each new tab goes right after アイデア, so the newest ends on top
