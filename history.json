@@ -362,5 +362,16 @@
   "media_id": "17957163165349949",
   "permalink": "https://www.instagram.com/reel/Dg9w404t9ev/",
   "comment_id": "18145939378627168"
+ },
+ {
+  "date": "2026-12-16",
+  "posted": "2026-12-16T09:30:01.976Z",
+  "slug": "2026-12-16-camera",
+  "title": "カメラの仕組み",
+  "topic": "Why a camera can record an image: the shutter moment saves numbers for where, what colour and how much light arrived. Example carried through: a red apple on a white desk. The lens gathers light from each spot of the scene to separate places on the sensor, so the scene appears as a pattern of light; millions of photosites collect charge in proportion to the light; the camera measures it into brightness numbers; red/green/blue filters over the photosites (Bayer filter) let it compute each pixel's colour from neighbours (demosaicing); saved to a file, the same colours show at the same places later.",
+  "inspiration": "https://www.youtube.com/shorts/q763htV89iI",
+  "media_id": "18122283515005499",
+  "permalink": "https://www.instagram.com/reel/DhASIb5vVB2/",
+  "comment_id": "18037845005883232"
  }
 ]
