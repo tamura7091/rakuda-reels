@@ -1,0 +1,18 @@
+{
+  "pass": false,
+  "summary": "Fail: round 1's star-sky fix worked (11.8-29 s now shows the right planet for every label), but the fix to the circle of seven (62.1-70.3 s) left the 太陽 token an empty outline. That is the token the gold 「三つ先」 line points to while the voice says 「太陽と進んだので、翌日の始まりは三つ先」. Saturn is also a mis-cropped ring.",
+  "blockers": [
+    {
+      "section": 9,
+      "at": "62.1-70.3 s",
+      "what": "Wrong visual, introduced by the round-1 change: 木星, 火星, 月, 水星 and 金星 are now correct, but the 太陽 token (≈ x 760, y 1170) is an empty white/gold outline with a dot. It is the target of the gold line and the 「三つ先」 text while the voice names 太陽. 土星 (≈ x 540, y 870) shows only a slice of the rings over a transparent disc instead of the planet."
+    }
+  ],
+  "revise": [
+    {
+      "section": 9,
+      "request": "62〜70秒の7つの円の場面で、「太陽」の丸（右下、540,1150を中心とした円の右下の位置）が中身のない輪郭だけになっています。金色の線が指して「三つ先」になる大事な丸なので、直前の場面（20〜29秒）や70秒からの場面と同じ、黄色く光る太陽の画像を丸ごと入れてください。「土星」の丸（一番上）も輪の一部しか写っていないので、同じく前の場面の輪のある土星の画像を丸ごと入れてください。他の5つの天体、位置、ラベル、金色の線、「+3」「三つ先」の表示は今のままで構いません。",
+      "quick": true
+    }
+  ]
+}
