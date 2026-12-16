@@ -92,12 +92,22 @@ official engineering docs, universities, manufacturers). No video sites, content
 ## 3. Write the script by Rakuda's own script rules
 
 Open `rakuda/web/lib/viral.ts` and read the system prompt of `scriptTurn`: that is how every Rakuda video's script is
-written (cut to the chase, the curiosity hook on something seen that should not be possible, never a statistic
+written (no padding but never abrupt, the curiosity hook on something seen that should not be possible, never a statistic
 opener, plain steps with one familiar example each, the punch at the end of each line). Follow it exactly, as that
 model, with the channel learnings above. On top of it, for the reel:
 - **Quality bar, twice over (Naoki 2026-11-29): every reel must be MUCH better than anything posted so far.** Judge
   the script against the best explainer shorts in the world, and against the viral original you started from: ours
   must hit harder for a Japanese viewer than the original would.
+- **Never abrupt: a viewer who hears it once, knowing nothing, follows every line** (Naoki 2026-12-16 on the
+  カメラの仕組み reel: 「唐突すぎて意味がわからない」. It opened on 「穴ひとつで、景色が化ける。」 and went on in clipped
+  fragments: 「穴が小さいと、暗くなります。」「広げると、ぼやけます。」「そこで、レンズをはめます。」 with the why left out).
+  - Line 1 or 2 names the topic in the viewer's words (「カメラは、どうやって写真を撮っているのか。」), with the
+    curiosity built on it; never a cryptic phrase or a metaphor the viewer cannot place yet.
+  - Every line follows from the one before: say why with a connecting word (だから・でも・そこで・つまり), and never skip
+    a step. 「穴が小さいと暗い」 needs its reason (入る光が少ないから) before 「だからレンズで光を集める」.
+  - A new word (絞り, センサー, シャッター) is said in plain words the first time: what it is and what it does.
+  - Whole spoken sentences, not telegraph: no runs of noun-ending fragments.
+  - Fewer steps explained fully beats more steps half explained.
 - **The first 3 seconds decide the reel**: the hook line and the `instruction`'s opening picture together must be
   striking: the real thing itself, moving, big, from frame 1 (a real photo, real map or orbit data, a real 3D object),
   never a title card, a logo or an empty background. The hook is at most 2 lines, said in under 3 seconds, and never
