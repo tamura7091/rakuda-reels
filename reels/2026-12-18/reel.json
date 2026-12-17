@@ -1,0 +1,114 @@
+{
+  "topic": "Why a safety match only lights on the side of its box: the history of the match and the chemistry split between head and striker (early 1830s white-phosphorus matches lit on any surface and were poisonous; Sweden's safety match put potassium chlorate in the head and red phosphorus with powdered glass on the box; friction heat turns a trace of red phosphorus into white phosphorus, which ignites in air, the chlorate releases oxygen, the sulfur flares and the flame reaches the wood)",
+  "title": "マッチを箱で擦る理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/4c2IIetPx7Q",
+    "views": 3400000,
+    "days": 30,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: 歴史 (an invention that changed daily life). The last reels were 地理 (街が沈んでいく理由), 仕組み (カメラの仕組み) and science (水星の誕生日), and history had the fewest, so today rotates to it. No unused idea in アイデア and no open comments. Candidates found on YouTube Shorts search (views, age): (1) 'The Crazy Invention of Matches' https://www.youtube.com/shorts/4c2IIetPx7Q 3.4M, about 1 month, Untold Theory (its other shorts mostly 0.1-1.5M, so this one is among its best); (2) 'How the First Combat Submarine Actually Worked' https://www.youtube.com/shorts/rXgv9bxT8gw 44M, 1 month: the biggest number, but it is a weapon built to sink a warship and the Turtle's design is poorly documented, so dropped; (3) 'The Surprising History of Bottle Caps' https://www.youtube.com/shorts/P19kjccYoBI 16M, 1 month: the 21-tooth crown cap is already a stock Japanese 雑学 (a dozen 王冠のギザギザ21個 shorts) and the 'why 21' is folklore; (4) 'The Origin Of The Teddy Bear' https://www.youtube.com/shorts/Zc0Zj7GcCGI 20M, 2 months: a US-president anecdote with no mechanism to animate; (5) 'Why your ATM PIN only has 4 digits' https://www.youtube.com/shorts/JYuR_O0Vw5k 1.7M, 10 days: one anecdote, nothing to show moving; (6) 'Why are Keyboards QWERTY' https://www.youtube.com/shorts/3c5cqhEGdyk 369K, 1 month: widely covered in Japanese. Pick: the match. Everyone in Japan has struck a match on a box, nobody knows why the wall will not do, and the answer is both history (the dangerous white-phosphorus match that lit anywhere) and a moving mechanism (the fire is split between head and box and meets only at the strike). Japanese shorts on it stay small (the largest 31K, most 1-4K), so it has not gone around here. Our turn: the dangerous yellow phosphorus of the old match is still born for an instant at every strike.",
+  "voice": "Konoha",
+  "instruction": "歴史と化学の解説を、実写感のあるリアルな3Dでテンポよく。冒頭1フレーム目から、本物の木の軸マッチを手に持ち、白い壁にこすりつけるクローズアップ（何度こすっても火花も出ない）。2行目で同じマッチを箱の横（赤茶色のザラザラ面）にこすると、スローモーションで炎がぼっと立ち上がる。以降このマッチ1本と箱1つを最後まで使う。3〜4行目で画面が二分され、マッチの頭と箱の横が光り、それぞれに薬が塗られている図に。190年前のパートは、古いセピア調の黄色い頭のマッチが靴底や壁など、どこでこすっても火がつく画を連続で見せ、毒を表すドクロの小さなアイコン。スウェーデンの安全マッチは、地図上でスウェーデンにピン。頭の断面に「塩素酸カリウム（酸素を出す）」、箱の側面の断面に「赤リン」「ガラスの粉」のラベルを付けた粒の拡大図。こすった瞬間を超スローで分解：ガラスの粉が擦れて熱が出る→赤リンの粒の一部が黄色く光る黄リンに変わる（ここで冒頭の昔のマッチの黄色を再登場させる）→黄リンが燃え、頭の中から酸素の泡が飛び出す→硫黄が一気に燃え→炎が木の軸に移る、を矢印つきで1段ずつ。壁にこすった場合は赤リンの粒がなく何も起きない比較。最後は頭と箱の2つの薬が一瞬だけ重なる図で締める。暗い背景に、炎のオレンジ1色のアクセント。",
+  "lines": [
+    "マッチを壁でこすっても火はつかないのに、箱の横なら一瞬で燃え上がります。",
+    "火をつける材料が、マッチの頭と箱の横に分けてあるからです。",
+    "箱の横には、赤リンという粉とガラスの粉が塗ってあります。",
+    "マッチの頭を箱の横でこすると、ガラスの粉との摩擦で熱が出ます。",
+    "その熱で赤リンのごく一部が、黄リンに変わります。",
+    "黄リンは、空気に触れるだけで燃えます。",
+    "その火でマッチの頭が熱くなり、頭に塗ってある薬が酸素を出します。",
+    "頭にある硫黄という材料が、その酸素で一気に燃えます。",
+    "その火が、木の軸に移ります。",
+    "壁には赤リンがないので、こすっても最初の火がつきません。",
+    "ところが190年ほど前のマッチには、黄リンが最初から頭についていました。",
+    "箱の横でなくても火がつくうえに、黄リンそのものに毒がありました。",
+    "そこでスウェーデンで、火をつける材料を頭と箱の横に分けた安全マッチが作られました。",
+    "昔は頭にあった黄リンが、今は箱の横でこすった一瞬だけ生まれるんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "University of Washington Chemistry, Lecture Demos: Match Head Reaction (safety match head contains potassium chlorate; the box side has red phosphorus, binder and powdered glass; friction heat converts a minute amount of red phosphorus to white phosphorus, which ignites in air and sets off the decomposition of potassium chlorate to give oxygen; the sulfur catches fire and the flame ignites the wood)",
+      "url": "https://chem.washington.edu/lecture-demos/match-head-reaction"
+    },
+    {
+      "title": "Wikipedia, Match (Walker's friction lights 1827; Sauria's white phosphorus matches 1830-31 lit on almost any surface and were toxic, phossy jaw; Pasch 1844 put red phosphorus on the striking surface; Lundström brothers, Jönköping, safety match early 1850s; head 45-55% potassium chlorate with sulfur; striker about 50% red phosphorus and 25% powdered glass; Berne Convention 1906 banned white phosphorus, Japan in 1919)",
+      "url": "https://en.wikipedia.org/wiki/Match"
+    },
+    {
+      "title": "日本燐寸工業会 マッチの博物館（1827年ウォーカー、1855年スウェーデンで安全マッチ発明、1875年清水誠が国産マッチ生産開始、明治・大正に世界3大マッチ生産国）",
+      "url": "https://match.or.jp/"
+    },
+    {
+      "title": "日本燐寸工業会 マッチの雑学（頭薬に塩素酸カリ、側薬に赤りん、姫路地域で国内生産の約80%）",
+      "url": "https://match.or.jp/museum/variety/"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "マッチは、壁でこすっても火がつきません。",
+    "なのに箱の横なら、一瞬で燃え上がります。",
+    "なぜ、箱の横だけなんでしょうか。",
+    "実は、火をつける薬が、頭と箱の横に分けて塗ってあるからです。",
+    "190年ほど前のマッチは、黄リンという薬が頭について、どこでこすっても火がつきました。",
+    "でも、どこでもつくぶん危なく、しかも黄リンは毒でした。",
+    "そこでスウェーデンで、薬を2つに分けた安全マッチが作られます。",
+    "頭には、熱くなると酸素を出す、塩素酸カリウムを塗ります。",
+    "箱の横には、赤リンという粉とガラスの粉を塗ります。",
+    "箱の横でこすると、ガラスの粉で熱が出ます。",
+    "その熱で、赤リンのごく一部が、空気に触れるだけで燃える黄リンに変わります。",
+    "昔の危ない黄リンが、こすった一瞬だけ生まれるんです。",
+    "黄リンが燃えると、頭の薬が熱で酸素を出し、",
+    "硫黄が一気に燃えて、炎が木の軸に移ります。",
+    "だから、赤リンのない壁では火がつきません。",
+    "マッチは、火のもとを2つに分けて、こすった一瞬だけ出会わせています。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "7〜9行目：火がつく流れを知りたいところで、頭と箱の横の成分紹介が続きます。成分は、実際にマッチをこすって何が起きるかを追いながら聞くほうが、役割をつかめます。",
+        "10〜12行目：「こすった一瞬だけ黄リンに変わります」は、黄リンができる瞬間の話なのか、すぐ元に戻る話なのか迷います。その直後に、どこにあるか説明されていない硫黄が突然燃えるので、火が箱から頭へどう移ったのかを見失います。",
+        "14行目：「火のもとが2つそろいません」では、直前にいくつも成分が出てきたあとで、何と何のことかを思い出す必要があります。壁には赤リンがないので、火がつく最初の段階が起きない、と言い切ったほうがタイトルの答えが残ります。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "2〜6行目：箱の横に火のもとがあると聞いて、どうやって火になるのかを待っているところで、昔のマッチの話が3行続きます。6行目の「そのマッチ」で、いま擦るのが昔のマッチなのか安全マッチなのか、一瞬迷います。",
+        "8〜9行目：「こすった熱で赤リンが黄リンに変わる」「黄リンが空気に触れて燃える」という二段階が、「昔のマッチに使われた」という補足で分断されています。一度聞くだけだと、熱で粉が直接燃えたのか、別のものに変わってから燃えたのかを取り違えます。",
+        "1・12行目：冒頭はマッチ全般が壁ではつかないように聞こえますが、4行目では箱の横でなくてもつくマッチが出てきます。最初から目の前の一本の話に絞ると、矛盾に聞こえません。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "3行目：「ガラスの粉にこすれて」と言われた時点では、粉が箱の横に塗ってあるとわかりません。どこで何がこすれて熱が出るのか、一度聞くだけでは絵が浮かびません。",
+        "7行目：「頭の硫黄」が初登場なのに、すでに出てきた材料のように語られます。酸素を出す薬と、酸素を受けて燃える硫黄が別だと聞き分けにくいところです。",
+        "9行目：「いまはこすったときだけ生まれる黄リンが」と今の仕組みを振り返る途中で、「190年ほど前」に飛びます。今と昔の違いが歴史を持ち出す理由なのに、一度聞いただけではその対比をつかみにくいです。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "5〜8行目で、黄リンの火と、マッチの頭が燃える火の区別を聞き落としやすいです。特に7行目は、視聴者が「もう火がついた」と思ったところに、頭が熱くなる話と酸素が出る話がまとめて入ります。最初の火は頭を熱し、そこで出た酸素で硫黄が燃える、と順に聞かせたいです。",
+        "10〜12行目では、壁で火がつかない理由がわかって話が終わったように聞こえた直後に、190年前へ飛びます。昔は最初の火をつくる黄リンが頭にあったので、箱がいらなかった、と今のマッチとの違いを先に聞かせると、歴史が脱線せず、安全のために材料を分けたという答えにつながります。"
+      ]
+    }
+  ]
+}
