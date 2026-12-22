@@ -1,0 +1,120 @@
+{
+  "topic": "How a rice cooker knows the rice is done without seeing it (it watches the temperature of the pot's bottom: while liquid water remains, boiling holds it near 100 C because the heat goes into making steam; when the water has been absorbed or boiled off, the bottom suddenly gets hotter; in a simple one-button cooker a heat-sensitive ferrite touching the pot stops attracting a magnet a little above 100 C, a spring pulls the magnet away and the switch clicks off; computer-controlled cookers read the same jump with a temperature sensor)",
+  "title": "炊飯器の仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/qfhc8tTU9C8",
+    "views": 1188672,
+    "days": 25,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: 〜の仕組み of an everyday thing. No unused idea in アイデア and no open comments. The last two reels were both 歴史 (マッチ, エンパイアステートビル), with 地理 (街が沈んでいく理由) and 仕組み (カメラ) before them. In the doc's numbers, how-it-works reels on things people own did best (クオーツ時計 88,230; Face ID 9,196; エアコン 7,897 with 121 saves), while the recent geography and history reels sat at 522 and 866, so today leans to a home appliance. Candidates read on YouTube on 2026-12-22 (rounded views and ages as YouTube shows them; the pick's exact count and date are from its own page): (1) 'How does a rice cooker work?' https://www.youtube.com/shorts/qfhc8tTU9C8 : 1,188,672 views, posted 2026-11-27, on a channel with 5.74K subscribers, the strongest signal of the list; (2) 'Hydraulic Clutch System Working Animation' https://www.youtube.com/shorts/cJBz4lDCupE : 3.7M in 3 weeks, but few viewers here drive a manual car; (3) 'How Does an Escalator Work?' https://www.youtube.com/shorts/JCX90tnZ8qw : 1M in 13 days on an 87.2K-subscriber channel, but a Japanese short on it already has 94K and the answer (the steps go round underneath) is easy to guess; (4) Zack D. Films 'Why Santa Stopped Eating Cookies' https://www.youtube.com/shorts/ku7gilLtrM8 : 4.2M, an anecdote with no mechanism to animate; (5) 'The Trianglest, Squarest & Roundest Countries' https://www.youtube.com/shorts/kIdZDs66DYQ : 3.8M in 3 months, geography, but a list with no why behind it; (6) 'How Does a Gas Pump Know When to Stop?' https://www.youtube.com/shorts/dzjzRbRlWmg : 25K in 2 days on a 13-subscriber channel, but many near-identical shorts exist in English and Japanese. Pick (1): rice cookers are in homes all over Japan and few people have asked how one knows the rice is done. Japanese shorts on it are many but small (the largest found in three searches: 36K; most around 1K), so none has gone big here. Our turn: it never looks at the rice at all, it waits for the water to run out, told with one 2合 pot from switch to click.",
+  "voice": "Konoha",
+  "instruction": "身近な家電の仕組みの解説を、リアルな3Dでテンポよく。冒頭1フレーム目から、白い炊飯器を縦に切った断面を画面いっぱいに置き、釜の中でお米と水がぐつぐつ沸いて泡と湯気が動いている画。1行目の終わりでボタンがカチッと上がる。この炊飯器1台とお米2合を最後まで使う。2行目はふたの閉まった炊飯器の外側に戻り、中が見えないまま保温のランプに切り替わる動き。3行目で釜の底へ一気に寄り、底がオレンジに光って温度計が出る。4〜5行目はお米と水を入れてボタンを押し、下のヒーターが赤くなって泡が増えていく様子。6〜8行目は、温度の線が上がって「約100℃」で平らになるグラフを断面の横に出し、ヒーターからの熱の矢印が水に入って湯気に変わって出ていく動きを見せる。9〜10行目で水位が下がってお米の粒がふくらみ、水が消えた瞬間に温度の線が急に立ち上がる（ここが一番の見せ場、大きく）。11行目は立ち上がった線に「炊けた」のラベル。12〜15行目は釜の底の中央を拡大した断面で、上に釜に触れる部品、その下に磁石、間に縮んだバネ。100℃を少し超えると部品の色が変わり、磁石がバネに押されて下へ離れ、つながったレバーでボタンがカチッと上がり、ヒーターの赤が消える。16行目は同じ場所が小さな温度センサーに入れ替わり、同じグラフを読む画。最後は水が消える瞬間をもう一度見せ、ふたが開いて湯気の立つ炊きたてのご飯で締める。暗い背景に、熱のオレンジ1色のアクセント。磁石の部品が離れる正確な温度の数字は出さず「100℃を少し超える」とする。",
+  "lines": [
+    "炊飯器は、ご飯をのぞかなくても、炊けると勝手に加熱を止めます。",
+    "なぜわかるのか、手がかりは釜の底の温度です。",
+    "たとえば、お米2合と水を入れて、炊き始めます。",
+    "釜の底が熱くなると、中の水が沸騰します。",
+    "加熱を続けても、沸騰した水は約100度のままです。",
+    "加えた熱は、水を湯気に変えるのに使われます。",
+    "だから、水が沸騰している間は、釜の底も約100度です。",
+    "やがて水はお米に吸われ、残りは湯気になります。",
+    "水がなくなると、熱はもう水を湯気に変えるのに使われず、釜の底が一気に熱くなります。",
+    "この温度の上がり方が、炊き上がりの合図です。",
+    "ボタン一つの簡単な炊飯器では、釜の底に触れた部品に磁石がくっついています。",
+    "釜の底が熱くなって、その部品が100度を少し超えると、磁石を引きつけなくなります。",
+    "するとバネが磁石を引き離し、カチッと加熱が止まります。",
+    "温度センサーを使う炊飯器も、釜の底が急に熱くなったら加熱を止めます。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "IEEE Spectrum: The Unlikely Inventor of the Automatic Rice Cooker (boiling water holds at a constant 100 C, the temperature soars once it has evaporated, a switch then cuts the circuit; the same basic principle is still used in modern cookers)",
+      "url": "https://spectrum.ieee.org/toshiba-rice-cooker"
+    },
+    {
+      "title": "実用新案 JPS6313638Y2 熱応動装置（炊飯が完了すると内釜の温度が急激に上昇し、フェライトがキュリー点に達して吸引力を失い、スプリングで磁石が離れてヒーター回路が開く）",
+      "url": "https://patents.google.com/patent/JPS6313638Y2/ja"
+    },
+    {
+      "title": "タイガー 実用新案 JPS5849707Y2 炊飯器（釜底に密着するフェライトと磁石とばねのサーモスタットで、炊き上がり時にヒーターのスイッチを切る。炊飯ボタンとの連動）",
+      "url": "https://patents.google.com/patent/JPS5849707Y2/ja"
+    },
+    {
+      "title": "松下電器 特許公開 JPS60145112A 炊飯器（マイコン式。鍋底に接する温度センサーで、炊飯終了時の鍋底温度の急激な立ち上がりを検知してヒーターを切る）",
+      "url": "https://patents.google.com/patent/JPS60145112A/ja"
+    },
+    {
+      "title": "kottke.org: The Clever Engineering Trick That Allows Simple Rice Cookers to Perfectly Cook Rice (one-button cooker; Curie temperature just a bit higher than water's boiling point; energy absorbed as latent heat while water remains)",
+      "url": "https://also.kottke.org/24/01/the-clever-engineering-trick-that-allows-simple-rice-cookers-to-perfectly-cook-rice"
+    },
+    {
+      "title": "Wikipedia: Rice cooker (the water stays at 100 C while boiling; once it is absorbed the temperature rises and trips the thermostat)",
+      "url": "https://en.wikipedia.org/wiki/Rice_cooker"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "炊飯器は、なぜ炊けたと分かる？",
+    "中のご飯は見えないのに、炊けると勝手に止まります。",
+    "実は見張っているのは、釜の底の温度です。",
+    "たとえば、お米2合と水を入れて、炊き始めます。",
+    "釜の底が熱くなり、中の水が沸騰します。",
+    "でも沸騰した水は、加熱を続けても、約100度のままです。",
+    "加えた熱が、水を湯気に変えるのに使われるからです。",
+    "だから水がある間は、釜の底も100度くらいです。",
+    "ところが、水はお米に吸われ、残りも湯気になって消えます。",
+    "すると熱を受け止める水がなくなり、釜の底が急に熱くなります。",
+    "この急な温度の変化が、「炊けた」の合図です。",
+    "ボタン1つの簡単な炊飯器は、これを磁石で受け取ります。",
+    "釜の底に触れた部品に、磁石がくっついています。",
+    "この部品は、100度を少し超えると、磁石がくっつかなくなるんです。",
+    "だから磁石がバネで離れて、カチッと加熱が止まります。",
+    "マイコン式では、温度センサーが同じ変化を見ています。",
+    "つまり炊飯器は、水がなくなる瞬間を待っていたんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "12〜15行目：「磁石で合図を受け取る」と言われても、温度がどうやって磁石の動きに変わるのかが浮かびません。14行目では、熱くなった部品が磁石を引きつけなくなる、と部品を主語にしたほうが、バネで磁石が離れるところまで一度で追えます。",
+        "16行目：「マイコン式」が説明なしに出てきます。しかも「変化をとらえます」で終わるので、こちらもその変化を合図に加熱を止める、という肝心なところを聞き手が補うことになります。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "8〜10行目では、水がお米に吸われた直後に「水がなくなる」と言うので、一度聞くだけだと、お米に吸われた水まで消えるように聞こえます。釜の中で沸騰していた水がなくなる、とわかれば、釜の底の温度が上がる理由を追えます。",
+        "11〜14行目では、磁石が何をするのかがわからないまま、どこにくっついているかの説明が始まります。「磁石が離れると加熱が止まる」と先に言えば、部品とバネの動きを何のために聞いているのかがわかります。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "8〜10行目：水がなくなった直後に釜の底が熱くなる理由が抜けています。6行目の「熱は水を湯気に変えるのに使われる」とここでつなぎ直さないと、水がなくなることがなぜ炊き上がりの合図になるのか、一度聞くだけでは追いにくいです。",
+        "11〜14行目：11行目でいきなり「磁石が離れる」と言われても、何から離れるのか、直前の温度の話とどうつながるのかがわかりません。炊いている間は磁石が部品にくっついている状態から始め、温度が上がって離れ、加熱が止まる順に聞かせたほうが追いやすいです。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "10〜13行目：釜の底の温度が合図だとわかったところで、11行目に磁石がいきなり出てきます。磁石が加熱を止めるきっかけになると先に言わないので、聞き手は何のための磁石なのかわからないまま、部品とバネの動きを追うことになります。",
+        "14行目：「温度センサーを使う炊飯器も」では、磁石とセンサーが両方あるのか、磁石の代わりに温度を測るのかが、一度聞くだけではわかりません。同じ合図を別の方法で受け取る話だと示してほしいです。"
+      ]
+    }
+  ]
+}
