@@ -51,11 +51,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: The runner image's version (the packages kept below must match its libraries)
+        id: image
+        run: echo "version=$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
       - uses: actions/cache/restore@v4 # the packages, so a run never waits on the apt mirror (tools/apt.sh)
         id: debs
         with:
           path: ~/debs
-          key: debs-render-v1
+          key: debs-render-${{ steps.image.outputs.version }}
       - name: Fonts and the renderer (as rakuda/Dockerfile)
         run: |
           sh tools/apt.sh fonts-noto-cjk fonts-noto-color-emoji fonts-inter fonts-dejavu-core libegl1 libegl-mesa0 libgl1-mesa-dri libgles2
@@ -65,7 +68,7 @@ jobs:
         if: steps.debs.outputs.cache-hit != 'true'
         with:
           path: ~/debs
-          key: debs-render-v1
+          key: debs-render-${{ steps.image.outputs.version }}
       - name: Render this shard's frames
         run: |
           gh release download "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" -p input.tar.gz -D /tmp/in

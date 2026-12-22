@@ -76,11 +76,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: The runner image's version (the packages kept below must match its libraries)
+        id: image
+        run: echo "version=$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
       - uses: actions/cache/restore@v4 # the packages, so a run never waits on the apt mirror (tools/apt.sh)
         id: debs
         with:
           path: ~/debs
-          key: debs-reel-v1
+          key: debs-reel-${{ steps.image.outputs.version }}
       - name: Set up the engine (as rakuda/Dockerfile)
         env:
           CHANNEL_JSON: ${{ secrets.CHANNEL_JSON }} # the channel's learnings (what worked on our reels), kept out of this public repo
@@ -96,15 +99,15 @@ jobs:
           mkdir -p ~/bin
           printf '#!/bin/sh\nCLAUDE_CODE_OAUTH_TOKEN="$(printf %%s "$REELS_CLAUDE_TOKEN" | tr -d "[:space:]")" exec "%s" "$@"\n' "$(npm prefix -g)/bin/claude" > ~/bin/claude
           chmod +x ~/bin/claude && echo "$HOME/bin" >> "$GITHUB_PATH"
-          # fail here, in a second, when the plan's token is not accepted
-          ~/bin/claude -p "Reply with OK" --model haiku --output-format json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);if(j.is_error){console.error("Claude sign-in failed: "+j.result);process.exit(1)}console.log("Claude sign-in ok")})'
+          # fail here, in seconds, when the plan's token or the model is not accepted
+          ~/bin/claude -p "Reply with OK" --model claude-opus-5-6 --output-format json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);if(j.is_error){console.error("Claude sign-in failed: "+j.result);process.exit(1)}console.log("Claude sign-in ok")})'
           mkdir -p rakuda/data/channels/6c5e10a070d9
           printf '%s' "$CHANNEL_JSON" > rakuda/data/channels/6c5e10a070d9/channel.json
       - uses: actions/cache/save@v4 # saved now, not at the end, so a failed run still keeps them
         if: steps.debs.outputs.cache-hit != 'true'
         with:
           path: ~/debs
-          key: debs-reel-v1
+          key: debs-reel-${{ steps.image.outputs.version }}
       - name: Sign in to Google as rakuda-reels-doc (keyless, the admins' doc)
         id: gdoc
         if: inputs.reel_dir == ''
@@ -140,7 +143,7 @@ jobs:
           [ -e "$dir/reel.json" ] && dir="$dir-$(TZ=Asia/Tokyo date +%H%M)" # a second run that day keeps its own folder
           mkdir -p "$dir" && echo "dir=$dir" >> "$GITHUB_OUTPUT"
           { echo "Today is $(TZ=Asia/Tokyo date +%F) (JST). REEL_DIR is $dir. DOC_FILE is /tmp/doc.md."; cat prompts/script.md; } > /tmp/prompt.md
-          claude -p "$(cat /tmp/prompt.md)" --model opus --dangerously-skip-permissions --output-format stream-json --verbose > "$dir/script.log"
+          claude -p "$(cat /tmp/prompt.md)" --model claude-opus-5-6 --dangerously-skip-permissions --output-format stream-json --verbose > "$dir/script.log"
           node -e 'const r=require("./'"$dir"'/reel.json");if(!r.lines?.length)process.exit(1);console.log(r.topic, "|", r.why);console.log(r.lines.join("\n"))'
       - name: A2. GPT writes the script's Japanese (Claude keeps the facts)
         if: inputs.reel_dir == ''
@@ -171,7 +174,7 @@ jobs:
           dir="${{ steps.script.outputs.dir }}"; proj="${{ steps.edit.outputs.proj }}"
           for round in 1 2; do
             { echo "REEL_DIR is $dir. PROJECT_DIR is $proj. Review round $round of 2."; cat prompts/review.md; } > /tmp/review.md
-            env -u GH_TOKEN claude -p "$(cat /tmp/review.md)" --model opus --dangerously-skip-permissions --output-format stream-json --verbose > "$dir/review-$round.log"
+            env -u GH_TOKEN claude -p "$(cat /tmp/review.md)" --model claude-opus-5-6 --dangerously-skip-permissions --output-format stream-json --verbose > "$dir/review-$round.log"
             node -e 'const r=require("./'"$dir"'/review.json");console.log(r.pass?"PASS":"FAIL", r.summary)'
             node -e 'process.exit(require("./'"$dir"'/review.json").pass?0:1)' && { node tools/timing.mjs "$proj" "after review"; exit 0; }
             [ "$round" = 2 ] && break
@@ -258,3 +261,23 @@ jobs:
           echo "::error::The reel passed review but posting failed. Post it by hand: node tools/post.mjs ${{ steps.script.outputs.dir }} --publish (the mp4 is in this run's artifact)."
           gh issue create --title "Reel ${{ steps.script.outputs.dir }} passed review but was not posted" --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           The post step failed (see its log). If the reel is on Instagram and only the comment failed: node tools/post.mjs --comment <media_id>. Otherwise download the artifact and run node tools/post.mjs ${{ steps.script.outputs.dir }} --publish with IG_TOKEN."
+      # No reel made means no post that evening: say so once (from 2026-12-18 every run failed for four days unseen)
+      - name: Alert when no reel could be made
+        if: failure() && !(inputs.publish && steps.review.outcome == 'success')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="The daily reel could not be made"
+          body="Failed run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          open=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title --jq "[.[] | select(.title == \"$title\")][0].number // empty")
+          [ -n "$open" ] && { echo "Already reported in issue $open."; exit 0; }
+          gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "$body
+          Nothing new is posted until a run passes. The issue closes itself when one does."
+      - name: Close that alert when a reel is made
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title --jq '.[] | select(.title == "The daily reel could not be made") | .number'); do
+            gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "A reel was made: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          done

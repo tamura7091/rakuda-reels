@@ -1,6 +1,7 @@
 #!/bin/sh
 # Installs Debian packages from ~/debs (kept by actions/cache), going to the mirror only when the cache is empty, and
 # then with timeouts and retries: on some runners apt-get stalled for 25 minutes on the mirror.
+# The cache key carries the runner image's version: kept Mesa packages older than the image's own do not install.
 #
 #   sh tools/apt.sh <package>...
 set -e

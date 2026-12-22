@@ -43,6 +43,7 @@ fs.writeFileSync(path.join(dir, 'project.json'), JSON.stringify({
   id, created: new Date().toISOString(), source: 'recording.mp3', lang: 'ja', channel: CHANNEL,
   // the look (上テキスト, the big title, real material, BGM with a beat) is every Rakuda video's default since
   // 2026-12-06 (engine pipeline.layout, QUALITY, choose_music): the reel only adds its title and its own instruction
+  model: 'claude-opus-5-6', // plans, builds and tweaks (the engine's own default for a tweak is Sonnet)
   script, asis: true, polished: true, voice, confirmed: true,
   instruction: [reel.title ? `タイトルは「${reel.title}」。` : '', reel.instruction ?? ''].filter(Boolean).join('\n'),
   plugins: { ...(reel.plugins ?? {}) }, // reel.json `plugins` turns more on for one reel

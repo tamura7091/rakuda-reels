@@ -28,6 +28,8 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
    only a track with a heard beat or melody, ducked under the voice (the run prints the track and its pulse, and stops
    when there is no music). A CC BY track's credit is added to the caption ([tools/credit.mjs](tools/credit.mjs)). The engine's
    local "Claude Code" mode sends every model call to the claude CLI.
+   Every Claude call is `claude-opus-5-6` (Naoki 2026-12-22): the script and review in reel.yml, the engine's plan,
+   builds and tweaks through project.json `model` (tools/project.mjs).
    Every export's frames are rendered on 12 runners at once ([render.yml](.github/workflows/render.yml) started by
    [tools/render.sh](tools/render.sh)); a runner has no GPU and alone renders heavy scenes at about 1.5 frames/s,
    which made one export take 30 to 60 minutes. `export` then only encodes.
@@ -53,6 +55,10 @@ Claude plan (Claude Code, `CLAUDE_CODE_OAUTH_TOKEN`); no Rakuda credits and no m
    the Rakuda comment (tools/offer.mjs: it promises free credits only while Rakuda is giving them) under it (the API cannot pin a
    comment; pin it in the app if wanted). A reel that passed review but was not posted fails the run and opens a
    GitHub issue saying how to post it by hand.
+
+The system packages are cached per runner image version ([tools/apt.sh](tools/apt.sh)): GitHub's image got a newer Mesa
+than the cached packages and every run from 2026-12-18 to 12-22 failed in setup. A run that makes no reel opens one
+issue, "The daily reel could not be made", and the next reel made closes it.
 
 Each run's summary has a timing table (model calls per engine step, export frames and encode), from the engine's own
 `events.jsonl` and `trace/calls.jsonl`, which are kept in the run's artifact ([tools/timing.mjs](tools/timing.mjs)).
