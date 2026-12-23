@@ -406,5 +406,16 @@
   "media_id": "18083336210444486",
   "permalink": "https://www.instagram.com/reel/DhQLthgOEYb/",
   "comment_id": "18092678915702582"
+ },
+ {
+  "date": "2026-12-23",
+  "posted": "2026-12-23T10:01:15.868Z",
+  "slug": "2026-12-22-2245",
+  "title": "炊飯器の仕組み",
+  "topic": "How a rice cooker knows the rice is done without seeing it (it watches the temperature of the pot's bottom: while liquid water remains, boiling holds it near 100 C because the heat goes into making steam; when the water has been absorbed or boiled off, the bottom suddenly gets hotter; in a simple one-button cooker a heat-sensitive ferrite touching the pot stops attracting a magnet a little above 100 C, a spring pulls the magnet away and the switch clicks off; computer-controlled cookers read the same jump with a temperature sensor)",
+  "inspiration": "https://www.youtube.com/shorts/qfhc8tTU9C8",
+  "media_id": "18111620795379152",
+  "permalink": "https://www.instagram.com/reel/DhSXPj5hYTx/",
+  "comment_id": "17917747005595818"
  }
 ]
