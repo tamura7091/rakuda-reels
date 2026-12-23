@@ -1,0 +1,134 @@
+{
+  "topic": "What El Niño is and why it changes winter in Japan, timed to the strongest El Niño on record (JMA, Dec 10 2026: +4.6 C in November, highest since 1949). The Pacific as one long bathtub with a fan: trade winds push warm surface water to the Asian side (sea level there nearly 50 cm higher) and cold water rises off South America; every few years the wind weakens, the warm water spreads back east and the cold upwelling weakens; the smaller east-west temperature difference weakens the wind further; rain clouds follow the warm water east, the upper-air flow shifts, the cold winter monsoon over Japan tends to weaken, so warm winters are more likely",
+  "title": "エルニーニョの仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/LmwPeAITfZU",
+    "views": 1134131,
+    "days": 6,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: 地理, told on a real Pacific map (the last four reels were 仕組み, 歴史, 歴史, 仕組み). No unused idea in アイデア and no open comments. Candidates read on YouTube on 2026-12-23 (views and ages as YouTube shows them; a missing age was not shown on the page read): (1) Cleo Abram 'What is El Niño Anyway?' https://www.youtube.com/shorts/LmwPeAITfZU : 1,134,131 views in 6 days, against 100K-570K for most of that channel's other December shorts; (2) Cleo Abram 'Lightning Strikes This Spot 300 Days A Year' https://www.youtube.com/shorts/vVvPtfCukBE : 375,588 in 12 days, striking but below that channel's usual; (3) 'These Countries fooled everyone' https://www.youtube.com/shorts/7jMGNiS1S4A : 781K in 2 weeks, map sizes with no why behind them; (4) RealLifeLore 'Why the World's Largest City is in Mongolia' https://www.youtube.com/shorts/SVPFcEN2DRI : 1.5M, age not shown, a definition trick with little to animate; (5) Zack D. Films 'They Claimed They Cut Off Everest's Peak' https://www.youtube.com/shorts/ubVMxzXaCcY : 2.2M, age not shown, an anecdote with no mechanism; (6) Veritasium 'The Most Dangerous Escalator In Europe' https://www.youtube.com/shorts/oR94cicO7xM : 8.8M, age not shown, an accident, so out. Pick (1): JMA announced on 2026-12-10 that this El Niño is the strongest since 1949, Japan is forecast a warm winter, and the word is in the news while few can explain it. Our best recent reel was also about winter and warmth (エアコン, 7,910 views and 121 saves). Risk: Japanese shorts on El Niño are many, but in four searches the biggest found had 130K (about summer) and the winter ones 23K or less, so none has gone really big. Our turn: the question a Japanese viewer has (why does a sea that far away change my winter), answered with one bathtub and one fan from start to end.",
+  "voice": "Konoha",
+  "instruction": "地理と気象の解説を、本物の地図とリアルな3Dでテンポよく。冒頭1フレーム目から、宇宙から見た本物の太平洋を画面いっぱいに置き、南米沖の赤道に沿って真っ赤な温かい海が西へ燃え広がるように動く画。1行目で「基準値より+4.6℃ 過去最大（11月・気象庁）」を大きく。2行目でカメラが赤い海から日本列島へ一気に飛び、日本が光る。3行目で太平洋の断面が、そのまま細長い透明なお風呂に変わる。左がアジア、右が南米で、この向きは最後まで変えない。4行目は上の温かいお湯がオレンジ、底の冷たい水が青の二層。5〜6行目は右端の扇風機が回り、オレンジのお湯が左へ寄って厚くなり、右では青い水が底から上がってくる動き。7〜8行目はお風呂を本物の太平洋の断面に重ね、東から西への風の矢印と、左右の海面の差「約50cm」を拡大（「高さは誇張」と小さく表示）。9〜12行目が一番の見せ場で、扇風機の回転が落ち、左にたまったオレンジがゆっくり右へ広がって青い水にふたをする。12行目で「エルニーニョ」のラベル。13〜14行目は「温度差が縮む→風が弱まる→温かい水が東へ」の輪が回る図。15行目で地図に戻って日本へ寄る。16行目は温かい海の上の積乱雲が、海と一緒に東へ移る動き。17行目は日本の上空の風の流れが変わり、大陸から日本へ吹く青い北風の矢印が細くなる。18行目は暖かい色に変わる日本列島。最後は冒頭の赤い太平洋と日本を1枚に収めて締める。深い海のネイビーに、温かい水のオレンジ1色のアクセント。暖冬は「なりやすい」という傾向なので、必ずなるとは表示しない。",
+  "lines": [
+    "南米沖の海が温まるエルニーニョで、日本まで暖冬になりやすいんです。",
+    "太平洋を、東西に長いお風呂に見立てます。",
+    "上には温かいお湯、底には冷たい水があります。",
+    "南米側から風を当てると、お湯はアジア側にたまります。",
+    "お湯が減った南米側では、底から冷たい水が上がってきます。",
+    "本物の海でも、風は南米側からアジア側へ吹きます。",
+    "ところが数年に一度、風が弱まります。",
+    "たまった温かい水が、南米側へ広がります。",
+    "風が弱いと南米側の表面の水が減りにくく、底の冷たい水も上がりにくくなります。",
+    "こうして南米沖の海が温まるのが、エルニーニョです。",
+    "ふだんはアジア側が暖かく南米側が冷たく、その温度差が風を強めています。",
+    "南米沖が温まるとその差が縮まり、風はさらに弱まります。",
+    "では、なぜ日本の冬まで変わるのでしょうか。",
+    "温かい水が南米側に広がると、雨雲が育つ場所も南米側へずれます。",
+    "上空の風の流れが変わって日本に吹く冷たい北風が弱まり、暖冬になりやすいんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "気象庁 エルニーニョ監視速報 No.411（2026年12月10日。11月の監視海域の海面水温は基準値+4.6℃で1949年以降最高、10月の+4.4℃を更新。最盛期を迎えつつあり2027年春まで続く見込み）",
+      "url": "https://www.data.jma.go.jp/cpd/elnino/kanshi_joho/kanshi_joho1.html"
+    },
+    {
+      "title": "気象庁 エルニーニョ/ラニーニャ現象とは（貿易風が暖かい海水を西へ吹き寄せ、東部では冷たい水が湧き上がる。風が弱まると暖水が東へ広がり、積乱雲の発生域も東へ移る。数年おきに発生）",
+      "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino.html"
+    },
+    {
+      "title": "気象庁 エルニーニョ現象が日本の天候に影響を及ぼすメカニズム（冬は上空のジェット気流が変わり、季節風が弱まる傾向）",
+      "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino3.html"
+    },
+    {
+      "title": "気象庁 エルニーニョ現象発生時の日本の天候の特徴（冬の平均気温は西日本で並か高い傾向）",
+      "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/tenkou/nihon1.html"
+    },
+    {
+      "title": "NOAA JetStream: ENSO patterns (trade winds push water west; sea level about 46 cm higher near Indonesia than Peru; upwelling in the east)",
+      "url": "https://www.noaa.gov/jetstream/tropical/enso/enso-patterns"
+    },
+    {
+      "title": "NASA Earth Observatory: El Niño (sea level normally 40-50 cm higher near Indonesia than off Ecuador; when trade winds weaken, gravity moves the warm water east)",
+      "url": "https://earthobservatory.nasa.gov/features/ElNino/page2.php"
+    },
+    {
+      "title": "NOAA Climate.gov: The Rise of El Niño and La Niña (Bjerknes feedback: ocean warming in the east and weaker trade winds reinforce each other)",
+      "url": "https://www.climate.gov/news-features/blogs/enso/rise-el-ni%C3%B1o-and-la-ni%C3%B1a"
+    },
+    {
+      "title": "熊本日日新聞（共同通信）エルニーニョ11月も過去最高値（ペルー沖の監視海域、3カ月連続更新。発生すると日本は暖冬になる傾向、今冬は全国的に気温が高い予想）",
+      "url": "https://kumanichi.com/articles/2067220"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "今、南米沖の海が、過去にないほど温まっています。",
+    "この「エルニーニョ」が、なぜ遠い日本の冬まで変えるのでしょうか？",
+    "太平洋を、東西に長いお風呂だと思ってください。",
+    "上には温かいお湯、底には冷たい水があります。",
+    "南米側から扇風機で風を当てると、お湯はアジア側にたまります。",
+    "お湯が減った南米側には、底から冷たい水が上がってきます。",
+    "本物の海にも、いつもこの向きの風が吹いていて、",
+    "海面はアジア側が、50センチ近くも高いんです。",
+    "ところが数年に一度、この風が弱まります。",
+    "すると、たまっていた温かい水が、南米側へ広がります。",
+    "冷たい水も上がりにくくなり、南米沖の海が温まる。",
+    "これがエルニーニョです。",
+    "しかも、この風は東西の海の温度差で強まるので、",
+    "差が縮むと、風はさらに弱まります。",
+    "では、なぜ日本の冬が変わるのか。",
+    "雨雲は温かい海の上で育つので、雲も東へずれます。",
+    "すると上空の風の流れが変わり、日本に吹く冷たい北風が弱まりやすくなります。",
+    "だから日本は、暖冬になりやすいんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "1〜2行目：「海が冬を変える」の直後に南米沖の話が出ますが、南米沖の海と日本の冬がどうつながるのかが示されません。「過去にないほど」で記録の話が始まるように聞こえるのに、その話も続きません。",
+        "10〜11行目：温かい水が南米側に広がる話から、冷たい水が上がりにくくなる話へ飛びます。風が弱まると南米側の表面の水が押し出されにくくなる、とお風呂の例に戻せば、二つの変化をつなげて聞けます。",
+        "13行目：「温度差が風を強めていた」という新しい説明が、温度差が縮む話と一緒に出てきます。ふだん何が風を強めているかを先に言わないと、なぜ風がさらに弱まるのかを一度では追いにくいです。",
+        "14〜15行目：「東へ」で南米側のことだと頭の中で変換した直後に、上空の風と日本の北風が続けて出てきます。雨雲ができる場所が変わると上空の風の流れも変わる、と一段置いたほうが日本までの話を追えます。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "10〜13行目：温かい水が戻る話と、冷たい水が上がらなくなる話が出た直後に、風を強める温度差の話へ移ります。二つが重なって南米沖が温まる、そこまでがエルニーニョの仕組みだと一度言い切らないので、どこまでが原因で、どこからが結果なのかを聞き返したくなります。",
+        "13〜14行目：「雨雲も、南米側へずれます」の「も」が、どの動きに続くのか一瞬わかりません。直前は風がさらに弱まる話なので、雨雲が風について動くのか、温かい海の場所が変わったからできる場所も変わるのか、耳だけではつながりにくいです。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "9〜12行目では、温かい水が南米側へ戻る話の直後に、南米側の水が押し出されにくくなる話が出ます。水がどちらに動く話なのか一瞬迷ううえ、その二つが重なって南米沖が温まると結ばないまま、温度差の話に進んでしまいます。",
+        "12〜13行目の「両側の海の温度差」は、どちらが暖かく、どちらが冷たいのかを聞き手が思い出さないと、南米沖が温まると差が縮む理由がすぐにはつかめません。",
+        "14行目の「雨雲も」で話が海から空へ飛びます。冒頭の日本の冬に話が戻ったとわかる前に、雨雲という新しい要素が出てきます。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "9行目の「表面の水が減りにくく」でつまずきます。水がどこへ運ばれなくなるのかが聞こえないので、なぜ底から冷たい水が上がりにくくなるのか、5行目のお風呂の動きとすぐに結びつきません。",
+        "10〜12行目は「これがエルニーニョです」で仕組みの説明が終わったように聞こえます。そのあと風がさらに弱まる話に戻るのに、それで南米沖がいっそう温まりやすくなるところまで言わないので、何のための補足かが伝わりません。",
+        "14〜15行目は、なぜ雨雲が温かい海のほうへずれるのかが抜けています。さらに、雨雲がずれた話から突然「上空の風の流れが変わって」と続くので、南米沖の変化が日本の北風につながるところで話を見失います。"
+      ]
+    }
+  ]
+}
