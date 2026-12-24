@@ -1,0 +1,117 @@
+{
+  "topic": "Point Nemo, the spot in the ocean farthest from land: if your ship sank there, the nearest human could be an astronaut (nearest land about 2,688 km away in three directions at once, all three islands uninhabited; about 4,000 m deep; about 10 C water; the ISS passes about 400 km overhead)",
+  "title": "ポイントネモが孤独な理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/LEUpyoqiwlc",
+    "views": 65935463,
+    "days": 494,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Admin's unused idea in アイデア: Point Nemo, pointing to the draft in tab 38. That draft is the base: its order, its sinking-ship example, its astronaut reveal and its closing image are kept, with the connections and reasons spelled out. Kind: 地理. No open comments. Nothing on it in history.json. The subject is proven abroad; Point Nemo shorts read on YouTube on 2026-12-24: (1) 'POV: You Get Stuck At Point Nemo' https://www.youtube.com/shorts/LEUpyoqiwlc : 65,935,463 views, posted 2025-08-17; (2) 'Point Nemo' https://www.youtube.com/shorts/_iSZIbUbg68 : 4,593,047, posted 2025-05-27; (3) 'Point Nemo - Friendship Day Micro Film' https://www.youtube.com/shorts/bDiCIk8z23s : 4,233,432, posted 2026-08-01; (4) 'Loneliest Place In The World' https://www.youtube.com/shorts/aLEUfYvVroI : 2.2M, 3 years old; (5) 'Everyone Thought He Was Stranded At Point Nemo But' https://www.youtube.com/shorts/C0fR2qEK1aM : 94,308, posted 2026-12-01. Pick (1): by far the biggest, and going by its title it puts the viewer there, which is what our sinking-ship question does; only its title and numbers were read, the video was not watched. None of the big ones is from the last few weeks: the admin's idea takes priority over that rule. In Japan the explainers a search found are small (10,000 to 36,000 views), so it has not gone around big. Changes from the draft after checking: the water was about 10 C by the explorer's own account (9 C in his log), not clearly under 10; the 6-7 m waves came in the first two days out of Chile, so the script says on the way there; 15 days is reported as an upper figure by Boating New Zealand without naming its source, so it is said as 最大15日とも言われます. The Latin meaning of Nemo and the spacecraft graveyard are left out: the length limit, and a second subject would weaken the question. Sapporo to Naha is about 2,240 km (great circle, own calculation).",
+  "voice": "Konoha",
+  "instruction": "地理の解説を、本物の地球と地図、リアルな海の3Dで、静かな怖さを持たせてテンポよく。冒頭1フレーム目から、荒れた青黒い大海原に小さな船が1隻だけ揺れている実写のような画を画面いっぱいに置き、カメラが一気に真上へ引いて、見渡す限り海しかない南太平洋の地球儀になる。中心に光る点と「ポイント・ネモ」。2行目は海面に戻り、船が傾いて沈みはじめる動き。3〜4行目は本物の地図で、点から一番近い陸地へ線が伸びて「約2,688km」。その線の横に、同じ縮尺で札幌〜那覇（約2,240km）の線を日本地図ごと並べて長さを比べる。5〜6行目が中盤の見せ場で、点から北のデュシー島、北東のモツ・ヌイ、南のマハー島へ3本の線が同時に伸び、3つの島を通る大きな円が描かれ、円の中がすべて海だとわかる。島に着くたび「無人島」と表示。7行目は海の断面で、水深約4,000mの底に富士山（3,776m）を置き、山頂まで水に沈む。8行目は波間に浮かぶ人と「約10℃」、9行目は船より高くせり上がる波と「6〜7m（航海中）」。10行目は航路のない海に点がぽつんと残り、日数カウンターが1日から15日へ進む（「最大15日とも」と表示）。11行目は暗い海に一人だけ、周囲を探すように光の輪が広がる。12行目が最大の見せ場で、カメラが海面から真上の夜空へ向き、国際宇宙ステーションが光って現れる。13〜14行目は地球の縁を横から見た図で、上へ「約400km」、横の陸地へ「約2,688km」を同じ縮尺で比べ、上のほうがずっと短いと一目でわかる。15行目はステーションが弧を描いて遠ざかる。16〜17行目は冒頭と同じ真上からの海で、小さな一点を残して締める。深い海のネイビーに、位置を示す光のオレンジ1色のアクセント。宇宙飛行士が一番近いのは真上を通る間で、周囲に船がない場合なので、いつも一番近いとは表示しない。実在の探検家の顔は出さない。",
+  "lines": [
+    "ポイント・ネモで船が沈みかけたら、一番近くにいる人は宇宙飛行士かもしれません。",
+    "ここは、地球で最も陸から遠い海です。",
+    "船から一番近い陸地まで、約2,688キロあります。",
+    "札幌から那覇までよりも、400キロ以上遠いんです。",
+    "北にも北東にも南にも島がありますが、どの島も船からほぼ同じ遠さです。",
+    "しかも、助けを求めてたどり着いても、三つとも無人島です。",
+    "では、海の上で待ったら、別の船が来てくれるのでしょうか。",
+    "近くに船が通る決まったルートはなく、救助まで最大15日かかるとも言われます。",
+    "そんな船の真上を通ることがあるのが、宇宙飛行士を乗せた国際宇宙ステーションです。",
+    "地上から約400キロの高さを飛んでいます。",
+    "真上を通るときは、一番近い島よりも宇宙飛行士のほうがずっと近いんです。",
+    "でも、助けには来られず、秒速約8キロで通り過ぎていきます。",
+    "陸にも海にも、すぐに助けに来られる人が見つかりません。",
+    "それが、ポイント・ネモが孤独な理由です。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Ocean Service: Point Nemo (48°52.6'S 123°23.6'W, about 2,688 km from the nearest land; Ducie Island, Motu Nui, Maher Island)",
+      "url": "https://oceanservice.noaa.gov/facts/nemo.html"
+    },
+    {
+      "title": "Guinness World Records: Remotest spot from land (three islands virtually equidistant; with the ISS overhead at about 400 km, its crew is nearer than anyone on Earth)",
+      "url": "https://www.guinnessworldrecords.com/world-records/66641-remotest-spot-from-land"
+    },
+    {
+      "title": "Chris Brown, Poles of Inaccessibility: Point Nemo (2024 expedition log: 6-7 m waves in the first two days, water around 10 C, depth around 4 km, no shipping lanes near)",
+      "url": "https://inaccessibility.net/nemo"
+    },
+    {
+      "title": "HISTORY: What's the Most Remote Place on Earth? (first documented swim, March 2024; 13,000 feet deep; the ISS crew were the closest people)",
+      "url": "https://www.history.com/articles/most-remote-place-on-earth-point-nemo"
+    },
+    {
+      "title": "Boating New Zealand: Vendée Globe fleet approaches Point Nemo (rescue operations taking up to 15 days in this area)",
+      "url": "https://www.boatingnz.co.nz/2024/12/remote-waters-and-relentless-challenges-vendee-globe-fleet-approaches-point-nemo/"
+    },
+    {
+      "title": "NASA: Space Station Facts and Figures (five miles per second, about 8 km/s)",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "title": "Wikipedia: Ducie Island (uninhabited)",
+      "url": "https://en.wikipedia.org/wiki/Ducie_Island"
+    },
+    {
+      "title": "Wikipedia: Motu Nui (uninhabited)",
+      "url": "https://en.wikipedia.org/wiki/Motu_Nui"
+    },
+    {
+      "title": "Wikipedia: Maher Island (uninhabited)",
+      "url": "https://en.wikipedia.org/wiki/Maher_Island"
+    }
+  ],
+  "doc": {
+    "idea": "タブ38のポイントネモを参照",
+    "replies": []
+  },
+  "draft": [
+    "ここは、地球で最も陸から遠い海、ポイント・ネモです。",
+    "もしここで船が沈んだら、誰が助けに来るんでしょうか。",
+    "一番近い陸地まで、約2,688キロあります。",
+    "札幌から那覇までより、400キロ以上も遠いんです。",
+    "しかも、北の島も、北東の島も、南の島も、ほぼ同じ遠さです。",
+    "だから、どこを目指しても遠く、着いても3つとも無人島です。",
+    "海の深さは約4,000メートルで、富士山がまるごと沈みます。",
+    "2024年に訪れた探検家によると、水温は10度ほどでした。",
+    "向かう途中の海では、7メートル近い波にも遭っています。",
+    "近くに船の航路もなく、救助まで最大15日とも言われます。",
+    "では、一番近くにいる人間は、誰なんでしょうか。",
+    "実は、宇宙飛行士かもしれないんです。",
+    "国際宇宙ステーションの高さは、約400キロ。",
+    "だから真上を通る間は、陸にいる誰よりも近いんです。",
+    "でも、助けには来られず、秒速約8キロで通り過ぎていきます。",
+    "80億人が暮らす地球で、周りに誰もいない海。",
+    "それが、ポイント・ネモです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "5行目：「ほぼ同じ距離」と聞いて、どこからの距離なのか一瞬迷います。ここで知りたいのは、どの島を目指しても遠く、着いても助けを呼べないということです。",
+        "6〜8行目：富士山、水温、波の高さと話題が続きますが、どれも「誰が助けに来るのか」には答えていません。無人島の話から船の航路の話まで本題が途切れ、冒頭の問いを見失います。",
+        "10〜11行目：冒頭の「誰が助けに来るのか」が、ここで「一番近い人は誰か」に変わります。「実はそれが」と続くので、一瞬、宇宙飛行士が助けに来るという答えに聞こえます。",
+        "15行目：「周りに誰もいない海」では、孤独だと言い直すだけで終わります。陸は遠く、近い島にも人が住まず、船の航路も近くにない。この三つが救助の話にどうつながるかで締めると、タイトルの問いに答えられます。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": true,
+      "problems": [
+        "5行目の「どの島も船からほぼ同じ遠さです」は、3行目の約2,688キロを受けていると一瞬ではわかりにくいです。ただ、6行目で「どの島に着いても人はいない」とわかるので、救助の話は見失いません。"
+      ]
+    }
+  ]
+}
