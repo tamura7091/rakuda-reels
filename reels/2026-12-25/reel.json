@@ -1,0 +1,100 @@
+{
+  "topic": "How a disposable hand warmer (kairo) gets hot with no fire or battery: iron powder rusts at high speed. A wet iron nail also gives off heat as it rusts, but far too slowly to feel; grinding iron to powder multiplies the surface that meets oxygen, and water and salt speed it up; tiny holes in the inner bag limit the air and so the temperature (a shoe warmer is tuned for the little air inside a shoe and overheats outside it); so cutting off the air in a zip bag pauses the warmer, and it heats again when taken out",
+  "title": "カイロが熱くなる仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/TeaTaEUkz6I",
+    "views": 197119,
+    "days": 5,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: 〜の仕組み of everyday things. No unused idea in アイデア (both lines are 作成済み) and no open comments. The last reels were 歴史 (Empire State), 仕組み (炊飯器), 地理/気象 (エルニーニョ) and 地理 (ポイントネモ), so geography had the most recent turns. Our numbers also favour how-it-works on something people hold (クオーツ時計 89K, Face ID 9.2K) and winter use (エアコン 8.0K views, 123 saves). Candidates read on YouTube on 2026-12-25: (1) Pixel Unseen 'How a Hand Warmer Works' https://www.youtube.com/shorts/TeaTaEUkz6I : 197K in 5 days on a channel with only 4.7K subscribers, the strongest small-account signal of the list; (2) Zack D. Films 'Why Airplane Bathrooms Have Ashtrays' https://www.youtube.com/shorts/l6wc3_g3phc : 12.7M in about 2 days, the biggest number, but Japanese accounts are already posting the same subject (one at 24K in 4 days), and its explanation leads to a fatal fire; (3) 'How an Escalator Works' https://www.youtube.com/shorts/coT_zt0HFNE : 124K in 2 days on a 7.6K-subscriber channel, but escalator-structure shorts already reached 4.2M and 1.9M in Japan; (4) Technology 'How Ultrasonic Fingerprint Sensor Works' https://www.youtube.com/shorts/5Ucpm9_NpUo : 2.67M in about 3 months on a 1.7K-subscriber channel, but close to our Face ID and touchscreen reels; (5) Zack D. Films 'How A Ballpoint Pen Works' https://www.youtube.com/shorts/pUjQmZosqhU : 42M but 2 years old; (6) Veritasium 'Why do deserts get cold at night?' https://www.youtube.com/shorts/rL0qEmTRI-I : 2.1M, hard to show as a mechanism. Pick (1): it is late December and many viewers have one in a pocket. Japanese search: the shorts found on how it heats were at about 1K views each; the zip-bag tip alone has gone around as a life hack (a four-tip short with 1.4M, 2 years ago), so it is not the hook or the title here. Our version explains why the tip has to work: the nail that rusts too slowly, the powder, the holes that meter the air, the shoe warmer that overheats outside a shoe, then the pause as the payoff.",
+  "voice": "Konoha",
+  "instruction": "身近な冬の道具の仕組みの解説を、リアルな3Dでテンポよく。冒頭1フレーム目から、手のひらの上の白い使い捨てカイロを画面いっぱいに置き、内袋が透けて中の黒い鉄の粉が内側からオレンジに光り、熱のゆらぎが立ちのぼっている動き。1行目の間にカメラが袋の中へ一気に飛び込む。タイトルカードやロゴでは始めない。このカイロ1枚と鉄のくぎ1本を最後まで使う。2行目は粉の粒の表面が黒から赤茶色へ次々にさびていく接写。3行目は水色の酸素の粒が鉄の表面にくっつき、そこが赤茶色に変わってオレンジの熱が出る動き。4〜5行目は雨にぬれた鉄のくぎが、ゆっくりさびて、熱の光がほんのわずかしか出ない画。6〜7行目はそのくぎが細かい粉に砕け、酸素が触れる面が光って一気に増える見せ場。くぎと粉を左右に並べて、くっつく酸素の数の差を見せる。8行目は水のしずくと塩の粒が混ざり、赤茶色が広がる速さが上がって、冷たいままのくぎの横でカイロがオレンジに光る。9〜10行目は内袋の断面で、小さな穴を酸素が少しずつ通り、穴が多いと温度の目盛りが上がりすぎ、少ないとちょうどよく収まる動き。11行目は靴の断面。靴の中では酸素が少なく穏やかに光り、同じ靴用カイロを外に出すと酸素が押し寄せて真っ赤になり、注意のマーク。12〜14行目は使いかけのカイロを透明なチャック付きの袋に入れ、手で空気を押し出して閉じる。酸素の粒が入れなくなり、オレンジの光がすっと消える（ここも大きな見せ場）。15行目は袋から出した瞬間に酸素が戻り、残っていた黒い鉄の粒からまた光り始める。16行目は冬の朝、手のひらで温かく光るカイロで締める。暗いネイビーの背景に、熱のオレンジ1色のアクセント。酸素は水色の小さな粒で統一。実在の商品名やロゴは出さない。温度や時間の具体的な数字は出さない。やけどの傷や写真は出さない。",
+  "lines": [
+    "カイロは、火も電池もないのに熱くなります。",
+    "袋の中で熱を出しているのは、さびていく鉄です。",
+    "鉄は空気中の酸素と結びつくとさびて、熱を出します。",
+    "雨にぬれた鉄のくぎでも、同じことが起きています。",
+    "でも、くぎはゆっくりさびるので、触っても熱はわかりません。",
+    "そこでカイロには、鉄を細かい粉にして入れます。",
+    "粉にすると、くぎよりも酸素に触れる面が増えて、速くさびます。",
+    "水と塩も混ぜると、さらに速くさびます。",
+    "こうして鉄が速くさびると、手でわかるほど温まります。",
+    "ただ、速くさびすぎると、熱くなりすぎます。",
+    "そこでカイロの袋には小さな穴を開け、入る空気の量を抑えています。",
+    "では、空気を断つとどうなるでしょうか。",
+    "使いかけのカイロをチャック付きの袋に入れ、空気を抜いて閉じます。",
+    "酸素が足りなくなると、鉄はさびなくなり、カイロは冷めていきます。",
+    "チャック付きの袋からカイロを出すと、残った鉄がまたさびて温まります。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "東京都 消費生活部: 使いすてカイロの原理（鉄が酸素と反応してさびる熱を利用。水と塩類がさびる速度を速め、内袋の小さな穴から空気を取り込み、通気量と中身の配合で温度と時間を調節。靴用は靴の中専用で、空気の出入りが良いと高温になる）",
+      "url": "https://www.shouhiseikatu.metro.tokyo.lg.jp/anzen/test/documents/kairo_b.pdf"
+    },
+    {
+      "title": "US Patent 3976049: Structure of warmer (iron powder as the heat source; air permeation sets temperature and duration; returning the warmer to the air-tight envelope interrupts the heat, and it can resume later)",
+      "url": "https://patents.google.com/patent/US3976049A/en"
+    },
+    {
+      "title": "マイナビニュース TECH+: 使い捨てカイロの化学（くぎや鉄骨はさびるのが遅く熱を感じない。粉にすると水や酸素に触れる表面積が増えて反応が速くなる）",
+      "url": "https://news.mynavi.jp/techplus/article/20240207-2878920"
+    },
+    {
+      "title": "ヨムーノ: 警視庁警備部災害対策課の投稿（2020年1月22日。密封ポリ袋に入れると冷め、取り出すと再び発熱する。空気を抜いて閉じる）",
+      "url": "https://yomuno.jp/posts/122425"
+    },
+    {
+      "title": "Wikipedia: Hand warmer (air-activated iron warmers: iron powder, activated carbon, vermiculite and salt; the reaction starts on contact with air)",
+      "url": "https://en.wikipedia.org/wiki/Hand_warmer"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "カイロは火も電池もないのに、なぜ熱くなるのでしょうか。",
+    "実は袋の中で、鉄が猛スピードでさびているんです。",
+    "鉄は空気中の酸素と結びつくとさびて、熱を出します。",
+    "雨にぬれた鉄のくぎも、さびながら熱を出しています。",
+    "でも、さびるのが遅すぎて、触ってもわかりません。",
+    "そこでカイロは、鉄を細かい粉にして使います。",
+    "粉にすると、酸素に触れる面がぐっと増えるからです。",
+    "水と塩も混ぜて、さらに速くさびさせます。",
+    "ただ、速くさびすぎると、今度は熱くなりすぎます。",
+    "そこで袋の小さな穴で、入る空気の量を抑えています。",
+    "靴用のカイロを靴の外で使うと危ないのも、空気が増えるからです。",
+    "ということは、空気を断てば、途中で止められます。",
+    "使いかけをチャック付きの袋に入れ、空気を抜いて閉じます。",
+    "すると酸素が足りなくなり、さびるのが止まって冷めていきます。",
+    "袋から出せば、残った鉄がさびて、また温まります。",
+    "カイロの熱さを決めていたのは、鉄に触れる空気だったんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "11行目で急に靴用カイロの話になり、「靴の外だとなぜ空気が増えるの？」と引っかかります。その違いを説明しないまま次へ進むので、袋の小さな穴が熱さを調整するという本筋を見失います。",
+        "13〜15行目では、カイロ自体の袋と、あとから入れるチャック付きの袋が出てきます。15行目の「袋から出せば」を一度だけ聞くと、カイロの袋を破って中身を出すのかと一瞬迷います。",
+        "16行目の「熱さを決めるのは、鉄に触れる空気」という言い切りで、せっかく説明した鉄の粉や水と塩の役割がぼやけます。空気は熱のもとではなく、鉄がさびる速さを調整するものだと伝わる締め方が必要です。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": true,
+      "problems": [
+        "14行目の「酸素が足りなくなると、鉄はさびなくなり」は、酸素が少し残っていてもすぐにさびが止まるように聞こえます。「鉄がさびる速さが落ち、カイロは冷めていきます」なら、10〜11行目の「空気の量で熱さを調整する」という説明にもつながります。ただし、聞き手が話を見失うほどではありません。"
+      ]
+    }
+  ]
+}
