@@ -1,0 +1,138 @@
+{
+  "topic": "How Chicago made its river flow backwards: the Chicago River used to carry the city's sewage into Lake Michigan, the source of its drinking water; engineers cut a 28-mile (45 km) canal, deeper than the lake's surface, through the low ridge west of the city to the lower Des Plaines River, so gravity alone pulls the river, and lake water behind it, the other way; downstream St. Louis moved to stop it in court, so the last dam was quietly broken early on January 2, 1900; in extreme rain the gates to the lake are opened and the river briefly flows its old way",
+  "title": "川を逆向きに流す方法",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/E4AyiFZ-0lM",
+    "views": 454107,
+    "days": 2,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: 歴史 told on a real map (地理). No unused idea in アイデア (both lines are 作成済み) and no open comments. The last reels were カイロ (仕組み), ポイントネモ and エルニーニョ (地理), 炊飯器 (仕組み), so history had the fewest recent turns, and our last history reel (エンパイアステートビル) did best of the last week: 3,645 views, 39.5 s average watch. Candidates read on YouTube on 2026-12-26: (1) MattClips 'Why Does the Chicago River Flow Backwards?' https://www.youtube.com/shorts/E4AyiFZ-0lM : 454K in 2 days, and the same subject already reached 2.27M in 2 months from another channel (Idea Soup, https://www.youtube.com/shorts/mvJUGYrEstg), so the idea has spread twice; (2) Itera Explains 'The tiny rings in money that make some copiers refuse' https://www.youtube.com/shorts/DVuGtehu2jE : 403K in 3 days on a 4.4K-subscriber channel, but copying banknotes is already big in Japan (shorts at 1.1M, 964K, 305K); (3) Samoa's missing December 30, 2011, e.g. https://www.youtube.com/shorts/l454CYlxxcI : 14K in 10 hours, well timed, but dozens of Japanese shorts cover it and one on the crooked date line has 518K in 2 weeks; (4) Ifinity 'Why Some Bridges Have Holes in the Road' https://www.youtube.com/shorts/Qnj9fmrHQYo : 1.06M in 7 days, but Japanese shorts on bridge joints are multiplying and the reveal is small; (5) Wild Clippings 'Why Ancient People Drank Beer Through Straws' https://www.youtube.com/shorts/bUAyP0iFM9A : 2.29M in 2 days on a 2.8K-subscriber channel, but little mechanism to animate; (6) OverDone 3D 'How You Invented the Windshield Wiper' https://www.youtube.com/shorts/_J1J6KAox-c : 294K in 3 days, less surprising. Pick (1): a river running the wrong way needs no language, it can be shown moving on a real map from frame 1, and the Japanese shorts found on it are small (the largest about 6K views). Our version answers how water can be made to go the other way (a deeper channel, not a pump), then turns to the dawn of January 2, 1900, which fits the New Year week, and ends on the river going back to its old direction in heavy rain.",
+  "voice": "Konoha",
+  "instruction": "地図と断面図で見せる歴史の解説を、テンポよく。冒頭1フレーム目から、シカゴ中心部とミシガン湖の本物の地図（衛星写真風）を画面いっぱいに出し、川の上を光る水色の流れと矢印が湖へ向かって動いている状態から、1行目の「逆向き」でその流れが一斉に反転する。タイトルカードやロゴでは始めない。地図では湖は右（東）、街は中央、水路は左下（南西）へ伸びる向きで最後まで統一。2行目は昔の向き（街から湖へ）と今の向き（湖から街へ）を同じ地図で見せる。4〜6行目は、街の排水管から茶色い汚水が川へ入り、湖へ広がって、沖にある飲み水の取り入れ口に近づいていく動き。7行目は湖と反対の左へ向かう点線の矢印。8〜10行目は横から見た断面図に切り替える。右に湖、中央に川、その左に数メートル高くなった土地、さらに左の低い場所に別の川。まず水が高い土地にはばまれて進めない様子を見せ、次に蒸気ショベルがその土地を削り、湖の水面より底が深い水路ができていく（最初の見せ場）。11行目は地図に戻り、川の南西から水路が伸びて別の川につながる線と「約45km」。12〜13行目は断面図で、水路がつながった瞬間に川の水が左へ流れ出し、湖の水も続いて川に入り、矢印が次々に反転する（いちばんの見せ場）。ポンプは描かない。14行目は地図を引いて、水がミシシッピ川を下りセントルイスの街に近づく動き。15〜16行目は1900年1月2日の夜明け前、雪の残る水路で、人影が最後の堤を崩し、水がどっと流れ込む画。特定の人物の顔は出さない。17〜18行目は大雨の今のシカゴで、湖との間の水門が開き、流れの矢印が昔の向き（湖へ）に戻る。色は、きれいな水は水色、汚水は茶色で統一。暗いネイビーの背景に水色のアクセント。死者数や病気の描写は出さない。",
+  "lines": [
+    "シカゴには、湖に注いでいたのに、今は湖から街へ流れる川があります。",
+    "どうやって、川の流れをひっくり返したのでしょうか。",
+    "昔のシカゴは、街の汚水をこの川に流していました。",
+    "でも、川が注ぐ湖は、街の飲み水を取る場所でした。",
+    "汚水が湖に入らないように、シカゴは川の行き先を変えようとしました。",
+    "湖とは反対側には、湖の水面より低い別の川があります。",
+    "ところが、その間に、湖の水面より数メートルも高い土地がありました。",
+    "水は坂を上れないので、その土地を削り、底が湖の水面より低い水路を掘りました。",
+    "別の川までつながる水路は、長さ約45キロです。",
+    "最後に、川の水が水路へ入るのを止めていた堤を壊しました。",
+    "すると、街を流れる川の水が、水路を通って低い出口へ流れ出しました。",
+    "湖の水にも、街の川を通って低い出口へ下る道ができました。",
+    "こうして、街から湖へ向かっていた流れが、湖から街へと逆になったんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "Library of Congress, HAER IL-197: Chicago Sanitary and Ship Canal (built 1892-1907 to reverse the Chicago River; Missouri planned to seek an injunction, so the board had the needle dam knocked down on January 2, 1900; later released at Lockport)",
+      "url": "https://lcweb2.loc.gov/master/pnp/habshaer/il/il0900/il0976/data/il0976data.pdf"
+    },
+    {
+      "title": "MWRD: Chicago River's reversal in 1900 (28-mile canal; sewage had gone into the lake that supplied the drinking water; completed January 2, 1900; water goes to the Des Plaines, Illinois and Mississippi rivers)",
+      "url": "https://mwrd.org/news/chicago-rivers-reversal-1900-was-engineering-triumph-transformed-our-city-chicago-sun-times"
+    },
+    {
+      "title": "WTTW: Reversal of the Chicago River (St. Louis prepared a lawsuit; early-morning secret mission to break the last dam on January 2, 1900; injunction filed January 17; the Supreme Court decided for Chicago)",
+      "url": "https://interactive.wttw.com/node/7085"
+    },
+    {
+      "title": "Linda Hall Library: Reversal of the Chicago River (28-mile channel through a glacial moraine and bedrock ridge, deep enough to permanently reverse the river)",
+      "url": "https://www.lindahall.org/experience/digital-exhibitions/centuries-of-civil-engineering/02-water-supply/a-reversal-of-the-chicago-river/"
+    },
+    {
+      "title": "Engineering News-Record: River Flow Reversed to Solve Sewage Problem for Chicago (canal 28 miles long, 24 ft deep; lake water sent into the river and on to the Des Plaines River)",
+      "url": "https://www.enr.com/articles/58353-river-flow-reversed-to-solve-sewage-problem-for-chicago"
+    },
+    {
+      "title": "Oak Park River Forest Museum: Chicago Sanitary and Ship Canal (the high point of the portage was only 17 feet above the lake; dam quietly knocked down on January 2, 1900, before an injunction)",
+      "url": "https://oprfmuseum.org/chicago-sanitary-and-ship-canal"
+    },
+    {
+      "title": "U.S. Supreme Court, Missouri v. Illinois, 200 U.S. 496 (1906) (the suit over Chicago's sewage reaching St. Louis)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/200/496"
+    },
+    {
+      "title": "NBC Chicago: Why the Chicago River's flow was reversed during flooding, July 2023 (locks to the lake opened only when river levels threaten homes and businesses)",
+      "url": "https://www.nbcchicago.com/weather/heres-why-the-chicago-rivers-flow-was-reversed-for-hours-during-flooding-and-where-things-stand/3179406/"
+    },
+    {
+      "title": "CBS Chicago: Why is Chicago area river water reversed into Lake Michigan? (happens only when the waterways rise higher than the lake)",
+      "url": "https://www.cbsnews.com/chicago/news/why-is-chicago-area-river-water-reversed-into-lake-michigan/"
+    },
+    {
+      "title": "Wikipedia: Chicago Sanitary and Ship Canal (low ridge between the Great Lakes and Mississippi basins; drinking water intakes two miles offshore)",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "人間が逆向きにした川が、シカゴにあります。",
+    "昔は街から湖へ、今は湖から街へ流れているんです。",
+    "なぜ、向きを変えたのでしょうか。",
+    "昔のシカゴは、街の汚水をこの川に流していました。",
+    "でも、その先の湖は飲み水を取る場所でした。",
+    "つまり、汚水が飲み水に混ざるおそれがあったんです。",
+    "そこで、川を湖とは反対へ流そうと考えました。",
+    "ただ、水は低いほうにしか流れません。",
+    "しかも反対側の土地は、湖より数メートル高いんです。",
+    "だからその土地を削り、湖の水面より深い水路を掘りました。",
+    "約45キロの水路は、湖より低い別の川につながります。",
+    "すると川の水は水路へ流れ、湖の水もあとに続きます。",
+    "水が低いほうへ流れるだけで、川の向きが変わったんです。",
+    "ところが、汚水が来る下流の街は、裁判で止めようとします。",
+    "そこで1900年1月2日の早朝、訴えられる前に、",
+    "シカゴは最後の堤をこっそり壊し、水を流しました。",
+    "今も大雨であふれそうになると、湖との水門を開けます。",
+    "その間だけ、川は昔の向きに戻るんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "8〜10行目：水路が「別の川」につながったあと、「湖の水もあとに続きます」と言われても、湖の水がどこを通るのか一度では追えません。シカゴの川に低い出口ができた結果、湖の水が街へ向かって流れ出す、とつなげる必要があります。",
+        "11〜13行目：仕組みがわかったところで、裁判と早朝の決行に話が移ります。水が流れ始めた瞬間は本題ですが、裁判と日付まで入ると、何の説明を聞いていたのか見失います。",
+        "14〜15行目：水門を開けると「昔の向きに戻ります」とだけ言われるので、なぜ大雨のときに開けるのかがわかりません。川の水を湖へ逃がすためだと先に聞ければ、向きが戻る理由もわかります。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "9〜10行目：「別の川につなぎました」と聞いて、もう水が流れる状態を想像した直後に、「最後の堤」が初めて出てきます。水路はできていても、まだ堤が水を止めていた、と先に聞けないと、堤を壊した瞬間に何が変わったのかがつかめません。",
+        "13〜14行目：低い出口を作ったから湖の水が街へ流れる、と納得した直後に、水門を開けると今度は川の水が湖へ流れると言われます。大雨のときに、なぜ湖のほうへ流せるのかが説明されないので、覚えたばかりの仕組みに自信がなくなります。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "10行目：「まだ堤が水をせき止めていました」で、堤が初めて出てきます。水路が別の川までつながったと聞いた直後なので、堤が何の流れを止めていて、なぜ壊す必要があるのか、一度ではつかめません。",
+        "12〜13行目：「そのあとを追うように」では、湖の水まで街へ流れ始める理由がわかりません。湖の水にとっても、街の川を通って低い出口へ下る道ができた、とつなげると、逆流の仕組みがわかります。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "6〜8行目の「その間」で、一瞬、どことどこの間なのか迷います。街の川と別の川の間に高い土地があり、そこを掘って二つの川をつなぐ、と位置関係を明示してほしいです。",
+        "10行目の「堤を壊しました」で、掘った水路が開通していたのか、まだふさがっていたのかが初めてわかります。先に「工事中は川の水が入らないようにしていた」と聞ければ、堤を壊す意味がすぐ伝わります。",
+        "11〜12行目は、街の川の水と湖の水を別々に追うので、肝心の逆流が頭に浮かびにくいです。「湖から、街の川を通って、低い別の川へ」と、堤を壊したあとにできた水の道を一息で聞きたいです。"
+      ]
+    }
+  ]
+}
