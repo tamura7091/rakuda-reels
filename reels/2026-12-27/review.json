@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "summary": "Pass, no blockers: the watch movement is moving from the first frames, captions match the voice timing, visuals match their lines, and the ending asks for 「Rakuda」. Not a blocker: the music track itself fades out at about 84 s, so the last 12 s are voice only.",
+  "blockers": [],
+  "revise": []
+}

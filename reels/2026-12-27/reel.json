@@ -1,0 +1,96 @@
+{
+  "topic": "How a mechanical watch keeps exact seconds with no battery: a wound mainspring wants to unwind at once, so a two-clawed lever stops the gear train 8 times a second, timed by a balance wheel that swings like a playground swing and is pushed back by the very gear it stops",
+  "title": "電池のない時計の仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/DbqB6tTk96Q",
+    "views": 1500000,
+    "days": 3,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: everyday 仕組み. No unused idea in アイデア and no open comments. The last reel was history/geography (the Chicago River), and everyday devices opened up are what works here: the quartz watch reel has 89,517 views (356 saves), Face ID 9,196, the air conditioner 8,074. This is not a repeat of the quartz reel: that one counted a crystal's 32,768 vibrations with a battery; this one has no battery and no crystal, and asks how a spring that wants to unwind at once is made to keep one second. Candidates read on YouTube on 2026-12-27 (rounded views as shown in search): (1) 'How a Mechanical Watch Works Without a Battery | 3D Animation' https://www.youtube.com/shorts/DbqB6tTk96Q : 1.5M in 3 days, and a second short on the same subject, 'How A Battery-Free Watch Works Inside' https://www.youtube.com/shorts/MTE8dOmt7-8 , 1.1M in 2 days on a 2.71K-subscriber channel, so the idea is spreading right now from two channels at once; (2) 'This Keyboard Won't Let You Type Y (How Phone Keyboards Work)' https://www.youtube.com/shorts/gg_I6pU4UqI : 4.2M in 4 days on a 4.54K-subscriber channel, but we already made the iPhone keyboard reel (2026-10-17); (3) 'How Do You Make a Pencil?' https://www.youtube.com/shorts/SQ5zqxDppWA : 4.9M in 2 days, satisfying, but it is a making-of, not a mechanism that answers a question; (4) zackdfilms 'Why Airplane Bathrooms Have Ashtrays' https://www.youtube.com/shorts/l6wc3_g3phc : 14M in 3 days, but many Japanese shorts already cover it (several at 20-40K, one from yesterday) and there is no mechanism to animate; (5) 'How Does Salt Melt Ice If It Makes It Colder?' https://www.youtube.com/shorts/cmb3_pIych4 : 638K in 5 days, but our last seasonal chemistry reel (カイロ) stopped at 336 views; (6) 'How Does an Escalator Work?' https://www.youtube.com/shorts/JCX90tnZ8qw : 1.1M in 2 weeks, but Japanese escalator shorts already have 4.28M and 1.91M. Also considered: Japan's December 1872 that lasted two days, well timed, but dozens of Japanese shorts posted it this month and no foreign short on missing days found was above 12K. Pick (1). Japanese shorts on mechanical watches are many but small (the biggest found is 190K from 3 years ago, recent ones mostly 1-5K), and they list part names (脱進機, てんぷ, アンクル). Ours never needs one: one question, one watch, a playground swing as the example, and a turn where the gear being stopped is also what keeps the brake swinging.",
+  "voice": "Konoha",
+  "instruction": "身近な機械の中身を見せる解説を、テンポよく。冒頭1フレーム目から、裏側が透けた本物の機械式腕時計のムーブメントを画面いっぱいに寄りで出し、銀色の輪が左右に回転しながら往復し、歯車がカチッ、カチッと小刻みに進んでいる状態から始める。タイトルカード、ロゴ、止まった画では始めない。最後まで同じ1つの腕時計の中を、カメラが移動して見せていく。色の役割を統一：ぜんまい＝青、歯車＝金、2つの爪＝赤、揺れる輪＝白に近い銀。背景は暗いネイビー。2行目は秒針が細かく進む寄り。3行目は歯車が爪で止まる様子と「1秒に8回」。4〜5行目は、時計の横のつまみを回すと、丸いケースの中で青い金属の帯が中心へ固く巻かれ、手を離すと広がりながら歯車を回し、その力が針まで伝わる流れ。6行目は爪を外した状態で、帯が一気にほどけて針が猛スピードで回る（最初の見せ場）。7〜8行目は大きな寄りで、とがった歯のついた歯車と、錨のような形のレバーの両端にある2つの赤い爪。片方が外れる、歯が少し進む、もう片方が受け止める、をまずスローで正確に見せ、その後ふつうの速さにする。2つの爪が同時に外れることはない。9行目はレバーの先から、渦巻きの細いばねがついた輪へカメラが移る。10〜11行目は公園のブランコと輪を左右に並べ、行って戻る動きが同じだとわかるように見せる（輪のほうがずっと速い）。ブランコは大きめの揺れと小さめの揺れを重ね、ほぼ同時に戻ってくることを見せる。12行目は輪の往復に合わせて1から8まで数字が進み、8で秒針がちょうど1秒ぶん進む。13行目はブランコの揺れが小さくなっていく。14行目は歯車の歯が爪の斜めの面を押し、レバーが輪を軽くはじく瞬間をスローで（いちばんの見せ場）。ブランコの背中をそっと押す手と重ねる。15行目は、輪から歯車へ、歯車から輪へと矢印が循環する図。16行目はカメラが引いて腕時計全体が動いている画に戻る。実在のブランドのロゴや名前は出さない。部品の専門用語は画面に出さない。",
+  "lines": [
+    "この腕時計は、電池なしで3日も動きます。",
+    "しかも、針を進めるために、歯車を何度も止めます。",
+    "つまみを回すと、ぜんまいという薄い金属の帯が巻かれます。",
+    "ぜんまいがほどける力で、歯車が回って針が進みます。",
+    "でも、歯車が回りっぱなしでは、ぜんまいは一気にほどけます。",
+    "そこで、二つの爪が交代で歯車を止めます。",
+    "片方の爪が外れると、歯車が少し進み、もう片方が止めます。",
+    "では、爪を外すのは何でしょうか。",
+    "ばねのついた小さな輪です。",
+    "輪はブランコのように揺れ、行きと帰りで別々の爪を外します。",
+    "揺れ幅が少し変わっても、一往復にかかる時間はほぼ同じです。",
+    "この時計では輪が一秒に四往復し、歯車は一秒に八回、少しずつ進みます。",
+    "ただ、ブランコと同じで、輪も放っておくと止まります。",
+    "そこで、歯車が進むたびに、歯車を回す力の一部で輪を押し、揺れを保ちます。",
+    "ぜんまいが針を動かす力を出し、輪が針の進む間隔をそろえます。",
+    "だから、電池なしで時を刻めます。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "グランドセイコー公式: 9S メカニカル（ぜんまいが解ける力がそのまま伝わると針が猛スピードで回る。てんぷ・アンクル・がんぎ車が歯車の回転を一定に制御。9S64は約72時間（約3日間）、28,800振動/時＝8振動/秒）",
+      "url": "https://www.grand-seiko.com/jp-ja/about/movement/mechanical"
+    },
+    {
+      "title": "Bartosz Ciechanowski: Mechanical Watch (mainspring, pallet fork, four full swings and 8 beats per second, the push to the balance wheel compared to pushing a person on a swing)",
+      "url": "https://ciechanow.ski/mechanical-watch/"
+    },
+    {
+      "title": "Wikipedia: Lever escapement (a tooth locks on one pallet, then the other; each beat gives the balance wheel an impulse)",
+      "url": "https://en.wikipedia.org/wiki/Lever_escapement"
+    },
+    {
+      "title": "Wikipedia: Balance wheel (balance and hairspring as a harmonic oscillator; 28,800 beats per hour = 8 per second)",
+      "url": "https://en.wikipedia.org/wiki/Balance_wheel"
+    },
+    {
+      "title": "Wikipedia: Pendulum (for small swings the period is nearly independent of the width of the swing: isochronism)",
+      "url": "https://en.wikipedia.org/wiki/Pendulum"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "3行目：「歯車を1秒に8回止めるブレーキ」が、まだ歯車を何の力で回すのかも知らないうちに答えとして出てきます。「止めるのになぜ針が進むの？」と思ったところで動力の説明に移るので、話を追いにくくなります。",
+        "11〜12行目：「だから」で、往復にかかる時間がほぼ同じという話から、1秒に4往復という数字に飛びます。ブランコの例でわかるのは揺れの間隔がそろうことまでで、この時計の揺れる速さとは分けて聞かせてほしいです。",
+        "14〜16行目：「歯車が輪を押す」「輪が歯車を止める」と役割が入れ替わり、何が輪を動かし続けるのかを見失います。ぜんまいの力が輪の揺れを保ち、その揺れが針の進むペースを決める、とつなげないと、最後の『正確に1秒を刻める』が結論だけに聞こえます。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "6〜9行目：「爪を引っかけます」では誰が動かすのか分からず、8行目の「合図」も、輪の動きで爪が外れるという関係をぼかしています。9行目のブランコの例を聞いても、その揺れがどう歯車を進めるのか、12行目までつながりません。",
+        "13〜15行目：それまで輪が歯車の動くタイミングを決めていたのに、14行目では逆に歯車が輪を押します。初めて聞くと、どちらがどちらを動かすのか混乱します。輪を揺らし続ける力も、もとはぜんまいから来ると、押し返す場面で示してほしいです。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "6〜9行目では、二つの爪が歯車を交代で止める話から、輪が爪を外す話に移ります。「行きと帰りに一回ずつ」と聞いても、どちらの爪が外れるのかが見えず、輪の揺れがどうやって歯車の進むペースを決めるのか、一度ではつかみにくいです。",
+        "13行目の「輪をそっと押し返します」で、何が何を押すのかを聞き直したくなります。輪が歯車を進ませる側だったのに、今度は歯車が進むと輪が押されるので、歯車を回す力の一部が輪の揺れを保つ、とつなげる必要があります。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "6〜7行目：「二つの爪」が突然出てきます。歯車の歯に引っかかる部品だと先にわからないので、「外れる」と聞いても、何から外れて歯車が進むのかを一度では思い描けません。",
+        "14行目：「歯車」が一文に二度出てきて、「歯車を回す力」がどこから来るのかを聞きながらたどり直すことになります。輪が歯車を進め、そのたびに今度はぜんまいの力で輪を押し返す、という肝心なつながりが埋もれています。"
+      ]
+    }
+  ]
+}
