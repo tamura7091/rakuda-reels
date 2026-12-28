@@ -1,0 +1,116 @@
+{
+  "topic": "How a button-type fingerprint sensor knows it is you without looking: skin ridges touch the button while valleys leave an air gap, a grid of tiny electrodes holds more charge where skin is closer, so the pattern appears as dots; water filling the valleys is why it fails after a bath; Touch ID keeps no fingerprint image, only an encrypted map of how the ridge lines flow, extended piece by piece at enrolment",
+  "title": "指紋認証の仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/ZOO-YxzF5-w",
+    "views": 1072481,
+    "days": 26,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: everyday 仕組み. No unused idea in アイデア and no open comments. Views on our own reels point here: the phone and gadget reels are the strongest (iPhone keyboard 395,311, quartz watch 89,517, Face ID 9,196) and this is the closest untouched relative of them. Geography and history were searched first for the rotation, but no foreign short on them from the last month that I found passed about 200K views. Not a repeat of Face ID (infrared dots, 3D shape) or the touchscreen reel (finding where a finger is): this one is how a button tells whose finger it is.\nCandidates read on YouTube on 2026-12-28 (views as shown): (1) 'How Does Your MacBook Recognize Your Fingerprint?' https://www.youtube.com/shorts/ZOO-YxzF5-w : 1,072,481 views, posted Dec 2, on a 162K-subscriber channel; a second short on the subject, 'How Ultrasonic Fingerprint Sensor Works' https://www.youtube.com/shorts/5Ucpm9_NpUo , has 2.6M in 3 months on a 1.74K-subscriber channel; (2) 'This Keyboard Won't Let You Type Y' https://www.youtube.com/shorts/gg_I6pU4UqI : 4.3M in 5 days, but we already made the iPhone keyboard reel; (3) 'How This Hidden Magnetic Lock Works' https://www.youtube.com/shorts/0Ghw5gthNbw : 1.4M in 14 hours, but the object is little known in Japan; (4) 'What Happens When You Push A Long Pencil?' https://www.youtube.com/shorts/mCQOfy300tw : 6.5M in 7 days, a thought experiment with little mechanism to open up; (5) 'How an AirTag finds your keys with no GPS' https://www.youtube.com/shorts/SicahpaDxxY : 140K in 2 weeks on a 939-subscriber channel, but Japanese AirTag shorts already have 8.34M and 6.74M; (6) 'What If Every Straight Border Disappeared?' https://www.youtube.com/shorts/J-SmH0Dq-A4 : 204K in 2 days, a what-if with no answer to explain.\nPick (1). Searching the subject in Japanese, the explainers of how it works found are small (the largest about 8,500 views, recent shorts 1,000-2,400); the bigger fingerprint shorts are opinions or reactions. Ours adds what a viewer has felt but never had explained: why it fails after a bath, and why enrolling makes you press again and again.",
+  "voice": "Konoha",
+  "instruction": "身近な機械の中身を見せる解説を、テンポよく。冒頭1フレーム目から、ガラスのように透けたボタンを真下から見上げ、画面いっぱいの大きな指先が上から降りてきて押し付けられる動きで始める。触れた瞬間に指紋の山の線だけが次々と青く光り、模様が一気に広がる。タイトルカード、ロゴ、止まった画では始めない。最後まで同じ1本の指と同じ1つのボタンで通す。色の役割を統一：山＝明るい青、谷＝暗い紺、水＝水色、登録した地図＝金。背景は暗いネイビー。\n1〜2行目は冒頭の画のまま、指が離れてもう一度触れ、ロックが開く。3行目はカメラが横へ回り、指とボタンの断面へ。4〜5行目は断面の大きな寄り。皮膚の山がボタンの表面にぴたりと着き、谷の下に空気のすき間が残る。6行目はボタンの表面の下に、小さな四角い電極が碁盤の目のように並ぶ。1つの山の幅の中に電極が複数入る大きさで正確に描く。7〜8行目は、山の真下の電極に電気の粒がたくさん集まり、谷の真下では少ししか集まらない様子を左右で比べる。9行目は真上からの視点に切り替え、電極の1マスずつが電気の量に応じて明るい点と暗い点に変わり、指紋の模様が現れる（最初の見せ場）。\n10〜11行目は同じ断面に戻り、水が谷に流れ込んですき間を埋め、谷の下の電極にも電気が集まり、真上から見た模様が一面べったり明るくつぶれる（中盤の驚き）。\n12〜13行目は、指紋の写真が細かい粒になって消える。14行目は、消えたあとに、線の向きを示す短い金色の矢印が並んだ地図が残る。15行目は指を少しずつずらして何度も置き、そのたびに小さな四角い断片が重なって、金色の地図が広がる。16行目は新しく読んだ青い線の流れが金色の地図に重なり、ぴたりと合ってロックが開く（いちばんの見せ場）。17行目は指、断面の電気、線の流れの地図が1つにつながって流れ、冒頭のボタンに戻る。\n指紋は架空のものを使う。実在のメーカーのロゴは出さない。静電容量などの専門用語は画面に出さない。",
+  "lines": [
+    "指紋認証ボタンのあるiPhoneは、カメラを使わずに指紋を読み取ります。",
+    "指を置くだけで、どうやって登録した指だとわかるのでしょうか。",
+    "まず、指紋を登録するために指を置きます。",
+    "指紋の細い線は、皮膚が盛り上がったところです。",
+    "盛り上がった線はボタンに触れ、線と線の間には空気のすき間が残ります。",
+    "ボタンの中には、電気をためる小さな部品が並んでいます。",
+    "皮膚に近いほど電気がたまりやすいので、線の真下では多く、すき間の真下では少なくたまります。",
+    "電気が多い場所を明るい点に、少ない場所を暗い点にすると、指紋の模様が浮かびます。",
+    "でも、iPhoneはその模様を画像のまま残しません。",
+    "模様から線の通り道を読み取り、その情報を登録します。",
+    "登録のときに指を何度も置き直すのは、指紋の別の部分まで読み取るためです。",
+    "ロックを開けるときも、電気の差から模様を作り、線の通り道を読み取ります。",
+    "今読み取った通り道が、登録した通り道と合えば、ロックが開きます。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "Apple Platform Security: Touch ID security (ridge flow angle mapping; the scan is discarded; an encrypted map of nodes is stored and expands with overlapping nodes)",
+      "url": "https://support.apple.com/guide/security/sec067eb0c9e/web"
+    },
+    {
+      "title": "Apple: About Touch ID advanced security technology (capacitive sensor; only a mathematical representation is stored, never images)",
+      "url": "https://support.apple.com/en-us/105095"
+    },
+    {
+      "title": "Apple: Use Touch ID on iPhone and iPad (lift and rest the finger repeatedly with small adjustments; finger and sensor clean and dry)",
+      "url": "https://support.apple.com/en-us/102528"
+    },
+    {
+      "title": "US Patent 6512381: Enhanced fingerprint detection (capacitance highest under a ridge, lowest under a valley; a cell is smaller than the width of a ridge)",
+      "url": "https://patents.google.com/patent/US6512381"
+    },
+    {
+      "title": "US Patent 9971925: Method and fingerprint sensing system (water or sweat filling the valleys gives a high signal for both valleys and ridges)",
+      "url": "https://patents.google.com/patent/US9971925B2/en"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "このボタンは、指紋をカメラで見ていません。",
+    "では、触れただけで、なぜ本人だとわかるのでしょうか。",
+    "測っているのは、指の凸凹です。",
+    "指紋は、皮膚の細い山と谷が並んだ模様です。",
+    "指を置くと、山はボタンに触れ、谷には空気のすき間が残ります。",
+    "ボタンの中には、電気をためる小さな電極が並んでいます。",
+    "皮膚が近い電極ほど、電気を多くためます。",
+    "だから、山の下では多く、谷の下では少なくなります。",
+    "その差を点の明るさにすると、指紋の模様が現れます。",
+    "でも、お風呂上がりは、指紋が読みにくくなります。",
+    "水が谷のすき間を埋め、谷まで山のように測られるからです。",
+    "では、その模様を、何と見比べるのでしょうか。",
+    "実は、指紋で開くiPhoneに、その写真は残っていません。",
+    "残すのは、山の線の流れを表す、地図のようなデータです。",
+    "登録で何度も指を置き直すのは、この地図を広げるためです。",
+    "次に触れたとき、線の流れが地図と合えば、ロックが開きます。",
+    "つまり、凸凹を電気で測り、線の流れで本人だと見分けます。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "9行目：「その差を点の明るさに置き換える」だけでは、何をどこで明るくするのかが一度聞いただけではつかめません。電気が多くたまった場所は明るい点、少ない場所は暗い点と対応を示すと、凸凹から模様ができるところまで追えます。",
+        "10〜11行目：「谷まで山のように測られる」とは言いますが、それでなぜ読みにくくなるのかが抜けています。山と谷の差が小さくなると伝えれば、直前の読み取りの仕組みにつながります。",
+        "14〜15行目：「線の流れを示す地図」「地図を広げる」と比喩が続き、指を置き直すと何が増えるのかがわかりません。線がどこを通るかを記録し、置き直すたびに指紋の別の部分も読み取る、と具体的に言うと、最後に何を照合するのかまで伝わります。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "8〜11行目：指紋の模様ができて「これでどう見分けるの？」と思ったところで、お風呂上がりの話に移ります。そのあと「ただし、写真は残りません」と言われても、水で読みにくくなる話と何が対比されているのか、一度聞いただけではつかめません。",
+        "12〜14行目：ここで初めて登録の話が出るので、それまでボタンに置いていた指が、登録のためだったのか、ロックを開けるためだったのかを考え直すことになります。ロックを開けるときも同じ方法で線を読み取る、とひと言つないでほしいです。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "8〜10行目：「指紋の模様ができます」の直後に「この画像」と呼び、そのあと「線がどこを通っているかを示すデータ」に切り替わります。模様から線の通り道を読み取って保存する、という一手が抜けているので、一度聞いただけだと画像とデータの関係がつかめません。",
+        "12〜13行目：「同じように」が、電気の差から模様を作るところまでなのか、線の通り道を読み取るところまでなのか曖昧です。最後も「線の通り道」と「データ」を比べると言うので、今読み取った通り道と登録済みの通り道を比べる、という答えが耳だけでは伝わりにくいです。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "7行目：「皮膚に近いほど」と聞いた瞬間、何が皮膚に近いのかがわかりません。線の下の部品と、空気のすき間の下の部品を比べていると先に言ってほしいです。",
+        "10〜13行目：9行目の「画像のまま残しません」で何を残すのか気になりますが、「線の通り道」だけでは、模様から何を取り出して記録するのかが浮かびません。その言葉のまま照合まで進むので、最後に何と何が合えば開くのかを聞き逃します。"
+      ]
+    }
+  ]
+}
