@@ -472,5 +472,16 @@
   "media_id": "18399230839231360",
   "permalink": "https://www.instagram.com/reel/DhfPSdbh96M/",
   "comment_id": "18135605570473501"
+ },
+ {
+  "date": "2026-12-29",
+  "posted": "2026-12-29T10:00:57.424Z",
+  "slug": "2026-12-28",
+  "title": "指紋認証の仕組み",
+  "topic": "How a button-type fingerprint sensor knows it is you without looking: skin ridges touch the button while valleys leave an air gap, a grid of tiny electrodes holds more charge where skin is closer, so the pattern appears as dots; water filling the valleys is why it fails after a bath; Touch ID keeps no fingerprint image, only an encrypted map of how the ridge lines flow, extended piece by piece at enrolment",
+  "inspiration": "https://www.youtube.com/shorts/ZOO-YxzF5-w",
+  "media_id": "17933874507441590",
+  "permalink": "https://www.instagram.com/reel/Dhh0BDJSggy/",
+  "comment_id": "18153176782499065"
  }
 ]
