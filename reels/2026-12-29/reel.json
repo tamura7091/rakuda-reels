@@ -1,0 +1,100 @@
+{
+  "topic": "Why the border on the tiny Baltic islet of Märket is a zig-zag: the islet is split between Sweden (west) and Finland (east) through its centre, but nothing was marked on the rock; in 1885 the Finnish side built a lighthouse on the highest part, 35-60 m west of the centre, so on Sweden's half; the 1981-82 border survey bent the line west around the lighthouse and, so that Sweden lost nothing, bent it east elsewhere by the same 0.39 ha; in force since 1 August 1985; you can now stand in Sweden and see Finland to the west",
+  "title": "灯台が国境を曲げた理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/v1KnrKFXqjU",
+    "views": 211805,
+    "days": 1,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: geography with history (the last two reels were both how-it-works gadgets). No unused idea in アイデア and no open comments.\nCandidates seen on YouTube on 2026-12-29 (views as shown): (1) 'They Moved a Border for a Lighthouse' https://www.youtube.com/shorts/v1KnrKFXqjU : 211,805 views within a day of posting, on a 698-subscriber channel; an older short on the same islet https://www.youtube.com/shorts/o4-ZkUMD0eQ shows 32M in 9 months; (2) 'This Island SWITCHES Countries Every 6 Months' https://www.youtube.com/shorts/NW9Q1uThvHs : 586K in 2 days on a 2.6K-subscriber channel, a treaty custom with no mechanism to animate; (3) 'Why Romans Made a Hole in a River to Build a Bridge' https://www.youtube.com/shorts/GggCV0kNp4E : 425,857 in 9 days on a 7.8K-subscriber channel, but Japanese shorts on building bridge piers in water already show 1.66M and 870K; (4) 'Why They Buried the Colossus While They Built It' https://www.youtube.com/shorts/dm2bnPdZX_A : 162K in 10 hours on a 7.12K-subscriber channel, not picked because how the statue was built is uncertain; (5) 'This Country Deleted December 30th' https://www.youtube.com/shorts/t1rsyDtoe3Y (Samoa) : timely, but only 2.9K in 3 days, dozens of Japanese shorts tell it already, and one on the date line has 540K in 2 weeks; (6) 'America's Most BIZARRE Borders With Canada' https://www.youtube.com/shorts/vjuWOES70Ro : 560K in 3 days, needs US geography.\nPick (1). The Japanese shorts found on it are small (most 1,000-11,000 views, the largest about 40,000); one title listed in Japanese at 750K looks like an auto-translated foreign short. It is a puzzle anyone follows (a shed built in the neighbour's garden), and the answer is one line visibly bending twice, which suits our learning that the first seconds must move. Ours adds the reasoning from the survey delegation's own account: a simple straight line would either leave the lighthouse in Sweden or shrink Sweden's share.",
+  "voice": "Konoha",
+  "instruction": "地図と立体の島で見せる地理の解説を、テンポよく。最後まで同じ1つの島（メルケット島）と同じ1本の国境線で通す。色の役割を統一：スウェーデン側＝黄、フィンランド側＝青、国境線＝光る赤、灯台＝白。海は暗いネイビー。\n冒頭1フレーム目から、荒い波が打ちつける本物の岩の島を真上から画面いっぱいに映し、赤い国境線が島の上を折れ曲がりながら一気に走る動きで始める。タイトルカード、ロゴ、止まった画では始めない。\n島の形と線は実際の地図どおりに。島は東西約300m、南北約130mの横長で、北が上。灯台は中心より35〜60m西。今の国境は、北の岸から入り、まず東へ張り出し、斜めに西へ戻って灯台を囲み、南の岸へ抜ける角ばった折れ線。なめらかなS字にはしない。参考の地図：WikimediaのMärket Island map.svg（パブリックドメイン）。\n2行目は、ジグザグの線の横に、真ん中をほぼ南北に通るまっすぐな線を点線で重ねて比べる。3行目は北欧の地図へ引き、スウェーデンとフィンランドの間の海から島へ一気に寄って、西を黄、東を青に塗る。4行目は色と線が消え、ただの岩に戻る。5行目は岩のいちばん高い所に白い灯台が組み上がり、光が夜の海を回って船を照らす。6行目で真ん中の線がもう一度現れ、灯台が黄色い側に立っているとわかる（最初の驚き）。7行目は、塀をはさんだ2軒の家の庭で、物置が隣の庭に立っている画。8行目は、岩の上で測量する人と、岩に打たれていく目印。\n9行目は、赤い線がゴムのように西へ伸びて灯台を囲み、その中が青に変わる。10行目は、黄色の面積の棒が減る。11行目は、線の別の部分が東へ伸びて、その中が黄に変わり、面積の棒が元の高さに戻る（いちばんの見せ場。線がその場で動いて形ができるまでを見せる）。12行目は、2つのふくらみの上に、同じ数のバスケットコートが並ぶ。13行目は、東のふくらみに立つ人の目線で、西の灯台に青い旗が見え、方角を示すコンパスを重ねる。14行目は真上に戻り、灯台が動かないまま線だけが曲がる動きを1回で見せ、冒頭の画につなげる。\n地図の国名は「スウェーデン」「フィンランド」とカタカナで出す。",
+  "lines": [
+    "フィンランドが建てた灯台は、スウェーデンの土地にありました。",
+    "灯台を動かす代わりに、両国が動かしたのは国境です。",
+    "舞台は、北欧の海に浮かぶ小さな岩の島です。",
+    "もともと島の西半分はスウェーデン、東半分はフィンランドでした。",
+    "でも昔は、岩の上に国境の印がありませんでした。",
+    "1885年、フィンランドは船を守るため、島の高いところに灯台を建てました。",
+    "建てた場所は、島の真ん中より西だったんです。",
+    "お隣の庭に、自分の物置を建ててしまったようなものです。",
+    "約100年後、両国は初めて島の国境をきちんと測りました。",
+    "両国は灯台の周りで国境を西へ曲げ、灯台をフィンランド側に入れました。",
+    "でもそれだけでは、スウェーデンの土地が減ります。",
+    "そこで島の別の場所では国境を東へ曲げ、同じ広さの土地をスウェーデンに渡しました。",
+    "交換した土地は、それぞれバスケットコート約9面分です。",
+    "こうして灯台はそのまま、どちらの土地も減らず、国境だけがジグザグになりました。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "Rajamme Vartijat 5/1987, 'The State Border of Märket', by the secretary of the Finnish border delegation, Finnish with English translation (border unmarked until the 1981 demarcation; lighthouse 35-60 m west of the centre on the highest area; a straight line would leave it in Sweden or shrink Sweden's share; both exchanged areas 0.39 ha; in force 1 August 1985)",
+      "url": "https://www.qsl.net/pa8km/borderland/europa/fi-se-market_bestanden/Rajamme-Vartijat_5-1987-gecorrigeerd.pdf"
+    },
+    {
+      "title": "Histdoc: Märket (1811 description divides the islet in two; lighthouse on the Swedish part; equal area to Sweden; ratified by both parliaments in 1985)",
+      "url": "https://histdoc.net/historia/market.html"
+    },
+    {
+      "title": "Itämeri.fi (Finnish Baltic Sea portal): Märkets fyr (built 1885 because many ships ran aground; standing in Finland you can look east to Swedish ground and vice versa)",
+      "url": "https://itameri.fi/sv/fritidsaktiviteter/sevart-pa-havet/fyrar/markets-fyr/"
+    },
+    {
+      "title": "Göteborgs-Posten: Den ofrivilligt svenska fyren (west half Swedish, east half Finnish; Sweden received an equal area of rock)",
+      "url": "https://www.gp.se/kultur/den-ofrivilligt-svenska-fyren.64b2386a-e35c-42f5-ab8f-19656830786e"
+    },
+    {
+      "title": "Wikimedia Commons: Märket Island map (public domain; the shape of the border)",
+      "url": "https://commons.wikimedia.org/wiki/File:M%C3%A4rket_Island_map.svg"
+    },
+    {
+      "title": "FIBA Venue Guide (basketball playing court; 28 x 15 m = 420 m2, so 0.39 ha is about 9 courts)",
+      "url": "https://venueguide.fiba.basketball/vanue-design"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "この小さな岩の島では、国境がジグザグに曲がっています。",
+    "まっすぐ分ければ簡単なのに、なぜわざわざ曲げたのでしょうか。",
+    "ここは北欧の海で、島の西半分はスウェーデン、東半分はフィンランドです。",
+    "でも昔は、岩の上に境目の印がありませんでした。",
+    "1885年、フィンランドは船を守るため、島の高い所に灯台を建てました。",
+    "ところが、そこは真ん中より西の、スウェーデン側だったんです。",
+    "お隣の庭に、自分の物置を建ててしまったようなものです。",
+    "約100年後、両国は初めて、この島の国境をきちんと測りました。",
+    "そのとき、国境を西へふくらませて、灯台をフィンランド側に入れました。",
+    "でも、それだけでは、スウェーデンの土地が減ってしまいます。",
+    "そこで、別の場所を東へふくらませ、同じ広さをスウェーデンに渡しました。",
+    "どちらも、バスケットコート約9面分です。",
+    "おかげで、東にあるはずのフィンランドが、西に見える場所もできました。",
+    "灯台を動かさず、どちらの土地も減らさないために、国境を曲げたんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "1行目の「国境が、灯台をよける島です」は、地図を見ずに聞くと「よける」が何を指すかすぐにわかりません。フィンランドがスウェーデン側に灯台を建てた、という意外な事実から入るほうが、何の話か一度で伝わります。",
+        "2行目の「西半分はスウェーデン、東半分はフィンランドです」は、今も島を真ん中で分けているように聞こえます。後で国境を曲げるので、変更前の話だと先に示してほしいです。",
+        "8〜10行目は「西にふくらませ」「東にふくらませ」と方向が続き、地図なしでは追いにくいです。灯台の周りをフィンランド側に入れ、その分を島の別の場所でスウェーデンに返した、という交換を軸にすると納得できます。",
+        "12行目の「フィンランドが、西に見える」は、何を基準に西なのかわかりません。土地の交換で理由がわかったところに新しい疑問が出て、結末の直前で話を見失います。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": true,
+      "problems": []
+    }
+  ]
+}

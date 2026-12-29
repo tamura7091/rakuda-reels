@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "summary": "Pass, no blockers: the island and red border move from the first frames, every section has its visual, captions stay within a second of the voice (largest lag about 0.9 s, at 26.6 s), music is present, and the ending and caption.txt ask for 「Rakuda」.",
+  "blockers": [],
+  "revise": []
+}
