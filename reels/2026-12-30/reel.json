@@ -1,0 +1,121 @@
+{
+  "topic": "Why the 'log' in 'login' was once a wooden board thrown into the sea: ships had no speedometer, so sailors threw a weighted board (the log) on a rope off the stern; the board stayed almost still in the water while the ship sailed on; knots about 14.4 m apart ran out and were counted for 28 seconds, so 5 knots out = 5 knots of speed; the readings were written in the log book, log came to mean a record, and in the 1960s starting to use a shared computer was called login",
+  "title": "ログインのログの正体",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/vWf2X6oVEqE",
+    "views": 1573669,
+    "days": 28,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: history (the least used of the three lately: 12-29 geography, 12-28 and 12-27 how-it-works, 12-26 geography, 12-25 how-it-works). No unused idea in アイデア and 0 open comments. From the numbers: things the viewer uses every day do best (iPhone keyboard 395K, quartz clock 89K, Face ID 9.2K), so the history starts from the login button on their own phone.\nCandidates seen on YouTube on 2026-12-30 (views as shown): (1) 'Why Ships Measure Speed in Knots (It's a Real Rope)' https://www.youtube.com/shorts/vWf2X6oVEqE : 1,573,669 views, posted Dec 2, on a channel with about 16.5K subscribers; (2) 'Why Do Train Wires Zigzag Instead of Running Straight' https://www.youtube.com/shorts/tFfzDZXfokk : 2.8M in 2 days, but a Japanese short on it already has 360K; (3) 'How a Sewing Machine Makes a Stitch' https://www.youtube.com/shorts/KqV5gL86exc : 429K in 2 weeks on a 376-subscriber channel, but a Japanese short has 5.8M; (4) 'How Does Bowling Balls Come Back Without the Pins?' https://www.youtube.com/shorts/Z5vttnQwu3Q : 453K in 5 days on a 698-subscriber channel, but Japanese shorts have 16M and 9M; (5) 'Building a Typewriter From One Backwards Letter' https://www.youtube.com/shorts/MCWBt5Cng1g : 8.9M in 7 days, but typewriter shorts with Japanese titles already show 1-3M; (6) 'How Romans Welded their Water Pipes' https://www.youtube.com/shorts/qKHsWrbS1t0 : 4M in 5 days, far from daily life here. Also checked for New Year: Japan's two-day December of 1872, dropped because dozens of Japanese shorts tell it now and most sit near 1,000 views.\nPick (1). The Japanese shorts found on knots or on the origin of ログ are small (the largest about 4,400 views; one 6-minute video on knots versus km/h has 192K). The twist is ours: the source explains the unit, we start from the ログ in ログイン, a word everyone here taps without knowing it, and follow one wooden board from the sea to the logbook to the phone. The rope running out while the knots are counted against a sandglass is a mechanism that moves by itself.",
+  "voice": "Konoha",
+  "instruction": "歴史と仕組みの解説を、テンポよく。最初から最後まで、同じ1枚の木の板と、同じ1本のロープを追いかける。色の役割を統一：海は深いネイビー、木の板とロープは温かい木の色、結び目と「ログ」の文字だけを光るオレンジにする。帆船・板・砂時計・ノートは質感のある立体で見せる。\n冒頭1フレーム目から、荒い海を進む大きな帆船の船尾で、木の板が画面手前へ飛んできて水しぶきを上げ、ロープが勢いよく伸びていく動きで始める。その上にスマホのログインボタンが重なり、「ログ」の2文字だけがオレンジに光る。タイトルカード、ロゴ、止まった画では始めない。\n板の形は丸太ではなく、角を上にした扇形（円の4分の1）の薄い板。丸い辺の側に重りがあり、水中で縦に立つ。3つの角から出たひもが1本のロープにまとまる。\n2行目は、海の板からロープをたどると、先がスマホの画面の中へ消えていく画。3行目は、何も目印のない海に船が1隻、速度計のあるはずの場所が空っぽ。4行目は、船尾から板を投げる動作を横から。5行目は水面の断面図で、板が水を受けて立ち、その場に残る。\n6行目は、遅い船と速い船を上下に並べ、同じ時間で出ていくロープの長さの差を見せる。7行目はロープに寄り、結び目と結び目の間に「約14m」。8行目がいちばんの見せ場：砂時計の砂が落ちる横で、ロープが船乗りの手の中を走り、結び目が通るたびに1、2、3、4、5と数字が増え、砂が落ちきると同時に止まる。9行目は、出ていったロープを真横から見せ、板と船の間に結び目が5つ並ぶ。10行目は、結び目の「ノット」が、今の船の速度計の「5ノット」の表示に変わる。\n11行目は、ロープをたぐって同じ板を船に引き上げ、丸太の絵と並べて、板に「ログ」の文字が焼き印のように入る。12行目は、羽根ペンでノートに日付と「5ノット」が書かれ、ノートが閉じて表紙に「ログブック（航海日誌）」。13行目は、ページの行が、日時の並んだ記録の一覧に変わる。14行目は、1960年代の大型コンピューターにつながったタイプライター型の端末に login と打たれる。15行目は、板、ノート、端末、スマホが1本のロープでつながり、カメラが一気に走り抜けて、冒頭のログインボタンに戻る。\n実在のアプリやサービスのロゴ、画面は使わない。",
+  "lines": [
+    "ログインの「ログ」をたどると、昔の船が海に投げた木の板に行き着きます。",
+    "なぜ板の名前が、スマホに残っているのでしょうか。",
+    "昔の船には速度計がなかったので、ロープをつけた板を船の後ろから投げました。",
+    "この板は、英語で丸太を意味する「ログ」と呼ばれていました。",
+    "板は水に引っかかって、ほぼその場にとどまります。",
+    "船はそのまま進むので、速いほど同じ時間にロープが長く出ます。",
+    "ロープには、約14メートルごとに結び目があります。",
+    "砂時計で28秒を計り、その間に出た結び目を数えれば、船の速さがわかります。",
+    "その速さを書き残すノートが、航海日誌の「ログブック」です。",
+    "こうして「ログ」は、板だけでなく、書き残した記録も指すようになりました。",
+    "1960年代には、コンピューターを使い始める手続きが「ログイン」と呼ばれました。",
+    "船で記録したのは速さですが、ログインの「ログ」が指すのは、使い始めたことの記録です。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "Royal Museums Greenwich: Knots, measuring speed at sea (a wooden, weighted drag device dropped from the stern stays stationary while the line runs out; evenly spaced knots counted against a sandglass)",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/knots-measuring-speed-sea"
+    },
+    {
+      "title": "MIT School of Engineering: Why is speed at sea measured in knots? (wedge-shaped piece of wood, glass timer, knotted rope; the device is still called a log)",
+      "url": "https://engineering.mit.edu/ask-an-engineer/why-is-speed-at-sea-measured-in-knots"
+    },
+    {
+      "title": "Wikipedia: Knot (unit) (knots 47 ft 3 in = 14.4 m apart, 28-second glass; 1 knot = 1.852 km/h; still used by ships and aircraft)",
+      "url": "https://en.wikipedia.org/wiki/Knot_(unit)"
+    },
+    {
+      "title": "Wikipedia: Chip log (quarter-circle board, lead weight on the curved edge, three bridle lines; first described in print in 1574)",
+      "url": "https://en.wikipedia.org/wiki/Chip_log"
+    },
+    {
+      "title": "Wikipedia: Ship's log (originally the book for recording readings from the chip log)",
+      "url": "https://en.wikipedia.org/wiki/Ship%27s_log"
+    },
+    {
+      "title": "Dictionary.com: log in (about 1960; derives from log in the nautical sense, entering information in a log book)",
+      "url": "https://www.dictionary.com/browse/log--in"
+    },
+    {
+      "title": "Wikipedia: Login (log traced to the chip log and the ship's logbook; common with the time-sharing systems of the 1960s)",
+      "url": "https://en.wikipedia.org/wiki/Login"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "ログインの「ログ」は、もともと海に投げた木の板のことでした。",
+    "なぜ板の名前が、スマホに残っているのでしょうか。",
+    "昔の船には、速度計がありませんでした。",
+    "そこで、長いロープをつけた木の板を、船の後ろから海に投げました。",
+    "板は水に引っかかり、ほぼその場にとどまります。",
+    "でも船は進むので、速い船ほど、ロープが長く出ていきます。",
+    "ロープには、約14メートルごとに結び目があります。",
+    "砂時計で28秒を計り、出ていった結び目を数えます。",
+    "5つなら、船の速さは「5」です。",
+    "結び目は英語で「ノット」なので、船の速さは今も、5ノットなどと言います。",
+    "一方、この板は、英語で丸太を意味する「ログ」と呼ばれていました。",
+    "ログで測った速さを書くノートが、「ログブック」、つまり航海日誌です。",
+    "そこから「ログ」は、記録という意味にもなりました。",
+    "そして1960年代、コンピューターを使い始める手続きが、「ログイン」と呼ばれました。",
+    "海に投げた板の名前が、航海日誌を通って、スマホまで届いたんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "1行目の「ログインの語源は、木の板です」だと、「ログイン」という言葉全体が板の名前だったように聞こえます。板の名前だったのは「ログ」の部分です。",
+        "3〜11行目は、板が「ログ」と呼ばれていたことを明かす前に、速さの測り方と「ノット」の由来が続きます。とくに9行目の「船の速さは5です」で「何が5？」と引っかかり、何のためにこの話を聞いているのか見失います。",
+        "13〜15行目は、「ログ」が記録を意味するようになったことと、「ログイン」と呼ばれる手続きができたことを並べるだけです。「ログイン」の「ログ」は板と記録のどちらを指すのか、聞き手に推測させたまま終わります。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "10行目：「結び目が5つ」から急に「5ノット」に変わり、ノットが何なのか一度聞いただけではわかりません。結び目の英語名だとわかれば、数えた5がそのまま速さの5になる理由がつながります。",
+        "13〜14行目：航海日誌からコンピューターの手続きに飛び、「記録という意味が残った」とだけ言われます。何の記録なのかがわからず、冒頭の「なぜスマホに残っているのか」に答えが出る直前で話が終わったように聞こえます。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "6〜8行目：木の板とスマホのつながりを待っているところで、数字が続いたあとに「ノット」の由来へ着地します。一度聞くだけだと、「船の速さの単位の話に変わった？」と感じます。測った速さが日誌に残るところまで、一つの流れで聞きたいです。",
+        "12〜13行目：「使い始める手続き」と言った直後に「使い始めたことの記録」と言い換わるので、何が手続きで、何が記録なのか迷います。最後に、航海日誌とスマホでは記録する中身が違うと対比すると、タイトルの答えが一度で伝わります。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "7〜8行目：「約14メートル」「28秒」と数字が続いた直後に「速さがわかります」と言い切るので、一度聞くだけでは、数えた結び目がどう速さになるのかつかみにくいです。結び目が5つ出た場合を見せれば、数えた数が速さを表すとわかります。",
+        "11〜12行目：11行目で「使い始める手続き」とだけ聞くと、航海日誌の「記録」と何がつながるのか、いったん話を見失います。コンピューターでは何を記録するのかを先に示すと、「ログイン」の名前が出た瞬間に意味がわかります。"
+      ]
+    }
+  ]
+}
