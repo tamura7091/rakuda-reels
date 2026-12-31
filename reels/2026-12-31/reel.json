@@ -1,0 +1,98 @@
+{
+  "topic": "Why the back of a smartwatch glows green: blood is red because it absorbs green light, so each heartbeat (more blood in the wrist) makes the reflected green light slightly dimmer; a light sensor counts the dips (12 in 10 s = 72 a minute), and a motion sensor helps remove the disturbance of a swinging arm",
+  "title": "時計の裏が緑に光る理由",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/X_E-xuEPoXY",
+    "views": 1198525,
+    "days": 50,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: everyday 仕組み (12-30 was history, 12-29 geography; the last how-it-works reel was 12-28). No unused idea in アイデア and 0 open comments. Gadgets the viewer wears or holds have been our strongest subjects (quartz watch, Face ID, iPhone keyboard).\nCandidates seen on YouTube on 2026-12-31 (views as shown): (1) 'Apple Watch has a green LED inside' https://www.youtube.com/shorts/X_E-xuEPoXY : 1,198,525 views, posted Nov 11, on a 16.3K-subscriber channel; (2) 'How Your Phone Actually Vibrates!' https://www.youtube.com/shorts/sdppiQcwalk : 17.5M in 3 months on a 46.4K-subscriber channel, but a Japanese short on it already has 1.18M; (3) 'How Does an Escalator Work?' https://www.youtube.com/shorts/JCX90tnZ8qw : 1.1M in 3 weeks, and (4) 'How An Escalator Actually Works Inside' https://www.youtube.com/shorts/Amz2teXl_4s : 573K in 3 days, but Japanese escalator shorts already have 4.28M and 1.91M and new ones appear daily; (5) 'How Your Contactless Card Works' https://www.youtube.com/shorts/YRH73OlCAag : 141K in 1 day, but too close to our Suica reel; (6) 'The Invention Of The Photocopier' https://www.youtube.com/shorts/bH51hfyGI7s : 253K in 3 months, smaller and less a part of daily life.\nPick (1). It is older than the usual few weeks (50 days), but the subject is still open here: of the Japanese shorts found, the largest has about 25,000 views and most have 1,000-6,500 (one long video listed with a Japanese title has 360K, 5 years old). The hook is a contradiction anyone can check on their own wrist: it glows green because blood is red. Ours adds one everyday example (a red apple that turns black under green light) and a turn: a swinging arm disturbs the light far more than a pulse does, and a second sensor helps to clean it up.",
+  "voice": "Konoha",
+  "instruction": "身近なガジェットの仕組み解説を、テンポよく。色の役割を最初から最後まで統一：背景は黒に近い暗い色、緑は時計の光だけ、赤は血とりんごだけに使う。時計、手首、りんごは質感のある立体で大きく見せる。時計は架空のデザインで、実在のブランドのロゴや画面は使わない。\n冒頭1フレーム目から、暗い中でスマートウォッチが画面いっぱいに裏返り、裏面の緑の光が強く点滅して手首の肌を緑に照らす動きで始める。そのまま光を追って皮膚の中へ入り、赤い血が流れる血管が見える。タイトルカード、ロゴ、止まった画では始めない。\n2行目は、緑の光の点滅の横で心拍の数字が増えていく。3行目は、胸の心臓と手首の時計を離して置き、その間を「？」でつなぐ。4〜5行目は、白い光の下の真っ赤なりんごが、緑の光だけに切り替わった瞬間に黒っぽく変わる。緑の光の粒がりんごに吸い込まれ、ほとんど戻ってこない様子を見せる。\n6行目は、そのりんごの赤が手首の血管の赤へつながる。7〜9行目がいちばんの見せ場：手首の断面図。上に時計、下に血管。ドクンのたびに血管が少しふくらんで赤い血が増え、センサーへ戻る緑の光の粒が減る。間では血が減り、戻る粒が増える。これを同じリズムでくり返す。\n10行目は、時計の裏面に寄り、緑のライトと、その隣の光のセンサーを名前つきで見せる。11行目は、戻る光の明るさが波の線になり、谷ができるたびに点がつく。12行目は、10秒の目盛りの上で谷を1から12まで数え、「12回×6＝72回」になる。\n13行目は、腕を振って走る人の手首で時計がずれ、きれいだった波が激しく乱れる。14行目は、乱れた波の下に腕の動きの波を並べ、同じ形の部分を引くと、下からきれいな脈の波が現れる。15行目は、走る人の手首で、その波が動き続ける。16行目は、冒頭の緑に光る時計の裏に戻り、赤い血と緑の光が並んで脈打つ。\n病気の診断や健康のアドバイスに見える表現は入れない。",
+  "lines": [
+    "スマートウォッチの裏が緑に光るのは、血が赤いからです。",
+    "でも、手首を照らすだけで、どうやって心臓が動いた回数がわかるのでしょうか。",
+    "真っ赤なりんごに緑の光だけを当てると、黒っぽく見えます。",
+    "りんごが緑の光をほとんど吸い込んで、はね返す光が少ないからです。",
+    "手首を流れる赤い血も、りんごと同じように緑の光を吸い込みます。",
+    "心臓がドクンと動くと、手首を流れる血が一時的に増えます。",
+    "血が増えたぶんだけ緑の光が多く吸い込まれ、時計に戻る光が弱くなります。",
+    "次のドクンまでに血が減ると、時計に戻る光はまた強くなります。",
+    "時計の裏には、戻ってくる光の強さを測るセンサーがあります。",
+    "時計は、光が弱くなるたびに心臓が一回動いたと数えます。",
+    "たとえば、10秒で光が12回弱くなったなら、そのペースで1分に72回です。",
+    "緑の光は赤い血に吸い込まれやすいので、血が増えたときの変化が光の強さにはっきり出ます。",
+    "だから時計は、手首の血の増え減りを見分けるのに緑の光を使います。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Monitor your heart rate with Apple Watch (blood is red because it reflects red light and absorbs green light; green LEDs with photodiodes; more blood flow and green absorption when the heart beats, less between beats)",
+      "url": "https://support.apple.com/en-us/120277"
+    },
+    {
+      "title": "Electronics (MDPI) 2014: review of wearable photoplethysmography sensors (green light gives a larger change with pulsing blood than infrared and a better signal-to-noise ratio)",
+      "url": "https://www.mdpi.com/2079-9292/3/2/282"
+    },
+    {
+      "title": "TROIKA (arXiv 1409.5181): wrist heart rate signals during exercise are contaminated by extremely strong motion artifacts from hand movements; tested during running at up to 15 km/h",
+      "url": "https://arxiv.org/abs/1409.5181"
+    },
+    {
+      "title": "Heart Rate Tracking using Wrist-Type PPG Signals during Physical Exercise with Simultaneous Accelerometry (arXiv 1504.04785): acceleration data used to cancel the motion artifacts",
+      "url": "https://arxiv.org/abs/1504.04785"
+    },
+    {
+      "title": "Florida State University, Molecular Expressions: Color Filters (red symbols on a playing card turn black under green light)",
+      "url": "https://micro.magnet.fsu.edu/primer/java/scienceopticsu/primarycolors/colorfilters/index.html"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "スマートウォッチの裏が緑に光るのは、血が赤いからです。",
+    "時計はこの光で、心臓が動いた回数を数えています。",
+    "でも、なぜ手首を照らすだけでわかるのでしょうか。",
+    "たとえば真っ赤なりんごは、緑の光だけを当てると黒っぽく見えます。",
+    "赤いものは、緑の光をほとんど吸い込むからです。",
+    "手首を流れる赤い血も、同じように緑の光を吸い込みます。",
+    "心臓がドクンと動くと、その血が増えます。",
+    "すると、光が多く吸い込まれ、はね返る光は少し暗くなります。",
+    "次のドクンまでは血が減るので、また明るくなります。",
+    "この変化を、時計の裏のセンサーが見張っています。",
+    "つまり、暗くなった回数が、心臓が動いた回数です。",
+    "10秒で12回暗くなれば、1分では72回とわかります。",
+    "ところが、走って腕を振ると時計がずれて、光は大きく乱れます。",
+    "そこで、腕の動きも別のセンサーで測り、その分の乱れを取り除きます。",
+    "だから、走っている最中でも、心臓のリズムを追えるんです。",
+    "赤い血の増え減りをよく見分けられる色が、緑でした。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "7〜10行目：「血が増える」で、どこの血が増えるのか一瞬迷います。続く「はね返る光」も、手首から時計に戻る光だと先に言ってくれないので、時計が何を測っているのかがすぐにはつながりません。",
+        "12行目：「10秒で12回なら、1分で72回です」は、何を12回数えたのかが抜けています。同じペースで1分に換算しているとわかる言い方なら、一度聞くだけでも追えます。",
+        "13〜16行目：「なぜ緑なのか」の答えを待っているところで、走ったときの測定の話にそれます。別のセンサーまで出てくるので、緑の光が血に吸われやすいことと、血の増え減りを見分けやすいことのつながりが薄れます。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": true,
+      "problems": [
+        "12〜13行目は、緑の光だと血の増減を見分けやすい、という結論が少し重なります。ただ、タイトルの問いに戻る締めなので、聞き流したくなるほどの繰り返しではありません。"
+      ]
+    }
+  ]
+}
