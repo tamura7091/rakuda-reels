@@ -1,0 +1,108 @@
+{
+  "topic": "How a colour printer makes orange with no orange ink, told through the mikan on a kagami mochi printed on a New Year's card: under a microscope the orange is tiny yellow and magenta dots, too small to tell apart, so the eye sees them mixed; more magenta goes toward red, less toward yellow; yellow plus cyan makes the green leaf; most home printers use cyan, magenta, yellow and black; pure white is unprinted paper; in the thermal (Bubble Jet) method a tiny heater behind each nozzle makes a bubble that pushes an ink droplet onto the paper",
+  "title": "プリンターの仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/ok7ihrvzMVQ",
+    "views": 379993,
+    "days": 3,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: everyday 仕組み. The last three reels were one of each kind (12-29 geography, 12-30 history, 12-31 how-it-works), so the choice came from the numbers and the season: everyday devices have been our strongest subjects (iPhone keyboard 395K, quartz clock 89K, Face ID 9.2K, air conditioner 8.2K), and this goes out while people in Japan are looking at 年賀状. No unused idea in アイデア and 0 open comments.\nCandidates seen on YouTube on 2027-01-01 (views as shown): (1) 'How a Colour Printer Works, Built From a Rubber Stamp' https://www.youtube.com/shorts/ok7ihrvzMVQ : 379,993 views in 3 days on a channel with about 2.5K subscribers; a second short on the subject, 'How the printer works' https://www.youtube.com/shorts/zrJEVeUDy5o , shows 44M in about 4 months; (2) 'How You Invented Striped Toothpaste' https://www.youtube.com/shorts/Rfkjhq01-vg : 11.9M in 6 days, but a Japanese short on it already has 2.94M; (3) 'Why planes fly a curve: the map is what's bent' https://www.youtube.com/shorts/uZ0P1S7Duqw : 3.8M in 7 weeks, but dozens of Japanese shorts tell the Tokyo to New York version now and those found sit at about 1,000-9,000 views; (4) 'How You Invented the Four-Colour Pen' https://www.youtube.com/shorts/JS18ggTirJE : 1.7M in 1 day, a neat mechanism but a smaller question; (5) 'How You Invented the Erasable Pen' https://www.youtube.com/shorts/8c6ZbgOWKjk : 115K in 7 days, and about 20 recent Japanese shorts on フリクション sit near 1,000; (6) 'How a Stapler REALLY Works' https://www.youtube.com/shorts/XoiJqqlbZLw : 793K in 6 days, but a Japanese short on it already has 990K in 4 days.\nPick (1). The Japanese shorts found that explain how a printer works are small (the largest about 6,300 views); one 13-minute video listed with a Japanese title has 528K from 4 years ago. The hook is a contradiction on a picture everyone knows: an orange mikan with no orange ink. Ours is carried by one New Year's card from start to end, with a second surprise in the middle (the white mochi is bare paper), and zooming from a photo into dots is a reveal that moves from the first frame.",
+  "voice": "Konoha",
+  "instruction": "身近な機械の解説を、テンポよく。最後まで同じ1枚の年賀状（鏡餅の上に、緑の葉がついたオレンジ色のみかん）で通す。背景は暗いネイビー。色の役割を統一：黄色の点、濃いピンク（マゼンタ）の点、水色（シアン）の点、黒の点。点の色はこの4色だけにする。\n冒頭1フレーム目から、印刷されたみかんを画面いっぱいに大きく映し、カメラがその表面へ一気に寄っていく動きで始める。寄るほどオレンジ色がほどけて、点になりかける。タイトルカード、ロゴ、止まった画では始めない。点の正体は4行目まではっきり見せない。\n2行目は、家庭用プリンターから年賀状が少しずつ出てきて、みかんの色が1段ずつ刷り上がる。3行目は年賀状を顕微鏡の下に置き、丸い視野の中へ入る。4行目は視野いっぱいに黄色と濃いピンクの点（いちばんの見せ場）。点は規則正しい格子ではなく、ばらばらに散らし、ところどころ重なって、すき間に白い紙が見える。重なった所だけは赤っぽくなってよい。5行目はそのままカメラを引き、点が溶け合ってオレンジ色のみかんに戻るまでを、切らずに1回の動きで見せる。\n6行目は、濃いピンクの点が増えたり減ったりするのに合わせて、隣のみかんの色が赤寄り、黄色寄りへ連続して変わる。7行目は葉っぱに寄り、黄色と水色の点から緑になる。8行目は、水色、濃いピンク、黄色、黒の4つのインクから点が降り、年賀状の絵が完成する。\n9行目は白いお餅へ寄る。10行目は、顕微鏡の視野に点が1つもなく、紙の繊維だけが見える（2つ目の驚き）。お餅の影の部分にだけ、薄く点がある。\n11行目は、紙の上を左右に動くプリンターのヘッドへ寄る。12行目は、ヘッドの断面図。インクの入った小さな部屋、奥のヒーター、下向きの穴。13行目はヒーターが赤く光り、インクの中に泡がふくらむ。14行目は泡がインクを押し、粒が1つ穴から飛び出して紙に落ち、点になる。続けて何発も打ち、点が集まってみかんの一部になる。12行目から14行目は同じ断面図を動かし続ける。\n15行目は、点の並びからカメラを引いて、年賀状のみかん全体に戻り、冒頭の画につなげる。\n画面の文字は短く、「黄色」「濃いピンク」「水色」「黒」「ヒーター」「泡」「インクの粒」程度。実在のメーカーのロゴは出さない。",
+  "lines": [
+    "プリンターで印刷した年賀状のみかんには、オレンジ色のインクが使われていません。",
+    "使っていない色が、どうして紙の上に見えるのでしょうか。",
+    "家庭用プリンターの多くは、黄色と濃いピンクと水色、それに黒のインクで写真を印刷します。",
+    "年賀状のみかんを顕微鏡でのぞくと、並んでいるのは黄色と濃いピンクの小さな点です。",
+    "ふつうに見ると一つ一つの点は見分けられず、二つの色が混ざってオレンジ色に見えます。",
+    "黄色に対してピンクの点を増やすと赤っぽく、減らすと黄色っぽく見えます。",
+    "では、その小さな点は、どうやって紙につけるのでしょうか。",
+    "たとえばキヤノンの方式では、インクが出る穴の奥にヒーターがあります。",
+    "ヒーターがインクを温めると、インクの中に泡ができます。",
+    "その泡がインクを穴から押し出し、飛び出した粒が紙の上で点になります。",
+    "こうして場所ごとに点の色や割合を変えて、年賀状のみかんの写真を作ります。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "Canon Global: Inkjet Printers (cyan, magenta, yellow and black combined to make a wide range of colours; picoliter droplets; the print head moves side to side; the thermal process uses a heater to make bubbles that push ink out of the nozzle, the piezoelectric process is the other type)",
+      "url": "https://global.canon/en/technology/canon-tech/tech/ij/"
+    },
+    {
+      "title": "RIT Image Permanence Institute, DP3: Digital Printer Colors (inkjet lays coloured dots side by side, sometimes overlapping, to create the illusion of different hues; individual colours visible under magnification; typical desktop/office inkjets use CMYK; orange or green inks only in the highest-end printers)",
+      "url": "https://www.rit.edu/ipi/dp3/newsletter-archive/v27/digital-printer-colors"
+    },
+    {
+      "title": "RIT Image Permanence Institute, DP3: Dot Patterns (inkjet cannot vary tone on a spot, so it combines printed dots with adjacent white spaces of paper)",
+      "url": "https://www.rit.edu/ipi/dp3/illustrated-glossary-dot-patterns"
+    },
+    {
+      "title": "Canon news release, 2015-08-26: 30th anniversary of the first Bubble Jet printer (heat from a heater ejects the ink droplets; basic patent filed in October 1977)",
+      "url": "https://global.canon/en/news/2015/aug26e2.html"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "印刷したこのみかんに、オレンジ色のインクは使われていません。",
+    "では、プリンターはどうやってこの色を出すのでしょうか。",
+    "年賀状に印刷したみかんを、顕微鏡で見てみます。",
+    "すると、黄色と濃いピンクの小さな点が並んでいます。",
+    "点が小さすぎて見分けられないので、目には混ざったオレンジ色に見えるんです。",
+    "だから、ピンクの点を増やせば赤に、減らせば黄色に近づきます。",
+    "葉っぱの緑は、黄色と水色の点で作れます。",
+    "家庭用プリンターの多くは、この3色と黒で写真を刷ります。",
+    "では、下のお餅の真っ白な所は、何色の点でしょうか。",
+    "実は、何も刷っていません。見えているのは、紙の白です。",
+    "でも、こんなに小さな点をどうやって紙につけるのでしょうか。",
+    "たとえばキヤノンの方式では、インクが出る穴の奥にヒーターがあります。",
+    "ヒーターが熱くなると、インクの中に泡ができます。",
+    "泡に押されたインクの粒が飛び出し、紙の上で点になります。",
+    "つまりプリンターは、小さな点を並べて、あなたの目に色を混ぜさせているんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "1行目の「みかんは、オレンジのインクなしで刷れます」は、果物そのものを刷るように聞こえます。年賀状の写真の話だとわかるのが次の行なので、せっかくの驚きを一度で受け取れません。",
+        "5行目の「ピンクの点を増やすと」は、何に対して増えるのかが聞き取れません。点の総数ではなく、黄色に対するピンクの割合で色が変わると伝えると、前の行からつながります。",
+        "8行目の「みかんの下のお餅」は、同じ年賀状にお餅も写っていると知らない聞き手には唐突です。白も同じ仕組みで説明する場面なのに、まず何のお餅かを考えてしまいます。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "7行目の「この三色」でつまずきます。直前の6行目では黄色と水色の二色しか出てこないので、三つ目が5行目のピンクだと、聞きながらさかのぼる必要があります。",
+        "11〜14行目で、点を一つ打つ仕組みから、みかんの写真ができるまでのつながりが抜けています。泡でインクが飛ぶところはわかりますが、14行目ではもう点が並び終わっています。写真の色に合わせて、打つ点の色や割合を変えると結べば、前半の色の話と後半の泡の話が一つの仕組みとしてつながります。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "1〜2行目の「オレンジ色のインクを使っていない」は、続きを聞きたくなる入りです。ただ、6〜8行目で葉っぱの緑、インクの色一覧、お餅の白と話題が続けて切り替わり、9行目の「この小さな点」がどの話に戻ったのか、一度聞くだけでは追いにくくなります。みかんを軸に、色が見える理由から点を打つ仕組みへ進めます。",
+        "5行目の「ピンクの点の割合」は、何に対する割合なのかが耳で聞いてすぐにはわかりません。「黄色に対して」と補えば、赤っぽくなる場合と黄色っぽくなる場合を同じ基準で理解できます。",
+        "10行目で「キヤノンの方式」と言われるまで、どのプリンターの仕組みを説明しているのかが曖昧です。先に家庭用プリンターがインクで写真を刷る話だと示し、泡でインクを押し出すのはその一例だとつなげます。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": true,
+      "problems": [
+        "3行目で水色と黒まで出てくるので、みかんのオレンジ色にも4色とも使うのかと一瞬迷います。ただ、次の4行目で黄色と濃いピンクの点に話が絞られるので、聞き直さなくてもついていけます。"
+      ]
+    }
+  ]
+}
