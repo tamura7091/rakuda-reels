@@ -1,0 +1,12 @@
+{
+  "pass": false,
+  "summary": "Fail: there is no background music. The BGM track (bgm-4ed5b9.mp3, 'Inleiding National Philharmonic of Russia') is a spoken concert introduction, so another person's talking runs under the narration for the whole reel. A section revise cannot replace the track, so music must be picked again before this is posted.",
+  "blockers": [
+    {
+      "section": 0,
+      "at": "0-91.4 s (whole reel)",
+      "what": "No music: structure.json `music` points to a recorded talk ('Inleiding' is Dutch for introduction). Spectrograms of 0-12 s and 40-52 s show speech (separate syllables, gliding pitch, sibilants, pauses) and no sustained notes, and the track correlates with the export's audio at zero lag in all nine windows checked from 0 to 90 s, at about 0.26 gain."
+    }
+  ],
+  "revise": []
+}

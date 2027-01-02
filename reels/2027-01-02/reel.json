@@ -1,0 +1,119 @@
+{
+  "topic": "How braille writes every Japanese sound with six dots, told through the word おさけ on the lid of a drinks can: the three upper-left dots (1, 2, 4) carry the vowel and the three lower-right dots (3, 5, 6) carry the consonant row, like romaji (え = 1-2-4, add dot 6 and it becomes け; あ plus 5-6 is さ; お is a vowel alone, 2-4); why six: Charles Barbier's 12-dot military night writing was too big for a finger, so Louis Braille, blind and 15, halved the grid to six",
+  "title": "点字の仕組み",
+  "inspiration": {
+    "url": "https://www.youtube.com/shorts/Tch582CCLxY",
+    "views": 3249680,
+    "days": 2,
+    "platform": "YouTube Shorts"
+  },
+  "why": "Kind: history inside an everyday thing (the last two reels, 12-31 and 01-01, were both how-it-works gadgets). No unused idea in アイデア and 0 open comments. Timely: January 4 is Louis Braille's birthday.\nCandidates seen on YouTube on 2027-01-02 (views as shown): (1) 'He Invented an Alphabet at Just 15' https://www.youtube.com/shorts/Tch582CCLxY : 3,249,680 views, posted Dec 31, on a channel with 87.8K subscribers; an older short on the same story, https://www.youtube.com/shorts/mFo0ixKJZcM , shows 28.6M since May 2025; (2) 'How Engineers Moved a 30,000 Ton Building Without Demolishing It' https://www.youtube.com/shorts/jKafTWOFLiY : 3.93M since Oct 30, but close to our rotating-bridge reel, and the best-known case (Indiana Bell, 1930) already has dozens of shorts in Japan; (3) 'They Measured Everest Without Climbing It' https://www.youtube.com/shorts/J9QfULhktEU : 280,472 since Nov 7 on a 6.19K-subscriber channel, but a Japanese short on it already has 920K; (4) 'How Chicago Raised Its Buildings' https://www.youtube.com/shorts/p6rfJigdmfM : 48.6M since Oct 2025, but we made Chicago's river on 12-26 and Japanese shorts already tell it; (5) 'How was the Fresnel lens invented?' https://www.youtube.com/shorts/Mh5DR_skI1o : 2.59M since Sep 2025, but a Japanese short has 1.36M; (6) 'Why Do Stop Signs Have 8 Sides?' https://www.youtube.com/shorts/LqZk95ssjwk : 339,255 since Dec 29 on a 3.94K-subscriber channel, but Japan's stop sign is a triangle.\nPick (1). In the Japanese searches run, shorts on how braille works, its invention or the おさけ on cans were mostly around 1,000 views; the largest related ones (on how braille is written) had 150K and 70K. The source tells the inventor's story; ours starts from a can viewers have at home over New Year and lets them decode it themselves. The twist is Japanese: kana braille is built like romaji, vowel plus consonant, so one extra dot visibly turns え into け.",
+  "voice": "Konoha",
+  "instruction": "身近なものの謎を解く解説を、テンポよく、あたたかく。最後まで同じ1本のお酒の缶（銀色のふた、架空の無地の缶）と、ふたの点字「おさけ」の3マスで通す。背景は暗いネイビー。色の役割を統一：左上の3点（母音）は黄色、右下の3点（行）は水色、出ていない点は薄い輪だけ。\n冒頭1フレーム目から、缶のふたを画面いっぱいに大きく映し、カメラが点字へ一気に寄りながら、斜めの光が点の上を走って影が動く。タイトルカード、ロゴ、止まった画では始めない。2行目で指先が左から右へなぞり、触れたマスの下に「お」「さ」「け」が順に出る。\n点字は必ず正確に、読む側（出っ張った面）から見た形で描く。1マスは縦3点×横2点で、左の列が上から1、2、3の点、右の列が上から4、5、6の点。「お」は2と4。「さ」は1と5と6。「け」は1と2と4と6。「あ」は1だけ。「え」は1と2と4。ほかの点は出さない。左右反転は禁止。\n3行目は1マスだけを大きく取り出し、6つの場所が順に光る。4行目は五十音表が背後に広がり、6つの点との差を見せる。6行目は「K」と「E」がぶつかって「け」になる。7行目は左上の3点（1、2、4）が黄色に、8行目は右下の3点（3、5、6）が水色になり、2つの組に分かれる。\n9行目と10行目がいちばんの見せ場：黄色の3点がそろって「え」。そこへ水色の6の点が1つ、下から押し出されて盛り上がった瞬間に「え」が「け」へ変わる。切らずに1回の動きで見せる。11行目は「あ」（1の点）に5と6の点が加わって「さ」。12行目は「お」（2と4）。13行目は3マスがふたに戻って並び、「おさけ」と読める。\n14行目で6つの点だけが残る。15行目は月明かりの野営地で、兵士が紙の点を指で読む（戦闘や武器は見せない）。16行目は横2×縦6の12か所のマスが、指先からはみ出す。17行目はその下半分が消え、横2×縦3の6か所になる。少年は机で紙に点を打つ手元を中心に、敬意のある描き方で。18行目は指先が1マスにぴったり重なり、最後は冒頭の缶のふたへ戻る。\n画面の文字は短く、「母音」「行」「12」「6」「え」「け」程度。実在のメーカーのロゴや商品は出さない。",
+  "lines": [
+    "お酒の缶のふたにあるポツポツは、「おさけ」と読める点字です。",
+    "一文字に点を置ける場所はたった六つ、それで「お」「さ」「け」をどう書き分けるのでしょうか。",
+    "鍵は、六つの場所を二組に分けて使うことです。",
+    "左上の三つは、盛り上げる場所の組み合わせで「あいうえお」を表します。",
+    "残りの右下の三つは、か行やさ行などを区別する印に使います。",
+    "缶の最初の「お」は、左上の組で「お」を作り、右下には何も足しません。",
+    "次の「さ」は、左上の組で「あ」を作り、右下にさ行の印を足します。",
+    "最後の「け」は、左上の三つを全部盛り上げて「え」を作ります。",
+    "そこに、か行を表す点を右下に一つ足すと、「え」が「け」に変わります。",
+    "こうして、指先で点の組み合わせをたどると、「おさけ」と読めます。",
+    "では、なぜ一文字に使う場所は六つなのでしょうか。",
+    "もとになった暗闇で読む文字は、点を置く場所が十二もあり、指で読むには大きすぎました。",
+    "ルイ・ブライユが半分の六つに減らしたことで、一文字が指先に収まるようになりました。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "sources": [
+    {
+      "title": "熊本県立盲学校 熊盲ガイド1 点字について（五十音表、6点の番号、アルコール飲料の「おさけ」表記、石川倉次による日本の点字、1890年制定）",
+      "url": "https://sh.higo.ed.jp/kumamo/wysiwyg/file/download/29/35"
+    },
+    {
+      "title": "大阪府：点字のしくみ（母音は1・2・4の点、子音は3・5・6の点。か行は6の点、さ行は5と6の点を加える）",
+      "url": "https://www.pref.osaka.lg.jp/o180090/chikikyoiku/dokusyojyoho/tenjinosikumi.html"
+    },
+    {
+      "title": "RNIB: The invention of braille (six dots instead of Barbier's 12; by 1824, aged 15, 63 patterns in an area no larger than a fingertip)",
+      "url": "https://www.rnib.org.uk/braille-and-other-tactile-codes-portal-braille-past-present-and-future/invention-braille"
+    },
+    {
+      "title": "American Foundation for the Blind: Braille Invents His Code (Barbier, a French artillery captain, devised a 12-dot system for soldiers to communicate at night)",
+      "url": "https://afb.org/about-afb/history/online-museums/life-and-legacy-louis-braille/braille-nvents-his-code"
+    },
+    {
+      "title": "HISTORY: Louis Braille (Barbier's grid was 2 by 6; Braille found 12 dots too big and cut the grid in half to 2 by 3)",
+      "url": "https://www.history.com/articles/louis-braille-reading-writing-system-blind"
+    }
+  ],
+  "doc": {
+    "idea": null,
+    "replies": []
+  },
+  "draft": [
+    "お酒の缶のふたにある、このポツポツ。",
+    "点字で、「おさけ」と書いてあります。",
+    "でも、一文字に使える点は、たった六つです。",
+    "それだけで、なぜ五十音を書き分けられるのでしょうか。",
+    "実は、ローマ字と似ています。",
+    "ローマ字の「け」は、KとEの組み合わせです。",
+    "点字も同じで、左上の三つの点が、「あいうえお」を表します。",
+    "残った右下の三つは、か行やさ行などの「行」を表します。",
+    "左上の三つが全部出ていると、「え」です。",
+    "そこに、か行の印の点を一つ足すと、「け」に変わります。",
+    "「さ」も同じで、「あ」に、さ行の印を足しています。",
+    "「お」は母音なので、左上の点だけです。",
+    "これで、缶の「おさけ」が読めました。",
+    "では、なぜ点は六つなのでしょうか。",
+    "もとになったのは、フランスの軍人が考えた、暗闇で読む文字です。",
+    "でも、点の場所が十二個もあり、指で読むには大きすぎました。",
+    "そこで、目の見えない少年ルイ・ブライユが、十五歳で半分の六つにしました。",
+    "だから、一文字が指先に収まり、触るだけで読めるんです。",
+    "この動画は全て、",
+    "AI編集サイト「Rakuda」で編集しました。",
+    "「Rakuda」とコメントした方に、",
+    "1500円分の無料クレジットをDMでお送りします。"
+  ],
+  "critic": [
+    {
+      "round": 1,
+      "pass": false,
+      "problems": [
+        "1〜3行目の「六つの点」と「それだけ」では、六つ全部が出ているように聞こえます。六つあるのは点を置ける場所で、どこを盛り上げるかが違う、と先にわからないと、後で「点を一つ足す」と言われても何を足せるのか迷います。",
+        "4〜7行目は、「け」のローマ字から、点字の「母音」と「か行やさ行の印」へ急に移ります。「け」を作る途中で、別の書き方と二種類の点の役割を一度に覚えることになり、例を追いにくいです。",
+        "8〜12行目は「け、さ、お」の逆順なのに、最後に「これで、缶の『おさけ』が読めました」と言い切ります。缶の文字を順番にたどらないうえ、実物の点を見分けたわけでもないので、説明の着地点がずれています。"
+      ]
+    },
+    {
+      "round": 2,
+      "pass": false,
+      "problems": [
+        "4〜5行目：「左上の三つ」「右下の三つ」と言われても、六つの点がどう並ぶのか説明がないので、耳だけではどの点を指すのか分かりません。位置を追いかけているうちに、二組の役割を聞き逃します。",
+        "6〜9行目：「お」は左上だけ、「さ」は「あ」に印を足す、と個別の説明が続きますが、なぜ「あ」にさ行の印を足すと「さ」になるのかが、一度聞いただけではつかめません。先にローマ字の「け」を例に出すと、二組の点を組み合わせる意味が分かります。",
+        "10〜14行目：「おさけ」の説明が終わった合図がないまま、軍人の話に切り替わります。六つにした理由が指先の大きさだと分かるのは最後なので、途中で本題からそれたように聞こえます。"
+      ]
+    },
+    {
+      "round": 3,
+      "pass": false,
+      "problems": [
+        "3〜5行目：「ローマ字に似ています」と言われ、耳で「ケーとイー」を聞いたあと、今度は「か行の印」が出てきます。六つの場所をどう使うかがまだ示されていないので、缶の点を思い浮かべるより先に、ローマ字と点字の対応を考えることになります。",
+        "6〜10行目：「三つ」と「残りの三つ」がそれぞれどこにあるかがわかりません。10行目で「三つを全部盛り上げて」「点を一つ足す」と聞いても、指先のどのあたりに何が加わるのか、一度聞いただけでは追いにくいです。",
+        "11〜13行目：「おさけ」と読めて話が終わったと思ったところに、「もとの文字」が突然出てきます。「なぜ六つなのか」への答えだと先に示さないと、別の話が始まったように聞こえます。"
+      ]
+    },
+    {
+      "round": 4,
+      "pass": false,
+      "problems": [
+        "3〜5行目：「鍵は、六つの場所を二組に分けて使うことです」と言われても、初めて聞くと、六つの点が全部出ているのか、盛り上がった場所だけを読むのかがまだわかりません。そのまま「左上」「右下」と役割の説明が続くので、何を組み合わせる話なのか見失います。",
+        "7〜9行目：「あ」に印を足すと「さ」、「え」に点を足すと「け」と続きますが、なぜ「さ」を作るのに「あ」が出てくるのか、初見ではつながりません。先にローマ字の「け」は、か行のKと「え」のEを組み合わせると示せば、同じ考え方で点字の例を追えます。"
+      ]
+    }
+  ]
+}
